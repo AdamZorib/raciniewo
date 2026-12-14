@@ -16,7 +16,7 @@ one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
 one('#credit').onclick=()=>show('O ilustracji','<p>Ilustrację otwierającą wykonano z pomocą AI na podstawie <a href="#ref-foto">fotografii Andrzeja Remusa z 2009 roku</a>. Postacie i otoczenie są wyobrażone. Fotografia i ilustracja na licencji <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/" target="_blank" rel="noopener">CC BY-SA 3.0 PL</a>.</p><a href="#doc-kosciol">Zobacz fotografię kościoła</a>');
 const filters=all('[data-filter]'),sources=all('#zrodla li');
-function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
+function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by&&li.dataset.check!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
 filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
 const figures=all('figure');
 let docIndex=0;

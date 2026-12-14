@@ -1,6 +1,6 @@
 # Kronika Raciniewa
 
-Strona w języku polskim o Raciniewie, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 38 materiałów w czytelni i bibliografię. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
+Strona w języku polskim o Raciniewie, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 48 materiałów w czytelni i bibliografię z 91 pozycjami. Strona: https://adamzorib.github.io/raciniewo/ Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
 
 ## Publikacja na GitHub Pages
 
@@ -22,6 +22,10 @@ Strona w języku polskim o Raciniewie, gm. Czarne, pow. człuchowski. Obejmuje s
 - Fotografie Andrzeja Remusa z Wikimedia Commons zachowują licencje [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/) dla zdjęcia kościoła i [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) dla zdjęcia z góry. Zmieniono format na WebP. Ilustracja otwierająca powstała z pomocą AI na podstawie [fotografii kościoła](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Raciniewie.JPG) i jest udostępniana na tej samej licencji CC BY-SA 3.0 PL. Postacie i krajobraz są wyobrażone. Mapa jest schematem. Pod każdym skanem umieszczono odesłanie do publikacji źródłowej. Zachowaj te podpisy przy dalszej redakcji.
 - Pliki krojów Cormorant Garamond, Lora i DM Sans są dostarczane z odpowiednimi licencjami OFL w katalogu `assets`.
 
-Wersja z grudnia 2026 r.
+- Wydanie drugie (grudzień 2026): każde źródło otwarto ponownie. Przy pozycjach bibliografii stoi znacznik: zielony mówi, jak źródło odczytano, pomarańczowy oznacza, że nie udało się go otworzyć albo że znamy tylko opis. Numery źródeł 1–64 pochodzą z wydania pierwszego i nie powinny się zmieniać; nowe pozycje dopisuj na końcu. Rzeczy nieustalone zebrano w sekcji „Tropy do sprawdzenia”.
+- Po zmianach w `index.html` uruchom `python3 narzedzia/eksport.py`, aby odświeżyć `Kronika.md` i `Zrodla.csv`.
+- Siostrzane kroniki: [Biernatka](https://adamzorib.github.io/biernatka/), [Bińcze](https://adamzorib.github.io/bincze/), [Łoża](https://adamzorib.github.io/loza/).
+
+Wydanie drugie, grudzień 2026 r.
 
 Plik index.html umieszczony poza archiwum ZIP zawiera osadzone skany, kroje pisma i kod. Działa samodzielnie. W archiwum ZIP te elementy są rozdzielone do dalszej edycji.
