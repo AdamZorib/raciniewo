@@ -532,7 +532,7 @@ W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wp
 
 Latem 1988 roku Raciniewo wystawiło w Bińczu drużynę do turnieju dziewięciu wsi. Sołtysi rzucali lotką, a wśród konkurencji były też przeciąganie liny i piłowanie drewna. Turniej wygrało Krzemieniewo. W osobnej rywalizacji strażaków zwyciężyły Wyczechy. [96](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
-W lipcu tego roku w dzienniku wojewódzkim ukazał się wykaz dróg. Do Raciniewa prowadziły między innymi droga 39 06 126 Z z Łoży i 39 06 127 Z z Wyczechów. Dwie kolejne pozycje to dojazd od drogi 39 476 oraz odcinek w stronę Przygórza. To dawne oznaczenia. [95](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+W lipcu tego roku w dzienniku wojewódzkim ukazał się wykaz dróg. Do Raciniewa prowadziły między innymi droga 39 06 126 Z z Łoży i 39 06 127 Z z Wyczech. Dwie kolejne pozycje to dojazd od drogi 39 476 oraz odcinek w stronę Przygórza. To dawne oznaczenia. [95](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ### Wakacje i ferie w świetlicy
 
@@ -682,7 +682,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **30 IX 2025** — W Raciniewie zameldowane są 132 osoby. [60](https://bip.czarne.pl/pobierz/13271#page=11)
 
-**2025** — Naprawa dachu świetlicy. Do Wyczechów jeździ trzynaścioro dzieci. [101](https://bip.czarne.pl/pobierz/13669#page=149)
+**2025** — Naprawa dachu świetlicy. Do Wyczech jeździ trzynaścioro dzieci. [101](https://bip.czarne.pl/pobierz/13669#page=149)
 
 **4 XII 2026** — W planie na gabloty 4500 zł. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [102](https://bip.czarne.pl/pobierz/14108#page=7)
 
@@ -1233,7 +1233,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Wykaz przedsięwzięć w ramach funduszu sołeckiego, s. 2 załącznika, obraz 7, część V. Dwie pozycje klasyfikacji budżetowej dla gablot. Plan po zmianach. — Sprawdzono na obrazie strony · XII 2026
 
 103. [Gromady Olszowo i Raciniewo · 1948–1949](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434531&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
-   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0/1.1/6. Zestawienia dla dwóch gromad. Dla Łoży i Grodziska jednostka 4, dla Wyczechów i Zalesia jednostka 7. — Opis archiwalny, bez skanów · XII 2026
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0/1.1/6. Zestawienia dla dwóch gromad. Dla Łoży i Grodziska jednostka 4, dla Wyczech i Zalesia jednostka 7. — Opis archiwalny, bez skanów · XII 2026
 
 104. [Gmina Łoża · rolnictwo i osadnictwo](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
    Dział Gospodarki Gminnej. 27/804/0/1.3/25 i 26 z 1948 r. oraz 28 z 1949 r. Wykazy osadników rolnych, spis zwierząt, użytki i zasiewy. Zasięg gminny. — Opis archiwalny, bez skanów · XII 2026
