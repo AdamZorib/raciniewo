@@ -22,7 +22,7 @@ Friedrich Lorentz zestawił w jednym akapicie nadanie, obmiar i wystawienie nowe
 
 ### Cztery włóki nadwyżki
 
-Kiedy mierniczy skończyli pracę, granice pozostały na swoim miejscu. Zmienił się wynik rachunku. W ich obrębie znaleziono jeszcze cztery włóki. Wykupiono je od Zakonu za 40 grzywien. Z samego zdania nie wynika jasno, kto płacił: ojciec czy synowie. Wszystkie 46 włók objęto tym samym prawem chełmińskim i obowiązkiem służby. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Kiedy mierniczy skończyli pracę, w obrębie starych granic doliczyli się jeszcze czterech włók. Za nadwyżkę zapłacono 40 grzywien. W zdaniu o zakupie pisarz użył liczby mnogiej. Najpewniej miał na myśli obu braci, bo to do nich wielokrotnie wraca w całym akcie. Przy samej zapłacie nie powtórzył ich imion. Wszystkie 46 włók objęto tym samym prawem chełmińskim i obowiązkiem służby. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Pisarz przewidział nawet, co się stanie, jeśli przy następnym pomiarze zabraknie tych czterech włók. Zakon zastrzegł sobie, że nie będzie musiał wyrównywać różnicy. Ten drobny warunek zachował się dzięki temu, że bracia stracili dokument ojca. O rozmiarach samego pożaru przywilej milczy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -31,6 +31,20 @@ Friedrich Lorentz wrócił do Raciniewa dwie strony dalej. Licząc dobra rycersk
 ![Ziemia za czterdzieści grzywien](assets/pomiar.webp)
 
 W dolnej części strony 163 można odnaleźć rzymskie XLII oraz słowa „vyr huben”, czyli cztery włóki. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Dwaj Wilhelmowie na przełomie stron
+
+Ostatni wiersz na stronie 163 wymienia wielkiego komtura Wilhelma von Helfinsteyn. Tuż po nim stoi jeszcze raz „Wilhelm”. Trzeba przewrócić kartkę, żeby przeczytać, że drugi Wilhelm to Folkolt, komtur człuchowski. Dalej pojawiają się kapelan Arnold Stapil, Bertold von Truchtburg i Ebirhard von Wallenfels. Na końcu stoją imiona dwóch pisarzy, Hewke i Henricus. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Bracia i spalony dokument](assets/akt181.jpg)
+
+Na s. 163 od słów „155. Rutenberge” zaczyna się przywilej. Nad nim koniec innego dokumentu. Na dole karty wiersz urywa się po drugim imieniu Wilhelm. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Dwaj Wilhelmowie](assets/akt182.jpg)
+
+U góry s. 164 stoi nazwisko Folkolt. Dalej kapelan, towarzysze i pisarze. Poniżej rozpoczyna się już kolejny akt. Daty z innych wpisów nie dotyczą Raciniewa. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Ci ludzie pojawiają się też w dokumentach dotyczących innych ziem. W regeście aktu wystawionego w Tolleinen 21 września 1398 roku znajdujemy wielkiego komtura, kapelana, obu towarzyszy i parę pisarzy. Wśród świadków jest tam również wielki marszałek Wernher von Tettingen. Podobieństwo obu list dobrze pasuje do datowania przywileju Raciniewa na przełom XIV i XV wieku. Dzień i rok należą wyłącznie do aktu z Tolleinen. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [92](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html)
 
 ### Owies, wosk i denar
 
@@ -212,7 +226,29 @@ Pismo z 10 stycznia opublikowano 30 stycznia 1884 roku. Wielkość obu obszarów
 
 Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzech domach gminy wiejskiej żyło zaledwie szesnaście osób, wszystkie wyznania ewangelickiego. Cztery strony dalej na czytelnika czeka następny Ruthenberg. W 26 domach obszaru dworskiego naliczono 246 osób, w tym 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
-Wynik dla obu jednostek to 262 osoby. W liczbach dotyczących dworu mieścili się także ludzie mieszkający poza jego głównym podwórzem. *Słownik geograficzny* wymienia w tym kontekście Bärenwalderhütte i Grünhof oraz odnotowuje młyn parowy. Dawna granica administracyjna sięgała daleko za ostatnie zabudowania zwartej wsi. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+### Jak znaleźć 91 osób w przypisie
+
+Wiersz 70 opisuje gminę wiejską o powierzchni 78 hektarów. Dziewięciu mężczyzn i siedem kobiet tworzyło łącznie pięć gospodarstw domowych. W rubrykach parafii czytamy Elsenau i Hammerstein, czyli Olszanowo i Czarne. W rubryce urzędu stanu cywilnego widnieje Loosen, dzisiejsza Łoża. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Gmina na 78 hektarach](assets/spis160.jpg)
+
+Na s. 160 numer 70 prowadzi do gminy z 59 ha gruntów ornych i 3 ha łąk. Liczby mieszkańców szukaj pod tym samym numerem na sąsiedniej stronie. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Pięć gospodarstw w trzech domach](assets/spis161.jpg)
+
+S. 161. Czytaj od prawego marginesu w lewo. W kolumnie 17 suma 16 osób. Dalej na lewo pięć gospodarstw domowych i trzy budynki. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Pod numerem 131 spisano 1655 hektarów obszaru dworskiego. Dopiero u dołu strony 164 drobny druk zdradza, skąd wzięło się tyle domów. Bärenwalderhütte razem z Grünhof miały ich dziesięć i 91 mieszkańców. Przy młynie parowym, po niemiecku *Dampfmühle*, zapisano sześć domów z 64 mieszkańcami. Obie liczby zawierają się już w 246 osobach z tabeli. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
+
+![Drugi Ruthenberg i przypis 131](assets/spis164.jpg)
+
+Tu potrzebne są dwa miejsca na jednej stronie. Górna tabela podaje powierzchnię, a przypis 131 osobno wylicza osady z liczbą domów i mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Kto mieszkał w obrębie dworu](assets/spis165.jpg)
+
+Wiersz 131 na s. 165. W 42 gospodarstwach mieszkało 117 mężczyzn i 129 kobiet. W kolumnach wyznaniowych 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Po odjęciu obu grup zostaje dziesięć domów i 91 osób w pozostałej części obszaru dworskiego. To wynik odejmowania. Liczba 91 pojawia się więc dwukrotnie, raz w druku i raz w naszym rachunku. Łącznie z gminą wiejską oba wpisy obejmują 262 osoby, 29 domów i 47 gospodarstw domowych. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ### Rozchodnik przy szosie
 
@@ -238,7 +274,7 @@ Elbląska „Altpreussische Zeitung” z 23 marca 1893 roku. Wiadomość o Ruthe
 
 ### Koniczyna, łąka i miejsce na dom
 
-Opracowanie o cmentarzu przykościelnym przytacza księgę adresową z 1891 roku: 710 hektarów i nazwisko Krafft. Tej księgi nie widzieliśmy, a wiadomość trudno pogodzić z innymi. W 1885 roku obszar dworski liczył 1655 hektarów, a o sprzedaży dominium prasa doniosła dopiero w 1893 roku. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) W listopadzie 1895 roku w grudziądzkiej gazecie *Der Gesellige* ukazało się ogłoszenie podpisane przez Miethkego. Powołując się na zgodę Królewskiej Komisji Generalnej, zapowiadał wydzielenie z części majątku mniejszych gospodarstw rentowych. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up)
+Opracowanie o cmentarzu przykościelnym przytacza księgę adresową z 1891 roku: 710 hektarów i nazwisko Krafft. Tej księgi nie widzieliśmy. W 1885 roku obszar dworski liczył 1655 hektarów, ale jego granice administracyjne nie musiały pokrywać się z granicami gospodarstwa jednego właściciela. W 1893 roku prasa doniosła o sprzedaży dominium. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) W listopadzie 1895 roku w grudziądzkiej gazecie *Der Gesellige* ukazało się ogłoszenie podpisane przez Miethkego. Powołując się na zgodę Królewskiej Komisji Generalnej, zapowiadał wydzielenie z części majątku mniejszych gospodarstw rentowych. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up)
 
 ![Grunty pod koniczynę i ziemia po lesie](assets/renta.webp)
 
@@ -300,6 +336,12 @@ Połączone wiersze z dwóch stron księgi adresowej z 1903 roku. Przy porównan
 
 17 stycznia 1905 roku ta sama gazeta zamieściła wakat w nowo założonej szkole ewangelickiej. Kandydat miał zgłosić się do powiatowego inspektora szkolnego Lettaua w Człuchowie. Między tymi wiadomościami upłynęło niewiele ponad sto dni. Pozwalają one datować organizację placówki na przełom lat 1904 i 1905. Dzień pierwszej lekcji pozostaje nieznany. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up)
 
+### Trzy teczki jednej szkoły
+
+W inwentarzu archiwalnym pod dwoma tytułami pojawia się zaskakujący dopisek „Racimiewo”. Najłatwiej znaleźć akta po niemieckim *Ruthenberg* i wspólnej części sygnatury **55/907/0/2.1.2.5/**. W jednym ciągu stoją trzy numery. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**5751** obejmuje sprawy budowlane z lat 1902–1942. **5752** dotyczy organizacji nauki, zatrudniania i spraw osobowych nauczycieli w latach 1904–1941. Pod **5753** znajdują się sprawy uposażenia szkoły i dochodów nauczycieli z lat 1904–1922. Opis pierwszej teczki cofa historię starań o budynek do 1902 roku. Do ustalenia daty pierwszych zajęć potrzebna jest lektura akt. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
+
 ![Poszukiwany nauczyciel](assets/etat.webp)
 
 Pod koniec wykazu wolnych posad pojawia się „neugegründeten Schule zu Ruthenberg” — nowo założona szkoła w Raciniewie. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
@@ -358,7 +400,15 @@ Leksykon Meyersa zaczyna od tych samych liczb. Dopiero dalej wyjaśnia, że w 37
 
 25 maja 1927 roku z obszaru dworskiego Raciniewa przekazano do Bińcza jeszcze 1,1661 ha. 30 września 1928 roku obszar dworski włączono do gminy wiejskiej Ruthenberg. Odtąd oba tereny miały wspólną administrację. [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Ostatnie liczby osobnego obszaru dworskiego pochodzą z urzędowego wykazu z 1927 roku: 1050,5811 ha i 268 mieszkańców według spisu z 1925 roku. Jeśli granice się nie zmieniły, na dawną gminę wiejską przypadały wtedy około 334 z 602 osób. To nasz rachunek, nie liczba ze źródła. Statystyka szkół ludowych z 1 maja 1927 roku notuje w Ruthenbergu szkołę ewangelicką z jednym nauczycielem i 32 uczniami: piętnastoma chłopcami i siedemnastoma dziewczętami. [84](https://archive.org/details/zpsl-67) [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+W urzędowym wykazie z 1927 roku przy obszarze dworskim zapisano 1050,5811 ha i 268 mieszkańców według spisu z 1925 roku. Odejmując 268 od 602, otrzymujemy 334. To przybliżenie dla dawnej gminy wiejskiej. W międzyczasie przenoszono grunty między jednostkami, więc granice w obu tabelach mogły nie być identyczne. [84](https://archive.org/details/zpsl-67) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Piętnaście i siedemnaście
+
+1 maja 1927 roku w szkole ewangelickiej był jeden nauczyciel, jedna klasa i 32 dzieci. Z piętnastu chłopców czternastu było ewangelikami, jeden katolikiem. Wśród siedemnastu dziewczynek było czternaście ewangeliczek i trzy katoliczki. Przy nazwie szkoły widnieje więc jedno wyznanie, a w rubrykach dzieci dwa. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+![Klasa w maju 1927 roku](assets/szkola27.jpg)
+
+Wiersz 348 między Runow i Ryschau. W kolumnach 9–11 podano oddzielnie chłopców, dziewczynki i całą klasę. Powiększ stronę, żeby odczytać drobne nagłówki. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 Dwie drobne wzmianki pokazują wieś od innej strony. Jesienią 1912 roku pod Ruthenbergiem biwakowało wojsko na manewrach. Toruńska gazeta odnotowała śmierć jednego z żołnierzy na tym biwaku. W kalendarzu na 1930 rok Ruthenberg figuruje wśród sześciu schronisk młodzieżowych powiatu człuchowskiego. Gdzie we wsi mieściło się schronisko, nie wiemy. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254)
 
@@ -367,6 +417,12 @@ W tomie spisowym wydanym w Berlinie w 1930 roku pod numerem 62 jest już jedna g
 ![Dwie daty w nagłówku tabeli](assets/spis25.webp)
 
 Wiersz 62, Ruthenberg. W wykazie części gminy u dołu oryginalnej strony wymieniono również majątek Bärenhütte, kolonię Bärenwalderhütte i cegielnię. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+![Trzy miejsca pod numerem 62](assets/lex1930.jpg)
+
+Wykaz pod tabelą zaczyna opis pozycji 62 na końcu lewej kolumny. Ostatnie litery i słowo Ziegelei trzeba odszukać na samej górze prawej. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+Na 1733,4 hektara przypadało 311 mężczyzn i, po odjęciu od ogółu, 291 kobiet. Przy głównym wpisie parafią katolicką jest Hammerstein. Tymczasem obie osady przy hucie mają osobną adnotację *kth Ksp Heinrichswalde*. Kto tropi w księgach katolickich rodzinę z majątku Bärenhütte lub kolonii Bärenwalderhütte, powinien zatem sprawdzić również parafię w Uniechowie. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 W nazwach obu części huty pojawia się teraz różnica. Majątek zapisano krócej, jako *Bärenhütte*. To pod tą nazwą można odnaleźć dzisiejszą Biernatkę na niemieckiej mapie. Zestawienie Michaela Rademachera podaje dla gminy Ruthenberg 500 mieszkańców w roku 1933 i 433 w 1939. Przy porównaniu z wcześniejszymi liczbami trzeba więc wrócić do granic i wykazów osad. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [44](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [46](https://adamzorib.github.io/biernatka/) [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -384,6 +440,8 @@ Kamienny krzyż upamiętniał Linę Schröder, zmarłą 17 stycznia 1928 roku, s
 
 Erika Janke z domu Kutz urodziła się 27 stycznia 1911 roku. Przyszła na świat w Mariensee w powiecie chodzieskim. Potem rodzina przeniosła się na ojcowiznę w Briesenitz w powiecie wałeckim. Gdy ojciec kupił gospodarstwo w Ruthenbergu, córka umiała już ciężko pracować. W pisanej po latach relacji wspominała z uznaniem rozmiary i urodę nowego gospodarstwa. Zaraz potem dopisała, co ta przeprowadzka znaczyła dla jej nauki. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
+W liście łatwo przenieść jedną liczbę o wieś za daleko. Sto czterdzieści mórg miało gospodarstwo w Briesenitz. Dopiero w następnym zdaniu autorka przenosi się do Ruthenbergu. Dla nowego gospodarstwa nie podaje liczby mórg. Jego rozmiar oddaje przez to, ile rąk trzeba było do pracy. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
+
 > „Każda para rąk była potrzebna, żebyśmy dali radę”.Erika Janke z domu Kutz, wspomnienie opublikowane w marcu 1992 roku, s. 7. Przekład z niemieckiego.
 
 W Raciniewie pozostała do dwudziestego piątego roku życia. W 1936 roku wyszła za mąż i przeniosła się do Buchholz. Ze wspomnienia nie sposób wyczytać, które dokładnie grunty należały do jej ojca. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
@@ -398,9 +456,9 @@ Spis telefoniczny z 1942 roku. Nazwiska ułożono alfabetycznie, dlatego kolejne
 
 W październiku 1939 roku do pracy na tutejszych polach skierowano dwudziestu polskich jeńców z obozu Stalag II B Hammerstein w Czarnem. W kolejnych latach w Raciniewie pracowali przymusowo ludzie różnych narodowości. Gminny opis podaje liczebność pierwszego komanda, lecz nie wymienia jego członków z nazwiska. Innego źródła tej wiadomości nie znaleźliśmy. [4](https://czarne.pl/solectwo-raciniewo.html)
 
-W inwentarzu Archiwum Państwowego w Szczecinie zachował się osobny ślad wojennych losów gruntów. Teczka z lat 1939–1941 nosi tytuł *Ankaufssache Ruthenberg Weile-Balkan Kreis Schlochau*. Opis sprawy kupna nie przesądza o jej wyniku. Nie pozwala też ustalić, w których gospodarstwach pracowali jeńcy. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+W inwentarzu Archiwum Państwowego w Szczecinie zachował się osobny ślad wojennych losów gruntów. Teczka z lat 1939–1941 nosi tytuł *Ankaufssache Ruthenberg, Weile-Balkan Kreis Schlochau*. W katalogu ma sygnaturę 65/73/0/23.2/6047. Opis sprawy kupna nie przesądza o jej wyniku. Nie pozwala też ustalić, w których gospodarstwach pracowali jeńcy. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-W lutym 1945 roku w okolicy trwały ciężkie walki. Według historii gminy 25 lutego wieś zajęli żołnierze radzieckiej 19. Armii 2. Frontu Białoruskiego. To jedyna podstawa tej daty, w drukach z epoki jej nie znaleźliśmy. Dla ludzi przywiezionych tu do pracy pod przymusem w 1945 roku skończyła się niewola. [4](https://czarne.pl/solectwo-raciniewo.html)
+W lutym 1945 roku w okolicy trwały ciężkie walki. Według historii gminy 25 lutego wieś zajęli żołnierze radzieckiej 19. Armii 2. Frontu Białoruskiego. To jedyna podstawa tej daty, w drukach z epoki jej nie znaleźliśmy. Nie udało się dotąd ustalić indywidualnych losów jeńców skierowanych tu w 1939 roku. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 ## 1945–2026 · Co zostało po pałacu
 
@@ -416,7 +474,15 @@ Co stało się z pałacem? Inwentaryzacja z 1979 roku mówi, że został „cał
 
 Po zmianie granic wieś znalazła się w Polsce. Dzieje wyjazdów niemieckich mieszkańców i przyjazdów polskich rodzin można badać w dwóch zespołach dokumentów. Pierwszy pozostawił człuchowski oddział Państwowego Urzędu Repatriacyjnego, drugi powojenna gmina Łoża, do której należało Raciniewo. W oddziale archiwum w Słupsku skatalogowano akta tej gminy z lat 1946–1954. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
-Wykazy zespołów archiwalnych wskazują, gdzie szukać dalej. Brakuje jeszcze odczytanych dokumentów, które pozwoliłyby ustalić, kto i kiedy zamieszkał w konkretnym domu. Jedną z pierwszych dokładnych dat z życia nowej wspólnoty zachowała za to parafia. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
+Poszukiwania rodziny można zacząć od zespołu **27/804/0**. W dziale gospodarczym gminy Łoża zachowały się wykazy osadników rolnych i spisy zasiewów. Zestawienia dla poszczególnych gromad są w dziale ogólnoorganizacyjnym, dane o ludności i budynkach w administracyjnym. Na poziomie powiatu do porównania służą wykazy z 1947 roku w zespole **65/323/0**. Inwentarze wskazują rodzaj materiału. Dopiero lektura poszczególnych wykazów pokaże, które rodziny z Raciniewa w nich ujęto. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+### Co zamówić w czytelni w Słupsku
+
+Najlepszy punkt wyjścia to **27/804/0/1.1/6**. Tytuł teczki z lat 1948–1949 łączy Raciniewo z Olszowem. Łożę przypisano do Grodziska, a Wyczechy do Zalesia. Kto porównuje przedwojenne i powojenne liczby mieszkańców, powinien sprawdzić, czy zestawienie dla Raciniewa obejmuje również Starą i Leśną Hutę. [103](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434531&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+Wykazy osadników rolnych z 1948 roku mają sygnaturę 27/804/0/1.3/25. Tuż za nimi skatalogowano spis zwierząt. Przy pytaniach o dom warto zacząć od 27/804/0/1.4/32, a potem zajrzeć do dwóch kolejnych jednostek, z lat 1949 i 1950. To opisy akt gminy. Sam katalog nie wymienia w tych trzech teczkach nazwisk ani adresów z Raciniewa. [104](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [105](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434530&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Brakuje jeszcze odczytanych dokumentów, które pozwoliłyby ustalić, kto i kiedy zamieszkał w konkretnym domu. Jedną z pierwszych dokładnych dat z życia nowej wspólnoty zachowała za to parafia. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
 **28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. Do której parafii kościół należał wcześniej, nie ustaliliśmy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
@@ -460,6 +526,24 @@ W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni
 
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
 
+### Stół na dożynkach i lotka sołtysa
+
+5 września 1986 roku „Głos Pomorza” opisał dożynki w Bińczu. Mimo kiepskiej pogody przyszło kilkaset osób. Na placu ustawiono stoły dla kół gospodyń. Wśród sześciu wymienionych stoisk było stoisko Raciniewa. Reporter oglądał hafty, swetry, owoce i warzywa, a goście mogli spróbować ciast. Nie wiadomo, co stało na każdym ze stołów. Za to pośród sołtysów oceniających plony i wieńce reporter wymienił **Ewę Łosińską z Raciniewa**. Według gazety była wówczas jedyną kobietą pełniącą tę funkcję w gminie. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
+Latem 1988 roku Raciniewo wystawiło w Bińczu drużynę do turnieju dziewięciu wsi. Sołtysi rzucali lotką, a wśród konkurencji były też przeciąganie liny i piłowanie drewna. Turniej wygrało Krzemieniewo. W osobnej rywalizacji strażaków zwyciężyły Wyczechy. [96](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+W lipcu tego roku w dzienniku wojewódzkim ukazał się wykaz dróg. Do Raciniewa prowadziły między innymi droga 39 06 126 Z z Łoży i 39 06 127 Z z Wyczechów. Dwie kolejne pozycje to dojazd od drogi 39 476 oraz odcinek w stronę Przygórza. To dawne oznaczenia. [95](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+### Wakacje i ferie w świetlicy
+
+W sierpniu 1996 roku „Głos Słupski” donosił, że na kolonie wyjechało niewiele dzieci z gminy. W ośmiu wsiach, wśród nich w Raciniewie, instruktorzy z Czarnego i opiekunowie świetlic prowadzili zajęcia dwa razy w tygodniu. W lipcu dzieci poznawały różne dziedziny sztuki. Na sierpień zaplanowano wystawianie bajek. Pół roku później ta sama gazeta zapowiadała na zakończenie ferii ogniska z pieczeniem kiełbasek. Raciniewo znów jest na liście. [97](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16) [98](https://bibliotekacyfrowa.eu/Content/28584/31450-0001.pdf#page=12)
+
+### Dlaczego pól Raciniewa trzeba szukać pod Łożą
+
+W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprzedaż nieruchomość o nazwie „Łoża”. Większość ziemi leżała jednak w obrębie Raciniewo. Z 633,22 ha na Łożę przypadało 201,63 ha, na Biernatkę 73,97 ha, a na Raciniewo aż 357,62 ha. Wymieniono działki **80/1, 87/2, 92, 94, 101 i 103**, objęte wówczas księgą wieczystą nr 22617 w Człuchowie. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+
+24 maja ogłoszono przetarg wyznaczony na 12 czerwca. Cena wywoławcza za całość wynosiła 1 021 300 zł. W wydaniu z 29 czerwca wyznaczono termin 18 lipca i kwotę 729 500 zł. Co ciekawe, za każdym razem ogłaszano „trzeci” przetarg. Na podstawie tych ogłoszeń można porównać ceny i numery gruntów. Losy sprzedaży pozostają otwarte. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+
 ### Widok z góry
 
 Na zdjęciu Andrzeja Remusa dobrze widać zakręt drogi, mur i schody. Przy kościele zachowały się ślady dawnego cmentarza. Współczesny cmentarz znajduje się na sąsiedniej działce. W oddali, ponad koronami drzew, zaczynają się otwarte pola. [58](https://commons.wikimedia.org/wiki/File:Raciniewo_3.jpg) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
@@ -482,7 +566,11 @@ W gminnym zestawieniu osób zameldowanych na pobyt stały i czasowy przez trzy k
 
 ### Gabloty na zdjęcia
 
-Na 2026 rok sołectwo podzieliło 22 362,48 zł z funduszu sołeckiego. Największą pozycją w planie był remont świetlicy wiejskiej za 10 162,48 zł. Przewidziano też zakup piasku na plac zabaw, piłkarzyków i kwiatów. Na gabloty na zdjęcia zarezerwowano trzy tysiące złotych. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
+W 2025 roku w Raciniewie naprawiono dach świetlicy. W tym samym raporcie znajdziemy dzieci dojeżdżające stąd do szkoły w Wyczechach. 30 września 2024 roku gmina dowoziła ich czternaścioro, rok później trzynaścioro. W tym drugim zestawieniu tylko z Bińcza jeździło do tej szkoły więcej dzieci. [101](https://bip.czarne.pl/pobierz/13669#page=149)
+
+Pierwszy podział 22 362,48 zł funduszu sołeckiego na 2026 rok przewidywał 10 162,48 zł na remont świetlicy i 3000 zł na gabloty na zdjęcia. W zarządzeniu z 4 grudnia kwota całego funduszu pozostała taka sama. Największą pozycją jest w nim zagospodarowanie terenu przed świetlicą za 10 862,48 zł. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [102](https://bip.czarne.pl/pobierz/14108#page=7)
+
+Na gabloty przypadają już **4500 zł**. W wykazie trzeba dodać dwie kwoty, 4438,50 zł i 61,50 zł. Pozostałe pieniądze zaplanowano m.in. na spotkania, piłkarzyki, piasek na plac zabaw i zieleń. Dokument mówi o przeznaczeniu środków. Datę zawieszenia gablot mogłaby potwierdzić fotografia albo relacja mieszkańców. [102](https://bip.czarne.pl/pobierz/14108#page=7)
 
 Sołectwo działa na podstawie statutu uchwalonego przez Radę Miejską w Czarnem 21 listopada 2007 roku. [89](https://bip.czarne.pl/dokumenty/5635)
 
@@ -536,6 +624,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1895–1898** — Majątek sprzedaje ziemię w parcelach. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up) [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up)
 
+**1902–1942** — Akta szkoły w trzech teczkach. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
 **1904–1905** — Wiadomości o utworzeniu miejscowej szkoły. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
 
 **1 XII 1905** — Spis obejmuje 583 osoby, także mieszkańców cegielni. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
@@ -547,6 +637,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1914** — Telefon w zarządzie dóbr von Kocha i w mleczarni. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 **16 VI 1925** — Spis ludności opublikowany w układzie gmin z 1930 roku. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+**1 V 1927** — W miejscowej szkole piętnastu chłopców i siedemnaście dziewczynek. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 **1928** — Na Przygórzu powstaje mały cmentarz ewangelicki. [47](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo-przygorze-cmentarz-2.html)
 
@@ -578,11 +670,21 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **15 VI 1979** — Inwentaryzacja parku: po pałacu zostały ślady fundamentów. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
+**5 IX 1986** — Relacja z dożynek w Bińczu. Raciniewo ma własne stoisko. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
+**VII–VIII 1988** — Wykaz dróg i turniej dziewięciu wsi. [95](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [96](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+**1996–1997** — Letnie i zimowe spotkania w świetlicy. [97](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16) [98](https://bibliotekacyfrowa.eu/Content/28584/31450-0001.pdf#page=12)
+
+**V–VII 2000** — Sześć działek w ogłoszeniach pod nazwą Łoża. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+
 **22 XII 2024** — Poświęcenie kościoła po remoncie. [59](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
 **30 IX 2025** — W Raciniewie zameldowane są 132 osoby. [60](https://bip.czarne.pl/pobierz/13271#page=11)
 
-**2026** — Środki na remont świetlicy i gabloty na zdjęcia. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
+**2025** — Naprawa dachu świetlicy. Do Wyczechów jeździ trzynaścioro dzieci. [101](https://bip.czarne.pl/pobierz/13669#page=149)
+
+**4 XII 2026** — W planie na gabloty 4500 zł. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [102](https://bip.czarne.pl/pobierz/14108#page=7)
 
 ## Liczby, nazwy, osoby
 
@@ -644,7 +746,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Dieckmann** — Pastor z Olszanowa, nadzorował szkołę.
 
+**Folkolt, Wilhelm** — Komtur człuchowski, świadek odnowienia przywileju.
+
 **Gembicki, Wawrzyniec** — Arcybiskup, który włączył świątynię w skład dekanatu.
+
+**Hewke i Henricus** — Pisarze wymienieni na końcu przywileju.
 
 **Hirsch, Hermann** — Ogłosił termin sprzedaży działek w czerwcu 1897 roku.
 
@@ -657,6 +763,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Kutz i Gustav Paetz** — Abonenci centrali w Łoży.
 
 **Lettau** — Powiatowy inspektor szkolny w Człuchowie.
+
+**Łosińska, Ewa** — Sołtys Raciniewa w relacji z dożynek w Bińczu w 1986 r.
 
 **von Mehling, Karl i Karl** — Ojciec i syn w wykazie z lat siedemdziesiątych XVIII wieku.
 
@@ -714,9 +822,9 @@ Sprawdź też wykaz Westpreussen.de. Przy oddziale archiwum w Słupsku wymienia 
 
 ### Tropy do sprawdzenia
 
-Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
+Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych podajemy wskazówki do dalszych poszukiwań.
 
-1. Paul Panske, Handfesten der Komturei Schlochau, s. 164: zakończenie przywileju ze świadkami. Wydania nie udało się otworzyć, znamy tylko dwa wycinki strony 163. Tam też trzeba sprawdzić, kto według dokumentu zapłacił 40 grzywien. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+1. Pełne zakończenie przywileju jest już w czytelni. Kiedy Wilhelm Folkolt i dwaj pisarze występują razem w innych datowanych aktach? Mogłoby to zawęzić czas wystawienia dokumentu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [92](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html)
 
 2. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 366, oraz wizytacja Trebnica z 1653 roku. Tu może być jedyny opis dawnego kościoła katolickiego. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
@@ -730,17 +838,21 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 7. Księgi adresowe dóbr z lat 1891, 1909, 1912 i 1922. Tylko z opracowania znamy nazwisko Krafft, imiona Spohna i von Kocha oraz inspektora Stinshoffa. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
-8. Gemeindelexikon z 1885 roku i tom z 1930 roku. Skanów nie udało się otworzyć, numery stron i opis nagłówków pozostają niesprawdzone. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+8. Oba leksykony można już porównać na skanach. Gdzie dokładnie stały domy opisane w 1885 roku przy młynie parowym i które późniejsze wpisy obejmują Grünhof? [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 9. Mleczarnia parowa w Ruthenbergu. Ogłoszenia w „Molkerei-Zeitung” z lat około 1910–1921 znamy tylko z tekstu rozpoznanego maszynowo, dlatego nie weszły do kroniki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 10. Jeńcy ze Stalagu II B w październiku 1939 roku i zajęcie wsi 25 lutego 1945 roku. Jedyną podstawą jest strona gminy. Potrzebne są akta obozu i dzienniki bojowe. [4](https://czarne.pl/solectwo-raciniewo.html)
 
-11. Kiedy i jak zniszczono pałac. Inwentaryzacja z 1979 roku mówi o zniszczeniu po wojnie i rozbiórce, program z 2015 roku o pożarze w 1945 roku. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
+11. Kiedy i jak zniszczono pałac? Inwentaryzacja z 1979 roku mówi o zniszczeniu po wojnie i rozbiórce, program z 2015 roku o pożarze w 1945 roku. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
 12. Do której parafii katolickiej należał kościół między 1946 a 1974 rokiem. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
-13. Teczka o kupnie gruntów z lat 1939–1941 oraz akta gminy Łoża i urzędu repatriacyjnego. Znamy tylko opisy katalogowe. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+13. Jak zakończyła się sprawa zakupu gruntów z lat 1939–1941? Co zapisano o przyjeździe powojennych mieszkańców w aktach gminy Łoża i urzędu repatriacyjnego? Znamy opisy katalogowe. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+14. Czy w aktach szkoły z lat 1902–1942 zachowały się plan budynku i data rozpoczęcia zajęć? [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+15. Kto pamięta stoisko w Bińczu albo tytuł bajki granej w świetlicy? Do datowania zdjęć przydadzą się notatki z 1986 i 1996 roku. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [97](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16)
 
 ## Mapa okolicy
 
@@ -772,24 +884,50 @@ W 1877 roku na drodze z Raciniewa do Domisławia wykazano przejazd na kilometrze
 
 Siedziba dawnej parafii ewangelickiej. W 1904 roku pastor Dieckmann otrzymał nadzór nad szkołą, którą właśnie zamierzano założyć w Raciniewie. [16](https://archive.org/details/10000859bsb/page/n92/mode/1up) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up)
 
+## Z Raciniewa do Biernatki
+
+Wybierz punkt na mapie lub rozwiń nazwę. Numery dodano do fragmentu dawnego arkusza w skali 1∶25 000. Położenie punktów jest orientacyjne. [44](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Raciniewo (Ruthenberg)
+
+Nazwa wsi biegnie wzdłuż drogi. W starszych spisach pod tą samą nazwą występują dwie jednostki. Śladem tej różnicy są osobne wiersze z 1885 roku.
+
+### Łoża (Loosen)
+
+U góry arkusza leży Łoża. To tutaj prowadzi trop z rubryki Standesamt. Przy poszukiwaniu aktów z Raciniewa zacznij od tej nazwy urzędu.
+
+### Cegielnia (Zgl. · Ziegelei)
+
+Na północ od drogi skrót Zgl. oznacza cegielnię. W 1905 roku pod nazwą Ziegelei spisano w gminie trzy domy i dziewiętnaście osób.
+
+### Majątek w Biernatce (Gut Bärenhütte)
+
+Przy końcu drogi widać zabudowania majątku. Leksykon odróżnia Gut Bärenhütte od kolonii Bärenwalderhütte. Obydwie przypisano do jednej gminy.
+
 ## Ruthenberg im Kreis Schlochau
 
 Raciniewo, ehemals Ruthenberg im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der undatierten Handfeste heißt der Ort Rutenberge. Herman und Nitze von Butzkendorff baten Konrad von Jungingen um die Erneuerung der verbrannten Urkunde ihres Vaters. Eine Vermessung hatte außer den 42 verliehenen Hufen vier weitere ergeben. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
 Die erhaltene Fachwerkkirche stammt aus dem Jahr 1680. Sie war eine Filialkirche von Elsenau, heute Olszanowo. Für die Familienforschung sind die evangelischen Kirchenbücher von 1775 bis 1830 und die Unterlagen des Standesamts Loosen von Bedeutung. Der Index zur Landesaufnahme von 1772/73 führt den Ort unter Ruttenberg. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej) [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625) [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [13](https://www.odessa3.org/collections/land/wprussia/)
 
+In der Volkszählung vom 1. Dezember 1885 stehen zwei Einträge. Die Landgemeinde Ruthenberg zählte 16 Einwohner in drei Häusern. Im Gutsbezirk lebten 246 Menschen. Davon entfielen 91 auf Bärenwalderhütte mit Grünhof und 64 auf die Dampfmühle. Die Fußnote zu Nummer 131 steht auf Seite 164. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
 Im März 1893 wurde das Dominium Ruthenberg für 250 000 Mark verkauft. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) In den folgenden Jahren wurden Teile des Gutes parzelliert. Anzeigen nennen die Preise, die Bahnhöfe und sogar die Möglichkeit, während der Bauzeit kostenlos zu wohnen. Im Herbst 1904 wurde dem Pfarrer in Elsenau die Aufsicht über die geplante Schule übertragen. Im Januar 1905 war die Lehrerstelle ausgeschrieben. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_096_264459/page/n6/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
 
 Die Volkszählung von 1910 ergab 374 Einwohner in der Landgemeinde und 194 im Gutsbezirk. Die Bewohner der Kolonie und des Gutes Bärenwalderhütte sind in diesen Zahlen enthalten. 1928 wurde der Gutsbezirk Ruthenberg in die Landgemeinde eingegliedert. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://www.meyersgaz.org/entrypdf/20656072) [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Die Schulakten sind unter Ruthenberg und der abweichenden Schreibweise „Racimiewo“ verzeichnet. Die Signaturen 55/907/0/2.1.2.5/5751 bis 5753 betreffen Bau und Ausstattung der Schule sowie die Lehrkräfte. Am 1. Mai 1927 besuchten fünfzehn Jungen und siebzehn Mädchen die evangelische Schule. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+Erika Janke, geborene Kutz, erinnerte sich 1992 an die Arbeit auf dem Hof ihres Vaters. Die Angabe von 140 Morgen bezieht sich auf den früheren Hof in Briesenitz. Für Ruthenberg nennt sie keine Fläche. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
 Nach Angaben der Gemeinde mussten im Oktober 1939 zwanzig polnische Kriegsgefangene aus dem Stalag II B Hammerstein in der Landwirtschaft arbeiten. Am 25. Februar 1945 nahm, ebenfalls nach dieser Quelle, die Rote Armee das Dorf ein. 1946 wurde die Kirche als katholisches Gotteshaus geweiht. Im April 1947 erschien der polnische Ortsname Raciniewo im Amtsblatt der Woiwodschaft, im August im Monitor Polski. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [4](https://czarne.pl/solectwo-raciniewo.html) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
 
 ## Źródła i opracowania
 
-Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach. W grudniu 2026 roku każdą pozycję otwarto ponownie i porównano z tekstem kroniki. Zielony znacznik oznacza, że źródło odczytano, i mówi, w jaki sposób. Pomarańczowy oznacza, że źródła nie udało się wtedy otworzyć albo że znamy tylko jego opis.
+Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publikacji. Przy aktach archiwalnych opis katalogowy pozwala wskazać sygnaturę, ale treść teczki wymaga osobnego sprawdzenia. Pomarańczowo oznaczamy pozycje wymagające dalszej weryfikacji.
 
 1. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
-   Gdańsk 1921, nr 155, s. 163–164, obrazy 181–182. Odnowiony przywilej Rutenberge. W czytelni dwa wycinki strony 163. — Wydania nie udało się otworzyć w XII 2026 · porównano tylko wycinki strony 163 w czytelni, strony 164 nie oglądano
+   Paul Panske, Gdańsk 1921, nr 155, s. 163–164. Pełny tekst odnowienia, łącznie z zakończeniem i listą świadków. W czytelni oba wycinki oraz strony 163 i 164. — Sprawdzono na obrazie strony · XII 2026
 
 2. [Friedrich Lorentz, Die Bevölkerung der Kaschubei zur Ordenszeit](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57) · DE  
    Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 55. Datowanie pomiaru gruntów i przywileju. Na s. 57 druga wzmianka: Ruthenberg wśród pięciu dóbr w rękach słowiańskich w południowo-zachodniej części komturii. — Sprawdzono na obrazie strony · XII 2026
@@ -864,7 +1002,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    30 I 1884, s. 20, pkt 10. Dwa obszary włączone do dóbr Ruthenberg. — Sprawdzono na obrazie strony · XII 2026
 
 26. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
-   Spis z 1 XII 1885, s. 160, nr 70 i s. 164, nr 131. Gmina wiejska oraz obszar dworski Ruthenberg. — Skanu nie udało się otworzyć w XII 2026 · liczby zgadzają się z hasłem Słownika geograficznego, numerów stron nie sprawdzono
+   Spis z 1 XII 1885. Dwa wpisy w powiecie Schlochau. S. 160–161, poz. 70, oraz s. 164–165, poz. 131 wraz z objaśnieniem na s. 164. Cztery pełne strony w czytelni. — Sprawdzono na obrazie strony · XII 2026
 
 27. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) · DE  
    Notatki terenowe opracował dr Abromeit. Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89–90. Zestawiono ostatnie i pierwsze wiersze sąsiednich stron. Rok 1887 nie stoi przy dacie dziennej, wynika z układu sprawozdania. — Sprawdzono na obrazie strony · XII 2026
@@ -912,7 +1050,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Wyd. 1912–1913, t. II, s. 656, trzecia kolumna. Zaznaczenie kolorem pochodzi z Meyers Gazetteer. Skróty „Ml., Zgl.” oznaczają młyn i cegielnię. — Sprawdzono na obrazie strony · XII 2026
 
 42. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
-   Berlin 1930, powiat Schlochau, s. 19, gmina nr 62 i wykaz Wohnplätze u dołu strony. Spis z 16 VI 1925. WBC, obraz 39. — Skanu nie udało się otworzyć w XII 2026 · porównano tylko wycinek w czytelni
+   Berlin 1930, powiat Schlochau, s. 19, nr 62. Spis z 16 VI 1925 według granic z 1 XII 1930. Pełna strona z wykazem osad, WBC, obraz 39. — Sprawdzono na obrazie strony · XII 2026
 
 43. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Kopia zestawienia gmin za lata 1925, 1933 i 1939. Dla 1925 r. przyjęto liczbę ze spisu wydanego w Berlinie. — Sprawdzono ze źródłem · XII 2026
@@ -936,16 +1074,16 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Rok 1942, s. 572. Sekcja Loosen, Kr. Schlochau (Pommern). Internet Archive, obraz 586. — Sprawdzono na obrazie strony · XII 2026
 
 50. [Archiwum Państwowe w Szczecinie, sprawa kupna gruntów](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
-   Sygn. 65/73/0/23.2/6047, Ankaufssache Ruthenberg Weile-Balkan Kreis Schlochau, 1939–1941. Inwentarz serii, strona 4. — Opis katalogowy · w XII 2026 nie otwierano ponownie, treści teczek nie znamy
+   Sygn. 65/73/0/23.2/6047, Ankaufssache Ruthenberg, Weile-Balkan Kreis Schlochau, 1939–1941. Inwentarz serii 386571. Zapis katalogowy potwierdza przedmiot sprawy. Wynik wymaga lektury akt. — Opis archiwalny, bez skanów · XII 2026
 
 51. [Program opieki nad zabytkami miasta i gminy Czarne](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=32) · PL  
    Uchwała z 29 XII 2015, Dz. Urz. Woj. Pomorskiego 2016, poz. 317. Park w Raciniewie, s. 32. W wersji z biuletynu opis parku stoi na s. 29. — Pod tym adresem dokument nie otworzył się w XII 2026 · ten sam program czytano w Biuletynie Informacji Publicznej, zob. poz. 70
 
 52. [Państwowy Urząd Repatriacyjny, oddział powiatowy w Człuchowie](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) · AKTA  
-   Inwentarz archiwalny dotyczący przemian ludnościowych po wojnie w skali powiatu. — Opis katalogowy · w XII 2026 nie otwierano ponownie, treści teczek nie znamy
+   Archiwum Państwowe w Szczecinie, 65/323/0. Referat Statystyki i Ewidencji, wykazy z 1947 roku. Referat Przesiedleńczy, materiały o osadnictwie i przydziale gospodarstw. Zakres powiatowy. — Opis archiwalny, bez skanów · XII 2026
 
 53. [Gmina wiejska Łoża, zespół 27/804/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) · AKTA  
-   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 1–76, lata 1946–1954, opis zespołu. — Opis katalogowy · w XII 2026 nie otwierano ponownie, treści teczek nie znamy
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0, 76 jednostek z lat 1946–1954. Dział Gospodarki Gminnej prowadził m.in. wykazy osadników rolnych, a Dział Administracyjny gromadził dane o ludności i budynkach. — Opis archiwalny, bez skanów · XII 2026
 
 54. [Diecezja Koszalińsko-Kołobrzeska, parafia Świętej Rodziny w Bińczu](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) · PL  
    Kościół filialny w Raciniewie, wezwanie i dzień poświęcenia. Parafia erygowana 25 I 1974. Kościół w Raciniewie: nr rej. A-104 z 25 II 1959. — Sprawdzono ze źródłem · XII 2026
@@ -1041,7 +1179,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 406, wykaz obszarów dworskich powiatu Schlochau: nr 45 Ruthenberg, 1050 ha 58 a 11 m², 268 mieszkańców według spisu z 1925 r. — Sprawdzono na obrazie strony · XII 2026
 
 85. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927, cz. 2](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) · DE  
-   S. 76, wiersz 348: Ruthenberg, szkoła ewangelicka, jedna klasa, jeden nauczyciel, 15 chłopców i 17 dziewcząt. — Obraz strony sprawdzony w XII 2026 przez drugą osobę z zespołu
+   S. 76, nr 348, powiat Schlochau. Szkoła w Ruthenbergu, 1 V 1927. Kolumny 7–11 rozdzielają klasy, stopnie nauczania i dzieci. — Sprawdzono na obrazie strony · XII 2026
 
 86. [Heimat-Kalender für den Kreis Dt. Krone, 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254) · DE  
    Wykaz schronisk młodzieżowych Marchii Granicznej. Powiat Schlochau: Baldenburg, Landeck, Prechlau, Ruthenberg, Schlochau, Stremlau. — Sprawdzono na obrazie strony · XII 2026
@@ -1061,6 +1199,48 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 91. [Kronika Łoży](https://adamzorib.github.io/loza/) · PL  
    Siostrzana kronika sąsiedniej wsi. Tam więcej o urzędzie stanu cywilnego, poczcie i telefonie w Loosen. — Siostrzana kronika tego samego zespołu
 
+92. [Preußisches Urkundenbuch · 21 IX 1398, Tolleinen](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html) · DE  
+   Regest PrUB, JS-FS 106 / JH II 1390, Uniwersytet w Hamburgu. Świadkowie i pisarze innego aktu Konrada von Jungingena. Materiał porównawczy do nr 155 u Panskego. — Sprawdzono na stronie · XII 2026
+
+93. [Akta szkoły w Ruthenbergu · 1902–1942](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Szukaj w Archiwach, seria 486219. Trzy sąsiednie pozycje o budynkach (55/907/0/2.1.2.5/5751), nauczycielach (5752) i uposażeniu (5753). W opisach dwóch pierwszych widnieje też pisownia „Racimiewo”. — Opis archiwalny, bez skanów · XII 2026
+
+94. [Coraz wyższe plony · 5 IX 1986](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
+   „Głos Pomorza”, s. 8. Reportaż z dożynek w Bińczu, stoisko Raciniewa i Ewa Łosińska wśród sołtysów. Pisownia nazwiska według cyfrowego odczytu gazety. — Odczyt wydania cyfrowego · XII 2026
+
+95. [Drogi w gminie Czarne · 11 VII 1988](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
+   Dziennik Urzędowy Województwa Słupskiego, obraz 11, wiersze 29, 30, 35 i 36. Historyczne oznaczenia dróg w rejonie Raciniewa. — Odczyt wydania cyfrowego · XII 2026
+
+96. [Spotkanie wsi w Bińczu · 1 VIII 1988](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) · PL  
+   „Głos Pomorza”, s. 8. Raciniewo na liście miejscowości uczestniczących w spotkaniu. Osobne wyniki strażaków i turnieju wsi. — Odczyt wydania cyfrowego · XII 2026
+
+97. [Wakacje w świetlicach · 10–11 VIII 1996](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16) · PL  
+   „Głos Słupski”, nr 186, obraz 16. Program zajęć w ośmiu miejscowościach gminy Czarne, w tym w Raciniewie. — Odczyt wydania cyfrowego · XII 2026
+
+98. [Ferie w gminie Czarne · 7 II 1997](https://bibliotekacyfrowa.eu/Content/28584/31450-0001.pdf#page=12) · PL  
+   „Głos Słupski”, s. 12. Zapowiedź ognisk w ośmiu miejscowościach, wśród nich w Raciniewie. — Odczyt wydania cyfrowego · XII 2026
+
+99. [Nieruchomość Łoża · 24 V 2000](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) · PL  
+   „Głos Pomorza”, s. 12. Ogłoszenie Agencji Własności Rolnej Skarbu Państwa. Termin 12 czerwca. W obrębie Raciniewo sześć działek, księga nr 22617. — Odczyt wydania cyfrowego · XII 2026
+
+100. [Te same działki · 29 VI 2000](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10) · PL  
+   „Głos Pomorza”, s. 10. Ogłoszenie na 18 lipca. Podział 633,22 ha na trzy obręby, wycena gruntów, drzewostanu i budynków. Obie publikacje używają słowa „trzeci”. — Odczyt wydania cyfrowego · XII 2026
+
+101. [Raport o stanie gminy Czarne za 2025 r. · tabele i inwestycje](https://bip.czarne.pl/pobierz/13669#page=149) · PL  
+   S. 147 (obraz 149), dowożenie dzieci do szkoły w Wyczechach na 30 IX 2024 i 30 IX 2025. S. 159, prace w świetlicy. Por. też pozycję 71. — Sprawdzono na obrazie strony · XII 2026
+
+102. [Czarne · zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=7) · PL  
+   Wykaz przedsięwzięć w ramach funduszu sołeckiego, s. 2 załącznika, obraz 7, część V. Dwie pozycje klasyfikacji budżetowej dla gablot. Plan po zmianach. — Sprawdzono na obrazie strony · XII 2026
+
+103. [Gromady Olszowo i Raciniewo · 1948–1949](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434531&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0/1.1/6. Zestawienia dla dwóch gromad. Dla Łoży i Grodziska jednostka 4, dla Wyczechów i Zalesia jednostka 7. — Opis archiwalny, bez skanów · XII 2026
+
+104. [Gmina Łoża · rolnictwo i osadnictwo](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Dział Gospodarki Gminnej. 27/804/0/1.3/25 i 26 z 1948 r. oraz 28 z 1949 r. Wykazy osadników rolnych, spis zwierząt, użytki i zasiewy. Zasięg gminny. — Opis archiwalny, bez skanów · XII 2026
+
+105. [Gmina Łoża · budynki i ludność](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434530&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Dział Administracyjny. 27/804/0/1.4/32, wykazy chłonności budynków z 1948 roku. Numery 33 i 34 dotyczą stanu i ruchu ludności w latach 1949 i 1950. — Opis archiwalny, bez skanów · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie drugie, grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu drugim każde źródło otwarto ponownie i porównano z tekstem. Przy każdej pozycji bibliografii zaznaczono, jak je odczytano. Poprawiono między innymi liczbę domów kolonii przy hucie w 1905 roku, cytat z ogłoszenia o posadzie nauczyciela, datę pierwszego ogłoszenia polskiej nazwy i opis losów pałacu. Dodano wiadomości o sprzedaży dominium w 1893 roku, o gminie kościelnej, o telefonie z 1914 roku i o podziałach administracyjnych z lat 1954–1973. Ilustrację otwierającą wykonano z pomocą AI na podstawie fotografii Andrzeja Remusa z 2009 roku. Postacie i otoczenie są wyobrażone. Fotografia i ilustracja na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Drugie zdjęcie Andrzeja Remusa na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Schemat okolicy opracowano według arkusza Ruthenberg. W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów urzędowych. Przy niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji.
+**O opracowaniu** · Wydanie trzecie, grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W trzecim wydaniu dodano pełne karty przywileju, dwie pary stron spisu z 1885 roku, statystykę szkolną i leksykon z 1930 roku. Uzupełniono powojenne dzieje wsi, kalendarium i opowieść. Przy każdej pozycji bibliografii zaznaczono, jak je odczytano. Poprawiono między innymi liczbę domów kolonii przy hucie w 1905 roku, cytat z ogłoszenia o posadzie nauczyciela, datę pierwszego ogłoszenia polskiej nazwy i opis losów pałacu. Dodano wiadomości o sprzedaży dominium w 1893 roku, o gminie kościelnej, o telefonie z 1914 roku i o podziałach administracyjnych z lat 1954–1973. Ilustrację otwierającą wykonano z pomocą AI na podstawie fotografii Andrzeja Remusa z 2009 roku. Postacie i otoczenie są wyobrażone. Fotografia i ilustracja na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Drugie zdjęcie Andrzeja Remusa na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Schemat okolicy opracowano według arkusza Ruthenberg. W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów urzędowych. Przy niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji.
