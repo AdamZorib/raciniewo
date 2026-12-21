@@ -320,7 +320,7 @@ Na początku XX wieku w Raciniewie powstała szkoła. Po latach jedna z mieszkan
 
 ### Osiemnaście koni i dwieście owiec
 
-W księdze adresowej z 1903 roku przy nazwisku Johannesa Miethkego widnieje 271 hektarów. Grunty uprawne zajmowały 217 hektarów, łąki czternaście, a las dwadzieścia dziewięć. W rubrykach inwentarza wpisano osiemnaście koni, 65 sztuk bydła, w tym czterdzieści krów, dwieście owiec i osiemdziesiąt świń. [34](https://archive.org/details/WestPrussia-AddressBooks)
+W księdze adresowej z 1903 roku przy nazwisku Johannesa Miethkego widnieje 271 hektarów. Grunty uprawne zajmowały 217 hektarów, łąki czternaście, a las dwadzieścia dziewięć. W rubrykach inwentarza wpisano osiemnaście koni, 65 sztuk bydła, w tym czterdzieści krów, dwieście owiec i osiemdziesiąt świń. Czysty dochód gruntowy wyceniono na 900 marek. Znak słuchawki w ostatniej kolumnie mówi, że dwór miał już telefon. Do poczty w Łoży były trzy kilometry, do stacji w Czarnem osiem. [34](https://archive.org/details/WestPrussia-AddressBooks)
 
 ![Co zostało w majątku po parcelacji](assets/miethke.webp)
 
