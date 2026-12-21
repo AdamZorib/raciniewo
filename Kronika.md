@@ -168,7 +168,7 @@ Fragment głównej części topografii Goldbecka. Osobną numerację stron ma do
 
 ## 1801–1900 · Po kupców wysyłano pojazd na dworzec
 
-Kto przyjechałby do Raciniewa w poniedziałek 14 czerwca 1897 roku o dziewiątej rano, trafiłby na sprzedaż ziemi. Miejscem spotkania było podwórze majątku. Zainteresowani mogli też umówić się wcześniej i obejrzeć grunty. Wystarczyło dać znać, kiedy przyjedzie się pociągiem do Bińcza. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up)
+Kto przyjechałby do Raciniewa w poniedziałek 14 czerwca 1897 roku o dziewiątej rano, trafiłby na sprzedaż ziemi. Miejscem spotkania było podwórze majątku. Zainteresowani mogli też umówić się wcześniej i obejrzeć grunty. Wystarczyło zgłosić się do zarządu majątku, a na stacji w Bińczu miał czekać pojazd. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up)
 
 ### Co należało do chłopów
 
@@ -528,7 +528,7 @@ W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wp
 
 ### Stół na dożynkach i lotka sołtysa
 
-5 września 1986 roku „Głos Pomorza” opisał dożynki w Bińczu. Mimo kiepskiej pogody przyszło kilkaset osób. Na placu ustawiono stoły dla kół gospodyń. Wśród sześciu wymienionych stoisk było stoisko Raciniewa. Reporter oglądał hafty, swetry, owoce i warzywa, a goście mogli spróbować ciast. Nie wiadomo, co stało na każdym ze stołów. Za to pośród sołtysów oceniających plony i wieńce reporter wymienił **Ewę Łosińską z Raciniewa**. Według gazety była wówczas jedyną kobietą pełniącą tę funkcję w gminie. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+5 września 1986 roku „Głos Pomorza” opisał dożynki w Bińczu. Mimo kiepskiej pogody przyszło kilkaset osób. Na placu ustawiono stoły dla kół gospodyń. Wśród sześciu wymienionych stoisk było stoisko Raciniewa. Reporter oglądał hafty, swetry, owoce i warzywa, a goście mogli spróbować ciast. Nie wiadomo, co stało na każdym ze stołów. Za to pośród sołtysów oceniających plony i wieńce reporter wymienił sołtyskę z Raciniewa. Według gazety była wówczas jedyną kobietą pełniącą tę funkcję w gminie. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 Latem 1988 roku Raciniewo wystawiło w Bińczu drużynę do turnieju dziewięciu wsi. Sołtysi rzucali lotką, a wśród konkurencji były też przeciąganie liny i piłowanie drewna. Turniej wygrało Krzemieniewo. W osobnej rywalizacji strażaków zwyciężyły Wyczechy. [96](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
@@ -763,8 +763,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Kutz i Gustav Paetz** — Abonenci centrali w Łoży.
 
 **Lettau** — Powiatowy inspektor szkolny w Człuchowie.
-
-**Łosińska, Ewa** — Sołtys Raciniewa w relacji z dożynek w Bińczu w 1986 r.
 
 **von Mehling, Karl i Karl** — Ojciec i syn w wykazie z lat siedemdziesiątych XVIII wieku.
 
@@ -1206,7 +1204,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Szukaj w Archiwach, seria 486219. Trzy sąsiednie pozycje o budynkach (55/907/0/2.1.2.5/5751), nauczycielach (5752) i uposażeniu (5753). W opisach dwóch pierwszych widnieje też pisownia „Racimiewo”. — Opis archiwalny, bez skanów · XII 2026
 
 94. [Coraz wyższe plony · 5 IX 1986](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
-   „Głos Pomorza”, s. 8. Reportaż z dożynek w Bińczu, stoisko Raciniewa i Ewa Łosińska wśród sołtysów. Pisownia nazwiska według cyfrowego odczytu gazety. — Odczyt wydania cyfrowego · XII 2026
+   „Głos Pomorza”, s. 8. Reportaż z dożynek w Bińczu, stoisko Raciniewa i sołtyska z tej wsi wśród sołtysów. — Odczyt wydania cyfrowego · XII 2026
 
 95. [Drogi w gminie Czarne · 11 VII 1988](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
    Dziennik Urzędowy Województwa Słupskiego, obraz 11, wiersze 29, 30, 35 i 36. Historyczne oznaczenia dróg w rejonie Raciniewa. — Odczyt wydania cyfrowego · XII 2026
