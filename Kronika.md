@@ -138,6 +138,18 @@ Od **1753 roku** Bär przypisuje dobra Przywidzkiemu i jego żonie Marii Elisabe
 
 Wypis hipoteczny dla Schildbergu u Bära, nr 1354. Christoph Albrecht nazywa się tu von Przywicki, a jego bratanica to Katharina von Mehling z domu von Przywicka. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
+### Trzy lata, sześć pogrzebów
+
+Dlaczego dobra przeszły na wdowę i córkę? W 1920 roku pismo dla badaczy rodzin wydrukowało wypisy z księgi kościelnej Ruthenbergu. Christoph Albrecht, zapisany tu jako „Christophorus Albert v. Przywicki, Erbherr in Ruthenberg”, czyli dziedziczny pan na Raciniewie, został pochowany **21 marca 1756 roku**. 3 października tego samego roku pochowano Johanna Crispina. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up)
+
+Autor wypisów wylicza dalej młodo zmarłych Przywickich: Dorotheę Eleonore w 1759 roku, czternastoletniego Carla, 15 maja 1759 roku Franza Alberta, a 3 czerwca Marię Karoline. Przy Carlu nie ma daty. Franz Albert był ostatnim synem i, jak dodaje autor, ostatnim męskim potomkiem rodu. Miał najwyżej pięć lat, bo chrzestnych podawano mu w 1754 roku. Czyje to były dzieci, wypisy nie mówią wprost. Najpewniej Christopha Albrechta i Marii Elisabeth. To tłumaczyłoby, czemu Bär wymienia po nim już tylko matkę z córką. Przyczyny tylu zgonów nie znamy. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up) [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
+
+![Pogrzeby w rodzinie Przywickich, 1756–1759](assets/ksiega1756.webp)
+
+Wypisy z ksiąg kościelnych, wydrukowane w 1920 roku. Pusty prostokąt to znak pogrzebu, a „Kb.” to Kirchenbuch, księga kościelna. Złożyliśmy tu dwa fragmenty tej samej strony. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up)
+
+Z tego druku wynika jeszcze jedno. Księga Ruthenbergu miała zapisy co najmniej od września 1749 roku. Dziś znamy z katalogów tylko księgi z lat 1775–1830. Co stało się ze starszą, nie wiemy. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up) [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
+
 ### Kogo zapisano jako mieszkańca Ruttenbergu
 
 Po pierwszym rozbiorze w 1772 roku pruska administracja zaczęła spisywać przejęte ziemie. W indeksie katastru z lat 1772–1773 wieś ukrywa się pod pisownią *Ruttenberg*, przez dwa „t”. Trzeba jeszcze dobrać dwie nazwy z sąsiednich kolumn, Hammerstein i Schlochau. Wówczas przy pozycji 13 ukazują się nazwiska osób stojących na czele gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/)
@@ -166,6 +178,20 @@ Na innej stronie tej samej książki Goldbeck opisał zależność miejscowego k
 
 Fragment głównej części topografii Goldbecka. Osobną numerację stron ma dołączony do niej wykaz miejscowości. [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
 
+### Szwagier późniejszego feldmarszałka
+
+W dziejach rodu Blücherów z 1878 roku trafia się krótki nawias: „Karl Alexander v. Mehling (auf Ruthenberg bei Hammerstein)”. Jego siostra Karoline Amalie wyszła w czerwcu 1773 roku za Gebharda Leberechta von Blüchera, wtedy byłego oficera huzarów, a później pruskiego feldmarszałka spod Waterloo. Pan na Raciniewie był więc **szwagrem Blüchera**. Rodzicami rodzeństwa byli pułkownik Friedrich Wilhelm von Mehling i Ernestine z domu von Bojanowsky. [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
+
+![Karl Alexander von Mehling na Ruthenbergu](assets/blucher.webp)
+
+Strona z dziejów rodu Blücherów. Generał kupił w 1802 roku Schönwalde od teściowej, a wnuczka po zmarłym synu z Ruthenbergu wycofała w 1806 roku sprzeciw. [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
+
+W 1802 roku Ernestine sprzedała zięciowi dobra Schönwalde za 35 400 talarów. Umowie sprzeciwiły się jej druga córka i wnuczka, dziecko nieżyjącego już Karla Alexandra, żona kapitana von Schöninga. Obie ustąpiły w 1806 roku. Karl Alexander zmarł zatem przed tą datą. O tym, kto wziął po nim Raciniewo, książka milczy. Czy Blücher tu bywał, nie wiemy. [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
+
+Jedna rzecz się nie zgadza. Spis wasali daje Karlowi von Mehling 37 lat. Urodziłby się więc przed 1740 rokiem, a Ernestine, zmarła w 1803 roku w wieku 74 lat, była wtedy dzieckiem. Albo w spisie jest błędny wiek, albo chodzi o innego Karla z tej rodziny. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
+
+W 1797 roku majątkiem zajmował się Friedrich Christian Eick, zapisany w rodowodzie swojej rodziny jako „Amtmann zu Adlig Ruthenberg”. Mógł być zarządcą albo dzierżawcą, samo słowo tego nie rozstrzyga. Rodzina zapamiętała go krótko: „dobry myśliwy, ale zły gospodarz”. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
 ## 1801–1900 · Po kupców wysyłano pojazd na dworzec
 
 Kto przyjechałby do Raciniewa w poniedziałek 14 czerwca 1897 roku o dziewiątej rano, trafiłby na sprzedaż ziemi. Miejscem spotkania było podwórze majątku. Zainteresowani mogli też umówić się wcześniej i obejrzeć grunty. Wystarczyło zgłosić się do zarządu majątku, a na stacji w Bińczu miał czekać pojazd. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up)
@@ -187,6 +213,12 @@ Dziesięć lat wcześniej podręcznik adresowy opisał Ruthenberg jako dobra ryc
 ![Dobra rycerskie z kościołem filialnym, 1858](assets/filialna58.webp)
 
 Podręcznik adresowy Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 222 to mieszkańcy, cyfra na końcu to odległość od poczty w milach. [74](https://archive.org/details/WestPrussia-AddressBooks)
+
+Jeszcze starszy jest wpis z 1823 roku. Słownik miejscowości Prus nazywa Ruthenberg *Hauptgut*, czyli majątkiem głównym, i liczy w nim 60 dusz. To mało przy 222 osobach z 1858 roku. Liczba obejmuje więc najpewniej sam dwór z folwarkiem, bez wsi. Kościół jest tu filią Olszanowa, tak samo jak u Goldbecka. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) [74](https://archive.org/details/WestPrussia-AddressBooks) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
+
+![Raciniewo w słowniku z 1823 roku](assets/slownik23.webp)
+
+Pozycja 3369. „Fil. v. Elsenau” to filia Olszanowa, liczba 60 oznacza mieszkańców. Wiersz niżej stoi inny Ruthenberg, z powiatu Templin. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up)
 
 ### Dzierżawa od dnia Zwiastowania
 
@@ -249,6 +281,10 @@ Tu potrzebne są dwa miejsca na jednej stronie. Górna tabela podaje powierzchni
 Wiersz 131 na s. 165. W 42 gospodarstwach mieszkało 117 mężczyzn i 129 kobiet. W kolumnach wyznaniowych 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Po odjęciu obu grup zostaje dziesięć domów i 91 osób w pozostałej części obszaru dworskiego. To wynik odejmowania. Liczba 91 pojawia się więc dwukrotnie, raz w druku i raz w naszym rachunku. Łącznie z gminą wiejską oba wpisy obejmują 262 osoby, 29 domów i 47 gospodarstw domowych. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Kilometr 111,99
+
+W październiku 1877 roku urząd w Kwidzynie ogłosił listę przejazdów na nowej linii kolejowej z Wangerin (Węgorzyna) do Chojnic. Droga gminna z Raciniewa do Domisławia przecinała tory na 111,99 kilometra. Nie było tam dróżnika ani rogatki. Furmanki, jeźdźcy i pastuchy ze stadami mieli stawać przy tablicach ostrzegawczych, gdy nadjeżdżał pociąg, a maszynista włączał dzwon na lokomotywie. [120](https://archive.org/details/pbc.gda.pl.Nr_41_75184/page/n4/mode/1up)
 
 ### Rozchodnik przy szosie
 
@@ -406,6 +442,37 @@ Odpowiedź w rubryce porad. Na końcu podpis „Müller, Ruthenberg”. [112](h
 
 Ostatni znany nam ślad pochodzi z 8 stycznia 1925 roku. Müller szukał nowej posady dla trzydziestoletniego świniarza. Co stało się z mleczarnią później i gdzie dokładnie stała, na razie nie wiemy. [113](https://archive.org/details/molkereizeitung391unse/page/n34/mode/1up)
 
+### Muszkieter Arens
+
+We wrześniu 1912 roku wokół Czarnego trwały wielkie manewry. W piątek 13 września następca tronu ruszył konno z Domisławia pod Biskupnicę. Tego samego popołudnia odprowadzono na kolej ciało muszkietera Arensa, dawnego pocztyliona, który zmarł na biwaku pod Raciniewem. Pożegnano go z wojskowymi honorami i odesłano w rodzinne strony, do Butterloh w Hanowerze. Przyczyny śmierci gazeta nie podała. [121](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
+
+![Biwak pod Ruthenbergiem, wrzesień 1912](assets/biwak12.webp)
+
+Toruńska gazeta o manewrach. Wiadomość o śmierci muszkietera Arensa stoi w ostatnich wierszach. [121](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
+
+### Dwadzieścia dziewięć wpisów na listach strat
+
+W czasie pierwszej wojny światowej niemieckie władze wojskowe drukowały listy rannych, zaginionych i zabitych. Ruthenberg pojawia się tam 29 razy: 23 wpisy o rannych, dwa o zaginionych i cztery o zmarłych. To liczba wpisów, a nie ludzi, bo niektórzy wracali na listy po kilka razy. Różnych nazwisk z imieniem jest około dwudziestu. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Trzeba je czytać ostrożnie. Miejscowość przy nazwisku to z reguły miejsce urodzenia, a nie zamieszkania. Data na liście to dzień jej wydania, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku pomijano oddział. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Według tych list zginęli lub zmarli czterej ludzie urodzeni w Raciniewie: [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+- **Justus Molzahn**, 173. pułk piechoty, „gefallen”, poległ. Lista z 20 marca 1915 roku.
+- **Otto Wenzel**, 5. rezerwowy pułk piechoty, zmarł z ran. Lista z 3 listopada 1916 roku.
+- **Karl Paetz**, urodzony 21 listopada 1895 roku, „tödlich verunglückt”, zginął w wypadku. Lista z 21 sierpnia 1917 roku.
+- **Paul Marquardt**, urodzony 22 czerwca 1898 roku na wybudowaniach, 66. rezerwowy pułk artylerii polowej. Poległ 29 października 1918 roku, niecałe dwa tygodnie przed rozejmem. Lista z 11 stycznia 1919 roku.
+
+![Otto Wenzel na dwóch listach](assets/wenzel15.webp)
+
+U góry lista z 4 września 1915 roku: „vermißt”, zaginiony. Niżej lista z 3 listopada 1916 roku: „† an seinen Wunden”, zmarł z ran. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Otto Wenzel najpierw był zaginiony. Dopiero po czternastu miesiącach ta sama jednostka podała, że zmarł z ran. Johann Rahmel z 33. pułku fizylierów zaginął na liście ze stycznia 1915 roku i drugiego wpisu pod Ruthenbergiem nie ma. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Ernst Gollnick, urodzony 6 czerwca 1898 roku, trafił na listy rannych cztery razy między czerwcem 1917 a lipcem 1918 roku. Za pierwszym razem rana była ciężka. Johann Dumke występuje trzykrotnie: jako szeregowiec landwery i jako gefrajter w 1915 roku, a w czerwcu 1918 roku jako sierżant. To najpewniej jeden człowiek, choć w drugim wpisie wydrukowano „Dümke”. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Na liście z 15 września 1917 roku jest lekko ranny Helmuth Miethke. Takie samo nazwisko nosił właściciel majątku z 1903 roku, a Paetzów spotkamy w spisie telefonów z 1942 roku. Pokrewieństwa nie potwierdza żadne znane nam źródło. [124](https://des.genealogy.net/eingabe-verlustlisten/search) [34](https://archive.org/details/WestPrussia-AddressBooks) [49](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
 ### Dwie części huty, dwa spisy mieszkańców
 
 Spis z 1 grudnia 1905 roku wykazuje pod nazwą Ruthenberg dwie grupy domów. Do gminy wiejskiej zaliczono 51 budynków mieszkalnych i 366 osób. Do obszaru dworskiego 22 budynki i 217 osób. Łącznie mieszkały tu 583 osoby. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
@@ -466,11 +533,17 @@ W nazwach obu części huty pojawia się teraz różnica. Majątek zapisano kró
 
 Fragment mapy w skali 1∶25 000, wydanie uzupełnione w 1935 roku. U góry Loosen, po lewej Ruthenberg, a dalej na południowy wschód Bärenhütte. Wycinek za Kroniką Biernatki. [45](http://igrek.amzp.pl/details.php?id=7233)
 
+### Nocleg dla wędrowców
+
+Kalendarz powiatu wałeckiego na 1930 rok drukuje listę schronisk młodzieżowych w prowincji. W powiecie człuchowskim było ich sześć: w Białym Borze, Lędyczku, Przechlewie, Człuchowie, Strzeczonie i **Raciniewie**. W którym budynku nocowała młodzież i jak długo schronisko działało, na razie nie wiemy. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
+
 ### Dwie młode kobiety z Przygórza
 
 Około trzech kilometrów od Raciniewa leżał majątek Neubergen, późniejsze Przygórze. Przy brukowanej drodze w stronę Wygonek, między lasem a polem, założono w 1928 roku niewielki cmentarz ewangelicki. W karcie ewidencyjnej z 1993 roku opisano jedną kwaterę, sześć świerków i dwie brzozy. [47](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo-przygorze-cmentarz-2.html)
 
 Kamienny krzyż upamiętniał Linę Schröder, zmarłą 17 stycznia 1928 roku, sześć dni po osiemnastych urodzinach, oraz Martę Schröder, która zmarła 15 lipca 1933 roku w wieku siedemnastu lat. Stał tam również krzyż drewniany. Nie znamy pokrewieństwa tych kobiet. Dokładne miejsce pochówków wymaga potwierdzenia w terenie. [47](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo-przygorze-cmentarz-2.html)
+
+W 1942 roku pod numerem 21 w centrali Domisław figuruje „Schröder, August, Neuberge”. To samo nazwisko i to samo miejsce. Czy był krewnym Liny i Marty, nie wiemy. [123](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 ### List Eriki
 
@@ -632,11 +705,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1753** — Dobra w rękach małżeństwa Przywidzkich. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
+**21 III 1756** — Pogrzeb Christopha Albrechta von Przywickiego, pana na Raciniewie. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up)
+
 **1772–1773** — Ruttenberg w dwóch seriach indeksu katastru. [13](https://www.odessa3.org/collections/land/wprussia/)
 
 **1775–1830** — Z tego okresu zachowały się ewangelickie księgi metrykalne. [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
 
 **1789** — Goldbeck wymienia piętnaście palenisk i barona von Mehling. [15](https://archive.org/details/10000859bsb/page/n340/mode/1up)
+
+**1797** — Friedrich Christian Eick jest amtmannem w majątku. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
+**1823** — Słownik Mützella i Kruga: majątek główny, 60 osób. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up)
 
 **1851** — Zakończenie uwłaszczenia według historii gminy. [4](https://czarne.pl/solectwo-raciniewo.html)
 
@@ -649,6 +728,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1874–1878** — Nowy okręg urzędowy i zmiany granic gruntów. [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4) [23](https://pbc.gda.pl/Content/74386/Nr_39.pdf#page=3)
 
 **14 VII 1875** — Pani von Zitzewitz wystawia na sprzedaż Ruthenberg i Neuberg. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576)
+
+**10 X 1877** — Droga do Domisławia na liście niestrzeżonych przejazdów kolejowych. [120](https://archive.org/details/pbc.gda.pl.Nr_41_75184/page/n4/mode/1up)
 
 **29 XII 1883** — Ponad 955 hektarów przechodzi administracyjnie z Bińcza do Raciniewa. [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2)
 
@@ -674,7 +755,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **15 III 1912** — Erhard Müller po raz pierwszy wymieniony jako właściciel mleczarni. [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up)
 
+**IX 1912** — Manewry. Na biwaku pod wsią umiera muszkieter Arens. [121](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
+
 **1914** — Telefon w zarządzie dóbr von Kocha i w mleczarni. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+
+**1915–1919** — Na listach strat 29 wpisów z Ruthenbergiem, w tym czterech zmarłych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **18 I 1921** — Müller z Raciniewa zastępcą przewodniczącego związku mleczarzy założonego w Pile. [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
 
@@ -685,6 +770,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1928** — Na Przygórzu powstaje mały cmentarz ewangelicki. [47](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo-przygorze-cmentarz-2.html)
 
 **30 IX 1928** — Obszar dworski staje się częścią gminy wiejskiej. [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1930** — Raciniewo na liście schronisk młodzieżowych. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
 
 **1936** — Erika Kutz wychodzi za mąż i przenosi się do Buchholz. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
@@ -736,6 +823,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1823 | 60 | Słownik Mützella i Kruga, najpewniej sam majątek. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) |
 | 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks) |
 | 1868 | 214 | Wieś i majątek, według podręcznika wydanego w tym roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
 | 1885 | 262 | Gmina wiejska 16, obszar dworski 246. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) |
@@ -770,11 +858,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 ### Osoby z kroniki
 
+**Arens** — Muszkieter zmarły na biwaku we wrześniu 1912 roku.
+
 **Borna** — Płatnik podatku z 1648 roku.
 
 **von Born, Joachim i Krispin Friedrich** — Bracia występujący kolejno we wpisie gruntowym.
 
 **von Born, Ludovica Karoline, Anna Isabella i Maria Elisabeth** — Trzy córki Krispina Friedricha.
+
+**von Blücher, Gebhard Leberecht** — Późniejszy feldmarszałek, mąż siostry Karla Alexandra von Mehling.
 
 **Butzken, Lorencz** — Otrzymał 42 włóki. Ojciec Hermana i Nitzego.
 
@@ -787,6 +879,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Darągowski, Bartholomaeus** — Wpis pod parafią Łoża z 1570 roku.
 
 **Dieckmann** — Pastor z Olszanowa, nadzorował szkołę.
+
+**Eick, Friedrich Christian** — Amtmann w majątku w 1797 roku.
 
 **Folkolt, Wilhelm** — Komtur człuchowski, świadek odnowienia przywileju.
 
@@ -808,15 +902,19 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **von Mehling, Karl i Karl** — Ojciec i syn w wykazie z lat siedemdziesiątych XVIII wieku.
 
+**von Mehling, Karl Alexander** — Pan na Raciniewie, szwagier Blüchera. Zmarł przed 1806 rokiem.
+
 **Miethke, Johannes** — Właściciel majątku w księdze adresowej z 1903 roku.
 
 **Müller, Erhard** — Właściciel mleczarni parowej, wzmianki z lat 1912–1925.
 
-**von Przywidzki, Christoph Albrecht** — Mąż Marii Elisabeth von Born. W innym wpisie tej samej księgi: von Przywicki.
+**von Przywidzki, Christoph Albrecht** — Mąż Marii Elisabeth von Born, pochowany 21 marca 1756 roku. Gdzie indziej: von Przywicki.
 
 **Rudnick, Franz i Franz** — Ojciec i syn z wybudowań.
 
 **Schröder, Lina i Marta** — Upamiętnione na cmentarzu na Przygórzu.
+
+**Schröder, August** — Abonent telefonu na Przygórzu w 1942 roku.
 
 **Spohn, Leonhard** — Właściciel majątku w drukach z 1906 i 1911 roku. Imię znamy tylko z opracowania.
 
@@ -900,6 +998,8 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 15. Kto pamięta stoisko w Bińczu albo tytuł bajki granej w świetlicy? Do datowania zdjęć przydadzą się notatki z 1986 i 1996 roku. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [97](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16)
 
+16. Księga kościelna Ruthenbergu z zapisami z 1749 roku. W 1920 roku ktoś jeszcze z niej korzystał. W katalogach znaleźliśmy tylko lata 1775–1830. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up) [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
+
 ## Mapa okolicy
 
 ### Raciniewo (Ruthenberg)
@@ -961,6 +1061,8 @@ In der Volkszählung vom 1. Dezember 1885 stehen zwei Einträge. Die Landgemeind
 Im März 1893 wurde das Dominium Ruthenberg für 250 000 Mark verkauft. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) In den folgenden Jahren wurden Teile des Gutes parzelliert. Anzeigen nennen die Preise, die Bahnhöfe und sogar die Möglichkeit, während der Bauzeit kostenlos zu wohnen. Im Herbst 1904 wurde dem Pfarrer in Elsenau die Aufsicht über die geplante Schule übertragen. Im Januar 1905 war die Lehrerstelle ausgeschrieben. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_096_264459/page/n6/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
 
 Die Volkszählung von 1910 ergab 374 Einwohner in der Landgemeinde und 194 im Gutsbezirk. Die Bewohner der Kolonie und des Gutes Bärenwalderhütte sind in diesen Zahlen enthalten. 1928 wurde der Gutsbezirk Ruthenberg in die Landgemeinde eingegliedert. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://www.meyersgaz.org/entrypdf/20656072) [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Christoph Albrecht von Przywicki, Erbherr in Ruthenberg, wurde am 21. März 1756 begraben. Das Gut kam später an Karl Alexander von Mehling, einen Schwager des späteren Feldmarschalls Blücher. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up) [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
 
 Die Dampfmolkerei Ruthenberg lag an der Hauptchaussee, etwa zwanzig Minuten vom Bahnhof Domslaff. Im Januar 1911 wurde sie für 30 000 Mark angeboten. Spätestens seit März 1912 gehörte sie Erhard Müller. Im Januar 1921 wählte ihn der neue Verband der Molkereibesitzer in Schneidemühl zum stellvertretenden Vorsitzenden. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up) [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up) [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
 
@@ -1318,6 +1420,33 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 115. [Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, wykaz K.-D. Kreplina](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=50) · DE  
    Pommerscher Greif, powiat Schlochau, s. 50, poz. 62: Ruthenberg, jedna lista mieszkańców i jeden plan. Wykaz informuje, że materiały istnieją. Ich treści nie podaje. — Sprawdzono w wykazie · samej listy i planu nie widzieliśmy · XII 2026
+
+116. [Familiengeschichtliche Blätter, 1920 · wypisy z księgi kościelnej Ruthenbergu](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up) · DE  
+   R. 18, z. 2, 1920, szpalty 59–60 (obraz 58), notatka „v. Przywicki — v. Wranke-Deminski”. Autor, E. Köhne v. Wranke-Deminski, streszcza zapisy z ksiąg Ruthenbergu i Elsenau. Prostokąt w druku oznacza pogrzeb. Samych ksiąg nie widzieliśmy. — Sprawdzono na obrazie strony · XII 2026
+
+117. [Friedrich Wigger, Geschichte der Familie von Blücher, t. II](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up) · DE  
+   Schwerin 1878, cz. 1, s. 399 (obraz 1024): „Karl Alexander v. Mehling (auf Ruthenberg bei Hammerstein)”. S. 284–287 (obrazy 301–304): małżeństwo Blüchera z Karoline Amalie von Mehling i dzieje jej rodziców. — Sprawdzono na obrazie strony · XII 2026
+
+118. [Deutsches Geschlechterbuch, t. 145 · Friedrich Christian Eick](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up) · DE  
+   Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74 (obraz 107). Rodowód rodziny Eick: 1797 „Amtmann zu Adlig Ruthenberg”. — Sprawdzono na obrazie strony · XII 2026
+
+119. [Mützell i Krug, Neues topographisch-statistisch-geographisches Wörterbuch, t. 4](https://archive.org/details/10000948bsb/page/n200/mode/1up) · DE  
+   Halle 1823, s. 193, poz. 3369 (obraz 200): Ruthenberg, Hauptgut, prywatna własność szlachecka, filia Elsenau, 60 dusz, poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
+
+120. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 41 z 10 X 1877 · przejazdy kolejowe](https://archive.org/details/pbc.gda.pl.Nr_41_75184/page/n4/mode/1up) · DE  
+   S. 233 (obraz 4), poz. 14, 16 i 18. Wykaz niestrzeżonych przejazdów linii Wangerin–Conitz i przepisy dla podróżnych. — Sprawdzono na obrazie strony · XII 2026
+
+121. [Die Presse, Toruń, nr 218 · „Vom Manöver in Westpreußen”](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up) · DE  
+   17 IX 1912, drugi arkusz (obraz 1). Następca tronu na manewrach i śmierć muszkietera Arensa na biwaku pod Ruthenbergiem. — Sprawdzono na obrazie strony · XII 2026
+
+122. [Heimat-Kalender für den Kreis Dt. Krone, 1930 · schroniska młodzieżowe](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up) · DE  
+   Obraz 59. Wykaz schronisk prowincji Grenzmark Posen-Westpreußen, powiat Schlochau: „Baldenburg, Landeck, Prechlau, Ruthenberg, Schlochau, Stremlau”. — Sprawdzono na obrazie strony · XII 2026
+
+123. [Reichstelefonbuch, t. II, 1942, sieć Domslaff](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) · DE  
+   S. 1295, trzecia kolumna: „Schröder, August, Neuberge”, numer 21. — Sprawdzono na obrazie strony · XII 2026
+
+124. [Deutsche Verlustlisten 1914–1919, wpisy z miejscowością Ruthenberg](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. 29 wpisów, z czego 16 obejrzeliśmy na skanach, w tym wszystkie cztery o zmarłych: s. 5402, 16015, 20180 i 28674. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
 
 ## O opracowaniu
 
