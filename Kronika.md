@@ -103,6 +103,8 @@ Gdy w 1617 roku arcybiskup Wawrzyniec Gembicki wyliczał kościoły dekanatu cza
 
 W połowie stulecia kościół służył już protestantom. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach, której nie oglądaliśmy. Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
+Kto zbudował pierwszy kościół w Raciniewie? Historyk Lech Łbik zalicza go do osiemnastu nowych kościołów, które luteranie wznieśli w powiecie w drugiej połowie XVI wieku. Roku budowy nie podaje. W 1570 roku Raciniewo nie miało własnej parafii. Jedną część wsi zapisano pod Domisławiem, drugą pod Łożą. [152](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
 To samo hasło kończy się zdaniem, że drewniany kościół ewangelicki jest „filialny par. w Łoży”. Niemieckie druki mówią co innego. U Goldbecka w 1789 roku i u Harnocha w 1890 roku Raciniewo jest filią Olszanowa. Zdanie słownika trzeba uznać za pomyłkę albo skrót myślowy. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [15](https://archive.org/details/10000859bsb/page/n340/mode/1up) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 ### Osiem włók osiadłych i cztery puste
@@ -1644,7 +1646,10 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Warszawa 1954. S. 48, sieć Bińcze, Państwowe Gospodarstwa Rolne: majątek Stara Huta, nr 5. Raciniewa nie ma w sieciach Bińcze, Biskupnica, Czarne (s. 52) i Domisław (s. 57). — Sprawdzono na obrazie strony · XII 2026
 
 151. [GUS, Bank Danych Lokalnych, ludność miejscowości Raciniewo w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
-   Miejscowość o identyfikatorze 0742641, tematy P2883 i P2867. 1998: 123 osób, 2002: 112 osób. — Odczyt danych · XII 2026
+   Miejscowość o identyfikatorze 0742641, tematy P2883 i P2867. 1998: 123 osoby, 2002: 112 osób. — Odczyt danych · XII 2026
+
+152. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
+   Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
