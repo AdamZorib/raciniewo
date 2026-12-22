@@ -103,6 +103,8 @@ Po dawnym podziale na części szlacheckie pozostała w tych dokumentach ważna 
 
 Tak głosi miejscowe podanie. Autorka opisu zabytku, Beata Dygulska z Narodowego Instytutu Dziedzictwa, podsuwa możliwe wyjaśnienie. W ciągu jednej nocy cieśle mogli postawić sam drewniany szkielet. Po złożeniu belek zostawały jeszcze pola między nimi, nazywane fachami. W Raciniewie wypełniono je cegłą i przykryto tynkiem. Zachodnią ścianę wymurowano później na nowo. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+Podanie trafiło nawet do urzędowego ogłoszenia. W maju 1959 roku dziennik w Koszalinie wydrukował listę nowych zabytków. O kościele w Raciniewie napisano tam, że to przykład wiejskiej budowli ryglowej z XVII wieku, a w nawiasie dodano: „wzniesiony w ciągu jednej nocy”. Ochroną objęto też stare drzewa na cmentarzu przykościelnym i renesansowy ołtarz. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up)
+
 W środku nawa tworzy jedną przestrzeń. Nad wejściem jest empora, a po obu stronach ciągną się krótsze galerie. Siedemnastowieczny ołtarz barokowy mieści współczesny obraz. Ławki i konfesjonały pochodzą z XVIII i XIX stulecia. W jednym wnętrzu zachowały się więc sprzęty, które trafiły tu w różnych pokoleniach. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
 Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że pierwszy pastor w Olszanowie, M. Pflug, jest wymieniany od 1691 roku. Kościół w Raciniewie służył okolicznym wiernym jako filia. Przez blisko dwa i pół stulecia nazwa *Elsenau* będzie powracać obok Ruthenbergu w spisach kościelnych i państwowych. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
@@ -601,7 +603,7 @@ Wykazy osadników rolnych z 1948 roku mają sygnaturę 27/804/0/1.3/25. Tuż za 
 
 Brakuje jeszcze odczytanych dokumentów, które pozwoliłyby ustalić, kto i kiedy zamieszkał w konkretnym domu. Jedną z pierwszych dokładnych dat z życia nowej wspólnoty zachowała za to parafia. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
-**28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. Do której parafii kościół należał wcześniej, nie ustaliliśmy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
+**28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. W 1959 roku kościół należał do parafii w Czarnem. Czy należał do niej od początku, nie wiemy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Ogłoszenie w dzienniku urzędowym podaje orzeczenie nr 173 z 23 lutego. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
 Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
 
@@ -644,6 +646,8 @@ Uchwała z 9 grudnia 1972 roku. Raciniewo stoi między Nadziejewem a Sierpowem. 
 ### Pięćset osiemdziesiąt dziewięć hektarów PGR
 
 W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni gospodarowali na 154 hektarach, a Państwowe Gospodarstwo Rolne na 589 hektarach. Z 743 hektarów ujętych w tych dwóch kategoriach prawie cztery piąte użytkował PGR. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
 
@@ -810,6 +814,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **VI 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Młoda Gwardia”. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up)
 
 **II 1959** — Wpis kościoła do rejestru zabytków. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
+
+**26 V 1959** — Dziennik urzędowy pisze o kościele „wzniesionym w ciągu jednej nocy”. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up)
+
+**31 XII 1966** — Trzy drogi lokalne przez wieś w urzędowym spisie. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
 **1970–1971** — Wieś liczy 266 osób. Rok później PGR użytkuje 589 hektarów. [4](https://czarne.pl/solectwo-raciniewo.html)
 
@@ -1013,7 +1021,7 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 11. Kiedy i jak zniszczono pałac? Inwentaryzacja z 1979 roku mówi o zniszczeniu po wojnie i rozbiórce, program z 2015 roku o pożarze w 1945 roku. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
-12. Do której parafii katolickiej należał kościół między 1946 a 1974 rokiem. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
+12. Do której parafii katolickiej należał kościół między 1946 a 1974 rokiem. W 1959 roku była to parafia w Czarnem. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
 13. Jak zakończyła się sprawa zakupu gruntów z lat 1939–1941? Co zapisano o przyjeździe powojennych mieszkańców w aktach gminy Łoża i urzędu repatriacyjnego? Znamy opisy katalogowe. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
@@ -1487,6 +1495,15 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 129. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
+
+130. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 26 V 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) · PL  
+   Poz. 19, ogłoszenie wojewódzkiego konserwatora zabytków z 25 IV 1959 r., pkt 11: kościół w Raciniewie, orzeczenie nr 173 z 23 II 1959 r. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+132. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
