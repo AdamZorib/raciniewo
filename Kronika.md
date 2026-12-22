@@ -210,13 +210,15 @@ W tych domach mieszkało 214 osób. Dla 204 ewangelików parafią było Olszanow
 
 Do dóbr należał też folwark Grünhof, zapisany osobno pod numerem 103. Stał tam jeden budynek, a mieszkały w nim 23 osoby, wszystkie wyznania ewangelickiego. Czy wliczono je do 214, książka nie mówi. Łatwo tu o pomyłkę, bo własny Grünhof, pod numerem 102, miała także Łoża. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
-Dziesięć lat wcześniej podręcznik adresowy opisał Ruthenberg jako dobra rycerskie „z ewangelickim kościołem filialnym” i 222 mieszkańcami. W rubryce parafii ewangelickiej stoi tam sam Ruthenberg, katolickiej Czarne. W spisie z 1910 roku znów czytamy: parafia ewangelicka Ruthenberg, a katolicka już nie Czarne, lecz *Hansfelde*, czyli Nadziejewo. Druki z lat 1868, 1903, 1905 i 1925 podają Olszanowo i Czarne. Te zapisy nie muszą sobie przeczyć. Rubryka z 1910 roku nosi nagłówek „parafia względnie gmina kościelna”, a Harnoch pisze o pięciu gminach jednej parafii. Raciniewo miało własny kościół i własną gminę kościelną, lecz nie miało własnego pastora. Dlaczego katolików przepisano do Nadziejewa, nie ustaliliśmy. [74](https://archive.org/details/WestPrussia-AddressBooks) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [34](https://archive.org/details/WestPrussia-AddressBooks) [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+Dziesięć lat wcześniej podręcznik adresowy opisał Ruthenberg jako dobra rycerskie „z ewangelickim kościołem filialnym” i 222 mieszkańcami. W rubryce parafii ewangelickiej stoi tam sam Ruthenberg, katolickiej Czarne. W spisie z 1910 roku znów czytamy: parafia ewangelicka Ruthenberg, a katolicka już nie Czarne, lecz *Hansfelde*, czyli Nadziejewo. Druki z lat 1868, 1903, 1905 i 1925 podają Olszanowo i Czarne. Te zapisy nie muszą sobie przeczyć. Rubryka z 1910 roku nosi nagłówek „parafia względnie gmina kościelna”, a Harnoch pisze o pięciu gminach jednej parafii. Raciniewo miało własny kościół i własną gminę kościelną, lecz nie miało własnego pastora. Dlaczego katolików przepisano do Nadziejewa, nie ustaliliśmy. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 ![Dobra rycerskie z kościołem filialnym, 1858](assets/filialna58.webp)
 
-Podręcznik adresowy Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 222 to mieszkańcy, cyfra na końcu to odległość od poczty w milach. [74](https://archive.org/details/WestPrussia-AddressBooks)
+Podręcznik adresowy Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 222 to mieszkańcy, cyfra 4 na końcu oznacza właściwy sąd, komisję sądową w Czarnem. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up)
 
-Jeszcze starszy jest wpis z 1823 roku. Słownik miejscowości Prus nazywa Ruthenberg *Hauptgut*, czyli majątkiem głównym, i liczy w nim 60 dusz. To mało przy 222 osobach z 1858 roku. Liczba obejmuje więc najpewniej sam dwór z folwarkiem, bez wsi. Kościół jest tu filią Olszanowa, tak samo jak u Goldbecka. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) [74](https://archive.org/details/WestPrussia-AddressBooks) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
+Jeszcze starszy jest wpis z 1823 roku. Słownik miejscowości Prus nazywa Ruthenberg *Hauptgut*, czyli majątkiem głównym, i liczy w nim 60 dusz. To mało przy 222 osobach z 1858 roku. Liczba obejmuje więc najpewniej sam dwór z folwarkiem, bez wsi. Kościół jest tu filią Olszanowa, tak samo jak u Goldbecka. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
+
+Pomiędzy nimi stoi leksykon Niemiec Eugena Huhna. W tomie z 1847 roku Ruthenberg to znów majątek główny z kościołem filialnym. Ma 18 domów i 154 mieszkańców. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up)
 
 ![Raciniewo w słowniku z 1823 roku](assets/slownik23.webp)
 
@@ -358,11 +360,11 @@ Na początku XX wieku w Raciniewie powstała szkoła. Po latach jedna z mieszkan
 
 ### Osiemnaście koni i dwieście owiec
 
-W księdze adresowej z 1903 roku przy nazwisku Johannesa Miethkego widnieje 271 hektarów. Grunty uprawne zajmowały 217 hektarów, łąki czternaście, a las dwadzieścia dziewięć. W rubrykach inwentarza wpisano osiemnaście koni, 65 sztuk bydła, w tym czterdzieści krów, dwieście owiec i osiemdziesiąt świń. Czysty dochód gruntowy wyceniono na 900 marek. Znak słuchawki w ostatniej kolumnie mówi, że dwór miał już telefon. Do poczty w Łoży były trzy kilometry, do stacji w Czarnem osiem. [34](https://archive.org/details/WestPrussia-AddressBooks)
+W księdze adresowej z 1903 roku przy nazwisku Johannesa Miethkego widnieje 271 hektarów. Grunty uprawne zajmowały 217 hektarów, łąki czternaście, a las dwadzieścia dziewięć. W rubrykach inwentarza wpisano osiemnaście koni, 65 sztuk bydła, w tym czterdzieści krów, dwieście owiec i osiemdziesiąt świń. Czysty dochód gruntowy wyceniono na 900 marek. Znak słuchawki w ostatniej kolumnie mówi, że dwór miał już telefon. Do poczty w Łoży były trzy kilometry, do stacji w Czarnem osiem. [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 ![Co zostało w majątku po parcelacji](assets/miethke.webp)
 
-Połączone wiersze z dwóch stron księgi adresowej z 1903 roku. Przy porównaniach powierzchni warto pamiętać, że księga opisuje gospodarstwo konkretnego właściciela. [34](https://archive.org/details/WestPrussia-AddressBooks)
+Połączone wiersze z dwóch stron księgi adresowej z 1903 roku. Przy porównaniach powierzchni warto pamiętać, że księga opisuje gospodarstwo konkretnego właściciela. [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 ### Kiedy zaczęła działać szkoła?
 
@@ -392,7 +394,7 @@ Almanach z 1911 roku, s. 91. Ruthenberg stoi w czwartym wierszu od końca, międ
 
 ### Majątek zmienia właścicieli
 
-Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks) [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
+Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
 
 ![Spohn w księdze adresowej z 1906 roku](assets/spohn06.webp)
 
@@ -475,7 +477,7 @@ Otto Wenzel najpierw był zaginiony. Dopiero po czternastu miesiącach ta sama j
 
 Ernst Gollnick, urodzony 6 czerwca 1898 roku, trafił na listy rannych cztery razy między czerwcem 1917 a lipcem 1918 roku. Za pierwszym razem rana była ciężka. Johann Dumke występuje trzykrotnie: jako szeregowiec landwery i jako gefrajter w 1915 roku, a w czerwcu 1918 roku jako sierżant. To najpewniej jeden człowiek, choć w drugim wpisie wydrukowano „Dümke”. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Na liście z 15 września 1917 roku jest lekko ranny Helmuth Miethke. Takie samo nazwisko nosił właściciel majątku z 1903 roku, a Paetzów spotkamy w spisie telefonów z 1942 roku. Pokrewieństwa nie potwierdza żadne znane nam źródło. [122](https://des.genealogy.net/eingabe-verlustlisten/search) [34](https://archive.org/details/WestPrussia-AddressBooks) [49](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Na liście z 15 września 1917 roku jest lekko ranny Helmuth Miethke. Takie samo nazwisko nosił właściciel majątku z 1903 roku, a Paetzów spotkamy w spisie telefonów z 1942 roku. Pokrewieństwa nie potwierdza żadne znane nam źródło. [122](https://des.genealogy.net/eingabe-verlustlisten/search) [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [49](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 ### Dwie części huty, dwa spisy mieszkańców
 
@@ -719,9 +721,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1823** — Słownik Mützella i Kruga: majątek główny, 60 osób. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up)
 
+**1847** — Leksykon Huhna: 18 domów i 154 mieszkańców. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up)
+
 **1851** — Zakończenie uwłaszczenia według historii gminy. [4](https://czarne.pl/solectwo-raciniewo.html)
 
-**1858** — Dobra rycerskie z ewangelickim kościołem filialnym, 222 mieszkańców. [74](https://archive.org/details/WestPrussia-AddressBooks)
+**1858** — Dobra rycerskie z ewangelickim kościołem filialnym, 222 mieszkańców. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up)
 
 **1868** — Jacobson podaje 22 domy mieszkalne. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
@@ -826,7 +830,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
 | 1823 | 60 | Słownik Mützella i Kruga, najpewniej sam majątek. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) |
-| 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks) |
+| 1847 | 154 | Leksykon Huhna, rok wydania tomu. Majątek z kościołem, 18 domów. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up) |
+| 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) |
 | 1868 | 214 | Wieś i majątek, według podręcznika wydanego w tym roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
 | 1885 | 262 | Gmina wiejska 16, obszar dworski 246. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) |
 | 1905 | 583 | Gmina wiejska 366, obszar dworski 217. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
@@ -960,7 +965,7 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 
 W wykazie gmin wydanym w 1930 roku dla ewangelików podano **Elsenau** (Olszanowo), a dla katolików **Hammerstein** (Czarne). W przypadku rodzin z huty zajrzyj dodatkowo do wykazu części gminy na dole strony. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
-W spisach z 1858 i 1910 roku jako parafia ewangelicka figuruje sam **Ruthenberg**, a w 1910 roku jako katolicka **Hansfelde** (Nadziejewo). Wzmianek warto więc szukać pod wszystkimi tymi nazwami. [74](https://archive.org/details/WestPrussia-AddressBooks) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+W spisach z 1858 i 1910 roku jako parafia ewangelicka figuruje sam **Ruthenberg**, a w 1910 roku jako katolicka **Hansfelde** (Nadziejewo). Wzmianek warto więc szukać pod wszystkimi tymi nazwami. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 W księgach cywilnych szukaj pod **Standesamt Loosen, Kreis Schlochau**. To dzisiejsza Łoża. W Skanotece dla tego urzędu są cztery jednostki: zgony z 1876 roku, małżeństwa i zgony z 1939 roku oraz urodzenia z lat 1903–1905. Nie wszystkie zachowane roczniki są widoczne online. [63](https://agoff.de/?p=94682) [64](https://metryki.genealodzy.pl/id5347) [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
@@ -1181,7 +1186,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 33. [Der Gesellige, nr 226](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_226_260904/page/n1/mode/1up) · DE  
    27 IX 1900, obraz 2. Korespondencja z Chojnic z 24 września. Wyrok w sprawie żyta. — Sprawdzono na obrazie strony · XII 2026
 
-34. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+34. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) · DE  
    Szczecin 1903, s. 146–147, Ruthenberg, Rittergut. Nagłówki i wiersze z obrazów 182–183. — Sprawdzono na obrazie strony · XII 2026
 
 35. [Thorner Zeitung, nr 237](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) · DE  
@@ -1301,8 +1306,8 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 73. [Agathon Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) · DE  
    Nidzica 1890, s. 495–496, parafia Elsenau: kościół w Ruthenbergu z 1680 r., wieża z dwoma dzwonami, nabożeństwa co 14 dni, pierwszy pastor M. Pflug wymieniany od 1691 r. Rok budowy podany za Lambeckiem. — Sprawdzono na obrazie strony · XII 2026
 
-74. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks) · DE  
-   Powiat Schlochau: „Ruthenberg, Ritterg., mit ev. Filial-Kirche, 222 E.”, parafia ewangelicka Ruthenberg, katolicka i poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
+74. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) · DE  
+   S. 200, powiat Schlochau: „Ruthenberg, Ritterg., mit ev. Filial-Kirche, 222 E.”, parafia ewangelicka Ruthenberg, katolicka i poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
 
 75. [Leopold von Ledebur, Adelslexikon der preussischen Monarchie, t. 2](https://archive.org/details/bub_gb_349AAAAAcAAJ) · DE  
    Berlin, bez roku. S. 92: Mehling, „Ruthenberg (Schlochau) 1796”. S. 233: Przywidzki herbu Leliwa, „Ruthenberg (Schlochau) 1788”. — Sprawdzono na obrazie strony · XII 2026
@@ -1450,6 +1455,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 123. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Ruthenberg brak znaku transformatora. — Sprawdzono na obrazie strony · XII 2026
+
+124. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 5](https://archive.org/details/11121975bsb/page/n651/mode/1up) · DE  
+   Hildburghausen 1847, s. 628. „Ruthenberg”, powiat Schlochau, majątek główny z kościołem filialnym, 18 domów i 154 mieszkańców. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
