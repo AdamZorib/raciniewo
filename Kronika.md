@@ -665,6 +665,8 @@ W 1948 roku w skład gromady Raciniewo oprócz samej wsi weszły dwa osiedla, St
 
 W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak. W październiku 1949 roku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Łoża, a więc i z Raciniewa, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 W spisie telefonów na rok 1954 Stara Huta jest już majątkiem państwowym. Numer 5 w sieci Bińcza miało tamtejsze gospodarstwo PGR. Raciniewo nie miało własnej sieci. Nie ma go też wśród abonentów Bińcza, Biskupnicy, Czarnego i Domisławia. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [150](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z pięciu dotychczasowych gromad gminy Łoża: Wyczech, Nadziejewa, Raciniewa, Łoży i Zalesia. Gromada pełniła odtąd funkcję dotychczasowej gminy. Uchwałą z 29 września 1971 roku gromady Sierpowo i Wyczechy połączono w gromadę Czarne z siedzibą w mieście. Uchwała weszła w życie 31 grudnia. Rok później, 9 grudnia 1972 roku, ta sama rada utworzyła gminę Czarne z dziewięciu sołectw, wśród nich Raciniewa. Gminy zaczęły działać 1 stycznia 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [57](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
@@ -686,6 +688,8 @@ W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
 
 Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+
+Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Stół na dożynkach i lotka sołtysa
 
@@ -889,6 +893,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **26 V 1959** — Dziennik urzędowy pisze o kościele „wzniesionym w ciągu jednej nocy”. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up)
 
+**1 I 1960** — Metryki z gromady Wyczechy, w tym z Raciniewa, prowadzi urząd w Czarnem. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
+
 **31 XII 1966** — Trzy drogi lokalne przez wieś w urzędowym spisie. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
 **1970–1971** — Wieś liczy 266 osób. Rok później PGR użytkuje 589 hektarów. [4](https://czarne.pl/solectwo-raciniewo.html)
@@ -1078,6 +1084,8 @@ W spisach z 1858 i 1910 roku jako parafia ewangelicka figuruje sam **Ruthenberg*
 W księgach cywilnych szukaj pod **Standesamt Loosen, Kreis Schlochau**. To dzisiejsza Łoża. W Skanotece dla tego urzędu są cztery jednostki: zgony z 1876 roku, małżeństwa i zgony z 1939 roku oraz urodzenia z lat 1903–1905. Nie wszystkie zachowane roczniki są widoczne online. [63](https://agoff.de/?p=94682) [64](https://metryki.genealodzy.pl/id5347) [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
 Sprawdź też wykaz Westpreussen.de. Przy oddziale archiwum w Słupsku wymienia on urodzenia z lat 1903–1905. Zapisuj razem z nazwiskiem nazwę osady, rok, numer aktu i urząd. Samo określenie Ruthenberg może odnosić się zarówno do gminy, jak i do dóbr. [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, a więc i z Raciniewa, zapisywał urząd stanu cywilnego w Czarnem. Księgi prowadził wspólnie dla miasta i okolicznych gromad. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 W Archiwum Federalnym w Niemczech (Bundesarchiv), w zespole Ost-Dok 3, jest też spis dawnych mieszkańców Ruthenbergu, sporządzony po wojnie, oraz plan miejscowości. Znamy je tylko z wykazu, który podaje po jednej sztuce. [115](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=50)
 
@@ -1650,6 +1658,18 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 152. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
    Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
+
+153. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   S. 3–4, poz. 13. Zarządzenie Naczelnika Okręgowego Urzędu Miar w Poznaniu z 14 IV 1951 r. o legalizacji narzędzi mierniczych. Gmina Łoża: Czarne, 21–23 V. — Odczyt ze skanu · XII 2026
+
+154. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała Prezydium WRN nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego. § 3 pkt 2: urząd w Czarnem dla miasta oraz gromad Wyczechy i Sierpowo. § 17: wspólne księgi. § 21: w życie od 1 I 1960 r. — Odczyt ze skanu · XII 2026
+
+155. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   S. 2, poz. 91. Obwieszczenie Wydziału Rolnictwa i Leśnictwa Prezydium WRN z 25 VIII 1969 r. o założeniu ewidencji gruntów, między innymi dla gromady Wyczechy. — Odczyt ze skanu · XII 2026
+
+156. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
+   S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
