@@ -695,6 +695,18 @@ W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprz
 
 24 maja ogłoszono przetarg wyznaczony na 12 czerwca. Cena wywoławcza za całość wynosiła 1 021 300 zł. W wydaniu z 29 czerwca wyznaczono termin 18 lipca i kwotę 729 500 zł. Co ciekawe, za każdym razem ogłaszano „trzeci” przetarg. Na podstawie tych ogłoszeń można porównać ceny i numery gruntów. Losy sprzedaży pozostają otwarte. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
+### Czego brakowało w 2010 roku
+
+W lipcu 2010 roku gmina przyjęła plan odnowy Raciniewa. Na koniec poprzedniego roku mieszkało tu 111 osób. Obręb miał 1043,61 hektara, z czego trzy czwarte zajmowały użytki rolne. We wsi nie było wtedy sklepu, kanalizacji, placu zabaw ani boiska. Brakowało też szybkiego internetu. [139](https://bip.czarne.pl/dokumenty/1688)
+
+Najważniejszą sprawą była świetlica. Według planu wymagała kapitalnego remontu, nie miała ogrzewania ani wyposażenia. Miało tu siedzibę koło gospodyń. W tajnym głosowaniu wzięło udział dziesięć osób, a dziewięć opowiedziało się za rozbudową budynku. Chciano dobudować toalety, przerobić kuchnię i założyć ogrzewanie. Koszt oceniono na 155 tysięcy złotych. Czy i kiedy wykonano te prace, nie wiemy. [139](https://bip.czarne.pl/dokumenty/1688)
+
+### Cmentarz, zbiornik i plac zabaw
+
+21 grudnia 2010 roku rada postanowiła powiększyć cmentarz komunalny o działkę 14/1. To dziesięć arów. W marcu 2019 roku burmistrz rozpoczął postępowanie w sprawie utwardzenia części tego terenu i przebudowy drogi obok. [140](https://bip.czarne.pl/dokumenty/1725) [141](https://bip.czarne.pl/dokumenty/4842)
+
+We wrześniu 2016 roku starostwo przyjęło zgłoszenie rozbiórki zbiornika przeciwpożarowego na działce 89/3. Zgłosiła ją Agencja Nieruchomości Rolnych, która przejęła ziemię po gospodarstwach państwowych. W 2020 roku wieś wydała z funduszu sołeckiego cztery tysiące złotych na doposażenie placu zabaw i prawie dziesięć tysięcy na utwardzenie działek 12 i 13. Plac zabaw powstał więc między 2010 a 2020 rokiem. [142](https://bip.czarne.pl/dokumenty/2970) [143](https://bip.czarne.pl/pobierz/9125)
+
 ### Widok z góry
 
 Na zdjęciu Andrzeja Remusa dobrze widać zakręt drogi, mur i schody. Przy kościele zachowały się ślady dawnego cmentarza. Współczesny cmentarz znajduje się na sąsiedniej działce. W oddali, ponad koronami drzew, zaczynają się otwarte pola. [58](https://commons.wikimedia.org/wiki/File:Raciniewo_3.jpg) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
@@ -707,6 +719,8 @@ W niedzielę 22 grudnia 2024 roku w południe biskup Edward Dajczak pobłogosła
 
 Tego samego dnia w Bińczu poświęcono nową dzwonnicę. Obie uroczystości opisała jedna relacja prasowa. Dzwonnica, którą widać obok kościoła na starszej fotografii Raciniewa, to osobny budynek. [59](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu) [10](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Raciniewie.JPG) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+Na przełomie sierpnia i września 2024 roku doszło do zakażenia dwóch gminnych wodociągów, Wyczechy i Biernatka. Przy Wyczechach raport mówi o bakteriach z grupy coli. Raciniewo dostaje wodę z hydroforni w Biernatce, więc także tutaj dowożono mieszkańcom wodę butelkowaną. [144](https://bip.czarne.pl/pobierz/12746)
+
 ### Ilu mieszkańców ma Raciniewo?
 
 W gminnym zestawieniu osób zameldowanych na pobyt stały i czasowy przez trzy kolejne grudnie przy Raciniewie powtarzała się liczba 127. 30 września 2025 roku zameldowane były 132 osoby. Tyle samo podaje raport o stanie gminy na 31 grudnia 2025 roku. Spis powszechny liczy inaczej, bo pyta o faktyczne zamieszkanie: w 2011 roku naliczył 125 osób, w 2021 roku 114. [60](https://bip.czarne.pl/pobierz/13271#page=11) [71](https://bip.czarne.pl/dokumenty/8768) [72](https://bdl.stat.gov.pl/bdl/start)
@@ -718,6 +732,8 @@ W gminnym zestawieniu osób zameldowanych na pobyt stały i czasowy przez trzy k
 ### Gabloty na zdjęcia
 
 W 2025 roku w Raciniewie naprawiono dach świetlicy. W tym samym raporcie znajdziemy dzieci dojeżdżające stąd do szkoły w Wyczechach. 30 września 2024 roku gmina dowoziła ich czternaścioro, rok później trzynaścioro. W tym drugim zestawieniu tylko z Bińcza jeździło do tej szkoły więcej dzieci. [101](https://bip.czarne.pl/pobierz/13669#page=149)
+
+W 2025 roku z funduszu sołeckiego kupiono ławki, kosze i urządzenie do siłowni na powietrzu za 8856 złotych. [145](https://bip.czarne.pl/pobierz/13669)
 
 Pierwszy podział 22 362,48 zł funduszu sołeckiego na 2026 rok przewidywał 10 162,48 zł na remont świetlicy i 3000 zł na gabloty na zdjęcia. W zarządzeniu z 4 grudnia kwota całego funduszu pozostała taka sama. Największą pozycją jest w nim zagospodarowanie terenu przed świetlicą za 10 862,48 zł. [61](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [102](https://bip.czarne.pl/pobierz/14108#page=7)
 
@@ -872,6 +888,16 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1996–1997** — Letnie i zimowe spotkania w świetlicy. [97](https://bibliotekacyfrowa.eu/Content/30845/30027-0001.pdf#page=16) [98](https://bibliotekacyfrowa.eu/Content/28584/31450-0001.pdf#page=12)
 
 **V–VII 2000** — Sześć działek w ogłoszeniach pod nazwą Łoża. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+
+**20 VII 2010** — Plan odnowy wsi. Najpilniejsza jest świetlica. [139](https://bip.czarne.pl/dokumenty/1688)
+
+**21 XII 2010** — Rada powiększa cmentarz o dziesięć arów. [140](https://bip.czarne.pl/dokumenty/1725)
+
+**2 IX 2016** — Zgłoszenie rozbiórki zbiornika przeciwpożarowego. [142](https://bip.czarne.pl/dokumenty/2970)
+
+**2020** — Doposażenie placu zabaw, utwardzenie dwóch działek. [143](https://bip.czarne.pl/pobierz/9125)
+
+**VIII–IX 2024** — Zakażenie wodociągu. Mieszkańcy dostają wodę w butelkach. [144](https://bip.czarne.pl/pobierz/12746)
 
 **22 XII 2024** — Poświęcenie kościoła po remoncie. [59](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
@@ -1560,6 +1586,27 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 138. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+139. [Plan Odnowy Miejscowości Raciniewo na lata 2010–2017](https://bip.czarne.pl/dokumenty/1688) · PL  
+   Uchwała nr XLIV/280/10 Rady Miejskiej w Czarnem z 20 VII 2010 r. Mieszkańcy i grunty na s. 10–11, świetlica na s. 14, 47–48 i 50, braki we wsi na s. 23, głosowanie na s. 30 i 32. — Odczyt ze skanu · XII 2026
+
+140. [Uchwała nr III/14/10 w sprawie rozszerzenia cmentarza komunalnego w Raciniewie](https://bip.czarne.pl/dokumenty/1725) · PL  
+   21 XII 2010 r. Działka nr 14/1, 0,10 ha. — Odczyt ze skanu · XII 2026
+
+141. [Obwieszczenie burmistrza z 25 III 2019 r.](https://bip.czarne.pl/dokumenty/4842) · PL  
+   Wszczęcie postępowania o lokalizację inwestycji: droga nr 232056G i teren cmentarza na działce 14/1 w Raciniewie. — Odczyt ze skanu · XII 2026
+
+142. [Potwierdzenie przyjęcia zgłoszenia robót rozbiórkowych, 2 IX 2016 r.](https://bip.czarne.pl/dokumenty/2970) · PL  
+   Starostwo Powiatowe w Człuchowie. Zbiornik przeciwpożarowy na działce 89/3 w Raciniewie, zgłoszenie Agencji Nieruchomości Rolnych. — Odczyt ze skanu · XII 2026
+
+143. [Raport o stanie Gminy Czarne za 2020 rok](https://bip.czarne.pl/pobierz/9125) · PL  
+   Fundusz sołecki i inwestycje. Raciniewo: plac zabaw, działki 12 i 13, projekt drogi nr 232086G. — Tekst cyfrowy · XII 2026
+
+144. [Raport o stanie Gminy Czarne za 2024 rok](https://bip.czarne.pl/pobierz/12746) · PL  
+   S. 142–143, obrazy 146–147. Bakterie w wodociągach Wyczechy i Biernatka, woda butelkowana. — Odczyt ze skanu · XII 2026
+
+145. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
+   S. 46 i 53, obrazy 48 i 55. Wydatki funduszu sołeckiego Raciniewa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
