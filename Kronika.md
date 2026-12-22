@@ -954,6 +954,8 @@ Liczba obok nazwiska oznacza, ile razy indeks wymienia je pod Ruttenberg. Zachow
 
 Chrzty, śluby i pogrzeby z lat **1775–1830** są opisane pod nazwą Ruthenberg w wykazie ewangelickich ksiąg kościelnych. Wskazano w nim Archiwum Diecezjalne w Pelplinie oraz mikrofilmy FamilySearch. Według tego katalogu pozostałe tutejsze księgi prowadzone od 1691 roku uległy zniszczeniu w czasie drugiej wojny światowej. [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 W wykazie gmin wydanym w 1930 roku dla ewangelików podano **Elsenau** (Olszanowo), a dla katolików **Hammerstein** (Czarne). W przypadku rodzin z huty zajrzyj dodatkowo do wykazu części gminy na dole strony. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
 W spisach z 1858 i 1910 roku jako parafia ewangelicka figuruje sam **Ruthenberg**, a w 1910 roku jako katolicka **Hansfelde** (Nadziejewo). Wzmianek warto więc szukać pod wszystkimi tymi nazwami. [74](https://archive.org/details/WestPrussia-AddressBooks) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
