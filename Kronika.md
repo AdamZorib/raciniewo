@@ -947,8 +947,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1933 | 500 | Gmina Ruthenberg w zestawieniu Rademachera. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 433 | Gmina Ruthenberg w tym samym zestawieniu. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 266 | Mieszkańcy wsi według gminnego opracowania. [4](https://czarne.pl/solectwo-raciniewo.html) |
-| 1998 | 123 | Dane GUS dla miejscowości. [151](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
-| 2002 | 112 | Narodowy spis powszechny. [151](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 1988 | 123 | Narodowy spis powszechny. [151](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 112 | Narodowy spis powszechny. [151](https://bdl.stat.gov.pl/bdl/start) |
 | 2011 | 125 | Narodowy spis powszechny. [72](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 114 | Narodowy spis powszechny. [72](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 129 | Osoby zameldowane w grudniu. [60](https://bip.czarne.pl/pobierz/13271#page=11) |
@@ -1645,8 +1645,8 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 150. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) · PL  
    Warszawa 1954. S. 48, sieć Bińcze, Państwowe Gospodarstwa Rolne: majątek Stara Huta, nr 5. Raciniewa nie ma w sieciach Bińcze, Biskupnica, Czarne (s. 52) i Domisław (s. 57). — Sprawdzono na obrazie strony · XII 2026
 
-151. [GUS, Bank Danych Lokalnych, ludność miejscowości Raciniewo w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
-   Miejscowość o identyfikatorze 0742641, tematy P2883 i P2867. 1998: 123 osoby, 2002: 112 osób. — Odczyt danych · XII 2026
+151. [GUS, Bank Danych Lokalnych, ludność miejscowości Raciniewo w spisach z 1988 i 2002 roku](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Identyfikator 0742641. Spis z 1988 r.: 123 osoby (temat P2883), spis z 2002 r.: 112 osób (temat P2867). Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. — Odczyt danych · XII 2026
 
 152. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
    Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
