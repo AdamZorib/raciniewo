@@ -206,6 +206,8 @@ Strona z dziejów rodu Blücherów. Generał kupił w 1802 roku Schönwalde od
 
 W 1802 roku Ernestine sprzedała zięciowi dobra Schönwalde za 35 400 talarów. Umowie sprzeciwiły się jej druga córka i wnuczka, dziecko nieżyjącego już Karla Alexandra, żona kapitana von Schöninga. Obie ustąpiły w 1806 roku. Karl Alexander zmarł zatem przed tą datą. O tym, kto wziął po nim Raciniewo, książka milczy. Czy Blücher tu bywał, nie wiemy. [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
 
+Więcej mówi drzewo rodu Mehlingów, które w 1886 roku ogłosił emerytowany major von Roeder. Carl Alexander „zu Ruthenberg bei Hammerstein” zmarł według niego w 1791 roku. Był dwa razy żonaty, z panną von Born i z panną von Wirsbitzki. Imion żon autor nie znał. Córka nazywała się Ernestine Conradine. Jej mąż Friedrich Eberhard von Schöning był dziedzicem dóbr Stannomin w powiecie inowrocławskim. Księga gruntowa zna jako panią von Mehling Katharinę z domu von Przywicką, której matka była z Bornów. Autor drzewa mógł więc pomylić matkę z córką, a nazwisko Przywicki zniekształcić. To nasze przypuszczenie. Kto miał Raciniewo po 1791 roku, nadal nie wiemy. [135](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up)
+
 Jedna rzecz się nie zgadza. Spis wasali daje Karlowi von Mehling 37 lat. Urodziłby się więc przed 1740 rokiem, a Ernestine, zmarła w 1803 roku w wieku 74 lat, była wtedy dzieckiem. Albo w spisie jest błędny wiek, albo chodzi o innego Karla z tej rodziny. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) [117](https://archive.org/details/bub_gb_XetEAAAAYAAJ/page/n1024/mode/1up)
 
 W 1797 roku majątkiem zajmował się Friedrich Christian Eick. Rodowód rodziny Hinze nazywa go „Amtmann zu Adlig Ruthenberg”. Mógł być zarządcą albo dzierżawcą, samo słowo tego nie rozstrzyga. Eick był pierwszym mężem jednej z przodkiń tej rodziny. Rozwiedli się około 1804 roku. Zapisano o nim krótko: „dobry myśliwy, ale zły gospodarz”. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
@@ -746,6 +748,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1775–1830** — Z tego okresu zachowały się ewangelickie księgi metrykalne. [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
 
 **1789** — Goldbeck wymienia piętnaście palenisk i barona von Mehling. [15](https://archive.org/details/10000859bsb/page/n340/mode/1up)
+
+**1791** — Umiera Carl Alexander von Mehling, według drzewa rodu z 1886 roku. [135](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up)
 
 **1797** — Friedrich Christian Eick jest amtmannem w majątku. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
@@ -1526,6 +1530,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 134. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+
+135. [Der Deutsche Herold, rocznik 17, 1886](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up) · DE  
+   S. 24–25, A. von Roeder: „Stammtafel der Freiherren von Mehling”. „Carl Alexander zu Ruthenberg bei Hammerstein, † 1791”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
