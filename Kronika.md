@@ -178,6 +178,8 @@ Po pierwszym rozbiorze w 1772 roku pruska administracja zaczęła spisywać prze
 
 Na filmie 6039 znajdziemy dziewiętnaście pozycji, a na filmie 6041 dwadzieścia dwie. W obu seriach widnieją m.in. Johan Damrau, Christian Doring, Johan i Michael Foytke, Frantz Kranz oraz Maria Petzin. Michael Spann w drugim zestawieniu występuje nawet dwukrotnie. Dlatego w indeksie na końcu tej kroniki policzono **41 wpisów**. Wiele rodzin pojawia się w obu seriach, a dzieci wpisywano przeważnie tylko liczbowo. [13](https://www.odessa3.org/collections/land/wprussia/)
 
+Wszystkich mieszkańców policzył z odpisów katastru Georg Dabinnus. W majątku, na 14 włókach, żyło 109 osób, a we wsi, na 12 włókach, 71. Razem 180. Właścicielką była wdowa Maria Elisabeth von Przywidzka z domu von Born. Mieszkała na miejscu z jedną córką. [159](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 Dobrym przykładem jest Catharina Grossmanin, zapisana w drugiej serii jako Katharina Grossmanin. Jeszcze dalej od siebie są dwie formy przy imieniu Marianna — *Przycvidska* i *Przyotvoidska von*. Podobieństwo do nazwiska znanego z księgi gruntowej jest intrygujące. Imię Maria Elisabeth z tamtego wypisu pozostaje jednak inne. [13](https://www.odessa3.org/collections/land/wprussia/) [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
 ### Dwóch Karlów i piętnaście palenisk
@@ -943,6 +945,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1772 | 180 | Majątek 109, wieś 71. Policzone z odpisów katastru. [159](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1823 | 60 | Słownik Mützella i Kruga, najpewniej sam majątek. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) |
 | 1847 | 154 | Leksykon Huhna, rok wydania tomu. Majątek z kościołem, 18 domów. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up) |
 | 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) |
@@ -1678,6 +1681,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 158. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
    S. 37–57. Poz. 261: W. Reschenberg, dzierżawca dóbr, Ruthenberg, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+159. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 474a i b: „Ruthenberg”, wdowa M. v. Przywidzki. Majątek 14 włók i 109 osób, wieś 12 włók i 71 osób. S. 35: rodzina właścicielki. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
