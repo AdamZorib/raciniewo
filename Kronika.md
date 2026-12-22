@@ -63,7 +63,7 @@ Rola była słaba. Dlatego jako daninę zbożową wyznaczono po jednym szeflu ow
 
 21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Henning miał w Raciniewie cztery łany i młyn, który nazwano *Wronckemuele*. Należały do niego także cała Łoża oraz Wyczechy bez ośmiu łanów. Król oddał mu to wszystko dziedzicznie, z obowiązkiem służby wojennej. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
-31 października 1557 roku przywilej potwierdził Zygmunt August. Prosili o to Henning a Walde z Łoży i jego czterej bracia. Jednym z nich był Mateusz. [134](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) W rejestrze z 1570 roku Maciej a Walde płaci w Raciniewie właśnie od czterech łanów. To najpewniej ta sama część wsi, nadal w rękach tej samej rodziny. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+31 października 1557 roku przywilej potwierdził Zygmunt August. Koniec wpisu w księdze się nie zachował. Datę znamy tylko z drukowanego streszczenia. Prosili o to Henning a Walde z Łoży i jego czterej bracia. Jednym z nich był Mateusz. [134](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) W rejestrze z 1570 roku Maciej a Walde płaci w Raciniewie właśnie od czterech łanów. To najpewniej ta sama część wsi, nadal w rękach tej samej rodziny. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 Gdzie dokładnie stał młyn, przywilej nie mówi. Do kogo należała wtedy reszta wsi, też nie wiemy. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
@@ -1547,7 +1547,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Nagłówek mówi o czterech łanach w Raciniewie. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
 
 134. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data i miejsce za streszczeniem, koniec wpisu w księdze się nie zachował). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
 
 135. [Der Deutsche Herold, rocznik 17, 1886](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up) · DE  
    S. 24–25, A. von Roeder: „Stammtafel der Freiherren von Mehling”. „Carl Alexander zu Ruthenberg bei Hammerstein, † 1791”. — Odczyt ze skanu · XII 2026
