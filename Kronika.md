@@ -103,9 +103,9 @@ Gdy w 1617 roku arcybiskup Wawrzyniec Gembicki wyliczał kościoły dekanatu cza
 
 W połowie stulecia kościół służył już protestantom. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach, której nie oglądaliśmy. Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
-Historyk Lech Łbik uważa, że kościół w Raciniewie zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Roku budowy nie podaje. W 1570 roku Raciniewo nie miało własnej parafii. Jedną część wsi zapisano pod Domisławiem, drugą pod Łożą. [152](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
-
 To samo hasło kończy się zdaniem, że drewniany kościół ewangelicki jest „filialny par. w Łoży”. Niemieckie druki mówią co innego. U Goldbecka w 1789 roku i u Harnocha w 1890 roku Raciniewo jest filią Olszanowa. Zdanie słownika trzeba uznać za pomyłkę albo skrót myślowy. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [15](https://archive.org/details/10000859bsb/page/n340/mode/1up) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+Historyk Lech Łbik uważa, że kościół w Raciniewie zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Roku budowy nie podaje. W 1570 roku Raciniewo nie miało własnej parafii. Jedną część wsi zapisano pod Domisławiem, drugą pod Łożą. [152](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ### Osiem włók osiadłych i cztery puste
 
@@ -312,8 +312,6 @@ S. 161. Czytaj od prawego marginesu w lewo. W kolumnie 17 suma 16 osób. Dalej n
 
 Pod numerem 131 spisano 1655 hektarów obszaru dworskiego. Dopiero u dołu strony 164 drobny druk zdradza, skąd wzięło się tyle domów. Bärenwalderhütte razem z Grünhof miały ich dziesięć i 91 mieszkańców. Przy młynie parowym, po niemiecku *Dampfmühle*, zapisano sześć domów z 64 mieszkańcami. Obie liczby zawierają się już w 246 osobach z tabeli. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
-Młyn parowy wymienia też księga adresowa z 1896 roku, razem z dobrami Miethkego. To zapewne ten sam młyn, przy którym w 1885 roku mieszkały 64 osoby. [148](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=375) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
-
 ![Drugi Ruthenberg i przypis 131](assets/spis164.jpg)
 
 Tu potrzebne są dwa miejsca na jednej stronie. Górna tabela podaje powierzchnię, a przypis 131 osobno wylicza osady z liczbą domów i mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -323,6 +321,8 @@ Tu potrzebne są dwa miejsca na jednej stronie. Górna tabela podaje powierzchni
 Wiersz 131 na s. 165. W 42 gospodarstwach mieszkało 117 mężczyzn i 129 kobiet. W kolumnach wyznaniowych 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Po odjęciu obu grup zostaje dziesięć domów i 91 osób w pozostałej części obszaru dworskiego. To wynik odejmowania. Liczba 91 pojawia się więc dwukrotnie, raz w druku i raz w naszym rachunku. Łącznie z gminą wiejską oba wpisy obejmują 262 osoby, 29 domów i 47 gospodarstw domowych. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Młyn parowy wymienia też księga adresowa z 1896 roku, razem z dobrami Miethkego. To zapewne ten sam młyn, przy którym w 1885 roku mieszkały 64 osoby. [148](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=375) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ### Kilometr 111,99
 
@@ -647,13 +647,13 @@ W gminnym zarysie dziejów pojawia się rok 1946 jako czas zatwierdzenia nazwy. 
 
 Wiersz 58 wykazu ze „Szczecińskiego Dziennika Wojewódzkiego”. W środkowej kolumnie końcówka dopełniacza i przymiotnik, w prawej dawna nazwa niemiecka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
-14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Błędny jest najpewniej odsetek, bo liczby rodzin zgadzają się z sumą dla całej gminy Łoża. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
-
 Cztery miesiące później nazwę powtórzył *Monitor Polski*. W numerze z 22 sierpnia 1947 roku, w rozporządzeniu z 1 lipca, obok siebie stoją Raciniewo, końcówka dopełniacza „-wa”, przymiotnik „raciniewski”, powiat człuchowski i dawne Ruthenberg. W wojewódzkim wykazie z kwietnia są też sąsiedzi: Przygórze za Neubergen i Trzcinne za Bärenhütte. Tę drugą nazwę rok później zastąpiła Stara Huta. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ![Ruthenberg otrzymuje urzędową polską nazwę](assets/nazwa.webp)
 
 Nagłówek i wiersz z prawej kolumny wykazu. Nazwa powiatu pozwala odróżnić tę wieś od Raciniewa w ziemi chełmińskiej. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
+
+14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Błędny jest najpewniej odsetek, bo liczby rodzin zgadzają się z sumą dla całej gminy Łoża. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ### Gromada numer siedem
 
