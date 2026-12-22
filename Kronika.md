@@ -645,7 +645,7 @@ W gminnym zarysie dziejów pojawia się rok 1946 jako czas zatwierdzenia nazwy. 
 
 Wiersz 58 wykazu ze „Szczecińskiego Dziennika Wojewódzkiego”. W środkowej kolumnie końcówka dopełniacza i przymiotnik, w prawej dawna nazwa niemiecka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
-14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Gdzie jest błąd, nie wiemy. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Gdzie jest błąd, nie wiemy. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 Cztery miesiące później nazwę powtórzył *Monitor Polski*. W numerze z 22 sierpnia 1947 roku, w rozporządzeniu z 1 lipca, obok siebie stoją Raciniewo, końcówka dopełniacza „-wa”, przymiotnik „raciniewski”, powiat człuchowski i dawne Ruthenberg. W wojewódzkim wykazie z kwietnia są też sąsiedzi: Przygórze za Neubergen i Trzcinne za Bärenhütte. Tę drugą nazwę rok później zastąpiła Stara Huta. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
@@ -871,7 +871,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **22 VIII 1947** — Nazwa powtórzona w Monitorze Polskim. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
 
-**14 IX 1947** — W Raciniewie jest 66 rodzin polskich i 19 ukraińskich. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+**14 IX 1947** — W wierszu Raciniewa 66 rodzin polskich i 19 ukraińskich. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 **1948** — Do gromady należą też Stara Huta i Leśna Huta. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
@@ -945,6 +945,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1933 | 500 | Gmina Ruthenberg w zestawieniu Rademachera. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 433 | Gmina Ruthenberg w tym samym zestawieniu. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 266 | Mieszkańcy wsi według gminnego opracowania. [4](https://czarne.pl/solectwo-raciniewo.html) |
+| 1998 | 123 | Dane GUS dla miejscowości. [151](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 2002 | 112 | Narodowy spis powszechny. [151](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
 | 2011 | 125 | Narodowy spis powszechny. [72](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 114 | Narodowy spis powszechny. [72](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 129 | Osoby zameldowane w grudniu. [60](https://bip.czarne.pl/pobierz/13271#page=11) |
@@ -1640,6 +1642,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 150. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) · PL  
    Warszawa 1954. S. 48, sieć Bińcze, Państwowe Gospodarstwa Rolne: majątek Stara Huta, nr 5. Raciniewa nie ma w sieciach Bińcze, Biskupnica, Czarne (s. 52) i Domisław (s. 57). — Sprawdzono na obrazie strony · XII 2026
+
+151. [GUS, Bank Danych Lokalnych, ludność miejscowości Raciniewo w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
+   Miejscowość o identyfikatorze 0742641, tematy P2883 i P2867. 1998: 123 osób, 2002: 112 osób. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
