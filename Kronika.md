@@ -59,6 +59,18 @@ Rola była słaba. Dlatego jako daninę zbożową wyznaczono po jednym szeflu ow
 > **Pod którą nazwą szukać wsi?**  
 > W dokumentach występują m.in. Rutenberge, Rautenberg i Ruthenberg. Językoznawcy biorą pod uwagę przeniesienie nazwy z Marchii Wkrzańskiej. Rozważają też związki z niemieckim *roden*, czyli karczować, oraz *Rute*, czyli pręt. Raciniewo koło Unisławia ma w słowniku własne hasło i inną historię. [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16)
 
+### Cztery łany i młyn
+
+21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Henning miał w Raciniewie cztery łany i młyn, który nazwano *Wronckemuele*. Należały do niego także cała Łoża oraz Wyczechy bez ośmiu łanów. Król oddał mu to wszystko dziedzicznie, z obowiązkiem służby wojennej. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+31 października 1557 roku przywilej potwierdził Zygmunt August. Prosili o to Henning a Walde z Łoży i jego czterej bracia. Jednym z nich był Mateusz. [134](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) W rejestrze z 1570 roku Maciej a Walde płaci w Raciniewie właśnie od czterech łanów. To najpewniej ta sama część wsi, nadal w rękach tej samej rodziny. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+Gdzie dokładnie stał młyn, przywilej nie mówi. Do kogo należała wtedy reszta wsi, też nie wiemy. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+![Cztery łany w Raciniewie w 1526 roku](assets/mk1526.webp)
+
+Nagłówek brzmi „Super quatuor laneos in Rautenberck Henningo de Wolde”. W ostatnim wierszu widać nazwę wsi i młyn „Wronckemuele”. Metryka Koronna, księga 40, s. 95. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
 ### Dwa wpisy z roku 1570
 
 Po pokoju toruńskim z 1466 roku Raciniewo było wsią szlachecką w Prusach Królewskich. W rejestrze poborowym z 1570 roku trzeba go szukać dwukrotnie. Dziewięć stron dzieli zapis pod parafią Domisław od drugiego, pod parafią Łoża. W obu wydawca rozpoznał tę samą wieś. [4](https://czarne.pl/solectwo-raciniewo.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157)
@@ -710,6 +722,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **ok. 1400** — Herman i Nitze uzyskują odnowienie przywileju ojca. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **XV wiek** — Rutenberg wśród dóbr lennych komturii człuchowskiej. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+**21 VI 1526** — Henning de Wolde dostaje przywilej na cztery łany i młyn. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+**31 X 1557** — Zygmunt August potwierdza przywilej Henningowi i jego braciom. [134](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
 
 **1570** — Trzy części własności szlacheckiej w dwóch wpisach podatkowych. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
@@ -1504,6 +1520,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 132. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
    Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
+
+133. [Metryka Koronna, księga MK 40, s. 95–97](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Nagłówek mówi o czterech łanach w Raciniewie. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
+
+134. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
