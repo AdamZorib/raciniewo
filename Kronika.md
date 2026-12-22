@@ -791,7 +791,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1851** — Zakończenie uwłaszczenia według historii gminy. [4](https://czarne.pl/solectwo-raciniewo.html)
 
-**1857** — Wykaz szlachty podaje panią von Zitzewitz jako właścicielkę Ruthenbergu. [136](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000068/full/full/0/native.jpg)
+**1857** — Wykaz dóbr rycerskich podaje panią von Zitzewitz jako właścicielkę Ruthenbergu. [136](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000068/full/full/0/native.jpg)
 
 **1858** — Dobra rycerskie z ewangelickim kościołem filialnym, 222 mieszkańców. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up)
 
