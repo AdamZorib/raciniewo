@@ -20,6 +20,10 @@ Historycy rozróżniają tu trzy wydarzenia. Najpierw było nadanie dla ojca. Po
 
 Friedrich Lorentz zestawił w jednym akapicie nadanie, obmiar i wystawienie nowego przywileju. Przybliżoną datę poprzedza skrót „ca.”. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Raciniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Raciniewa nie podaje i my ich nie znamy. [129](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ### Cztery włóki nadwyżki
 
 Kiedy mierniczy skończyli pracę, w obrębie starych granic doliczyli się jeszcze czterech włók. Za nadwyżkę zapłacono 40 grzywien. W zdaniu o zakupie pisarz użył liczby mnogiej. Najpewniej miał na myśli obu braci, bo to do nich wielokrotnie wraca w całym akcie. Przy samej zapłacie nie powtórzył ich imion. Wszystkie 46 włók objęto tym samym prawem chełmińskim i obowiązkiem służby. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -700,6 +704,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1378–1382** — Konrad Wallenrod zarządza pomiar gruntów. Datowanie według Lorentza. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
 **ok. 1400** — Herman i Nitze uzyskują odnowienie przywileju ojca. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**XV wiek** — Rutenberg wśród dóbr lennych komturii człuchowskiej. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
 **1570** — Trzy części własności szlacheckiej w dwóch wpisach podatkowych. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
@@ -1475,6 +1481,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 127. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 5 VI 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up) · PL  
    Poz. 13, ogłoszenie o rozwiązaniu spółdzielni produkcyjnych, nr 16: RZS „Młoda Gwardia”, Raciniewo. — Odczyt ze skanu · XII 2026
+
+128. [Lotar Weber, Preussen vor 500 Jahren](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up) · DE  
+   Gdańsk 1878. Komturia człuchowska, s. 368–371. Dobra lenne, s. 369, „Rutenberg”. O spisie z lat 1437–1438 i jego lukach początek rozdziału 14. — Odczyt ze skanu · XII 2026
+
+129. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
