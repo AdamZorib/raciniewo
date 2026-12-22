@@ -262,6 +262,8 @@ Pozycja 3369. „Fil. v. Elsenau” to filia Olszanowa, liczba 60 oznacza mieszk
 
 ### Dzierżawa od dnia Zwiastowania
 
+Wcześniejszym dzierżawcą był W. Reschenberg. Jego nazwisko stoi na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku, przy kwocie 200 talarów. Czy zapłacił, nie wiemy. [158](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+
 W październiku 1872 roku na łamach *Danziger Zeitung* ukazało się ogłoszenie podpisane w Bińczu przez panią von Zitzewitz z domu von Brunn. Zamierzała wydzierżawić Ruthenberg i Neuberg na dwanaście lat, od 25 marca następnego roku. Chętni mogli przejąć oba majątki razem albo każdy z osobna. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
 
 Przy Raciniewie wyliczyła około dwóch tysięcy mórg ziemi, 66 mórg łąk i dobre zabudowania gospodarcze. Zostawiła przyszłemu dzierżawcy jeszcze jedną możliwość. Jeśli zechce, właścicielka wybuduje gorzelnię. Z samej oferty nie wiadomo, czy któryś z dzierżawców o nią poprosił. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
@@ -1673,6 +1675,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 157. [Monitor Polski 1949, nr A-33 z 30 V, poz. 493](https://api.sejm.gov.pl/eli/acts/MP/1949/493/text.pdf) · PL  
    Orzeczenie nr 12 Ministra Leśnictwa z 11 V 1949 r. o przejściu przedsiębiorstw na własność państwa, s. 12, lp. 262: tartak wodny, Stara Huta, powiat Człuchów. — Odczyt ze skanu · XII 2026
+
+158. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 37–57. Poz. 261: W. Reschenberg, dzierżawca dóbr, Ruthenberg, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
