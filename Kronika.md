@@ -212,6 +212,16 @@ Jedna rzecz się nie zgadza. Spis wasali daje Karlowi von Mehling 37 lat. Urodzi
 
 W 1797 roku majątkiem zajmował się Friedrich Christian Eick. Rodowód rodziny Hinze nazywa go „Amtmann zu Adlig Ruthenberg”. Mógł być zarządcą albo dzierżawcą, samo słowo tego nie rozstrzyga. Eick był pierwszym mężem jednej z przodkiń tej rodziny. Rozwiedli się około 1804 roku. Zapisano o nim krótko: „dobry myśliwy, ale zły gospodarz”. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [137](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Raciniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Sześć lat później Prusy powołały obronę krajową, Landwehrę. Raciniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Raciniewa trafił do Landwehry, nie wiemy. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 ## 1801–1900 · Po kupców wysyłano pojazd na dworzec
 
 Kto przyjechałby do Raciniewa w poniedziałek 14 czerwca 1897 roku o dziewiątej rano, trafiłby na sprzedaż ziemi. Miejscem spotkania było podwórze majątku. Zainteresowani mogli też umówić się wcześniej i obejrzeć grunty. Wystarczyło zgłosić się do zarządu majątku, a na stacji w Bińczu miał czekać pojazd. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up)
@@ -754,6 +764,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1791** — Umiera Carl Alexander von Mehling, według drzewa rodu z 1886 roku. [135](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up)
 
 **1797** — Friedrich Christian Eick jest amtmannem w majątku. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
+**II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [137](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+**24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1823** — Słownik Mützella i Kruga: majątek główny, 60 osób. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up)
 
@@ -1540,6 +1554,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 136. [Karl Friedrich Rauer, Alphabetischer Nachweis (Adressbuch) des in den Preussischen Staaten mit Rittergütern angesessenen Adels](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) · DE  
    Berlin 1857, s. 268: „Frau v. Zitzewitz. Bärenwalde. Schlochau. Ruthenberg. Schlochau.” — Odczyt ze skanu · XII 2026
+
+137. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
+   Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
+
+138. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
+   Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
