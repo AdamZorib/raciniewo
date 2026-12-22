@@ -358,6 +358,8 @@ Gospodarstwo rentowe pozwalało rozłożyć ciężar nabycia ziemi w czasie. Poz
 
 Między tymi ogłoszeniami, w lutym 1896 roku, Miethke oferował z wolnej ręki małe parcele roli i karczowisk z łąkami, „tuż przy wsi i szosie, około 20 minut od dworca”. Umowy można było zawierać u niego codziennie. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_041_257487)
 
+Przy majątku działał młyn parowy. Księga adresowa z 1896 roku wymienia go razem z dobrami Miethkego. To zapewne ten sam młyn, przy którym w 1885 roku spisano 64 mieszkańców. [148](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=375) [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
 ![Dach nad głową na czas budowy](assets/mieszkanie.webp)
 
 Oferta z 25 kwietnia 1897 roku. Warunki dotyczące mieszkania i przewozu zapisano na samym końcu ogłoszenia. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_096_264459/page/n6/mode/1up)
@@ -643,6 +645,8 @@ W gminnym zarysie dziejów pojawia się rok 1946 jako czas zatwierdzenia nazwy. 
 
 Wiersz 58 wykazu ze „Szczecińskiego Dziennika Wojewódzkiego”. W środkowej kolumnie końcówka dopełniacza i przymiotnik, w prawej dawna nazwa niemiecka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
+14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Gdzie jest błąd, nie wiemy. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+
 Cztery miesiące później nazwę powtórzył *Monitor Polski*. W numerze z 22 sierpnia 1947 roku, w rozporządzeniu z 1 lipca, obok siebie stoją Raciniewo, końcówka dopełniacza „-wa”, przymiotnik „raciniewski”, powiat człuchowski i dawne Ruthenberg. W wojewódzkim wykazie z kwietnia są też sąsiedzi: Przygórze za Neubergen i Trzcinne za Bärenhütte. Tę drugą nazwę rok później zastąpiła Stara Huta. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ![Ruthenberg otrzymuje urzędową polską nazwę](assets/nazwa.webp)
@@ -865,6 +869,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **22 VIII 1947** — Nazwa powtórzona w Monitorze Polskim. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
 
+**14 IX 1947** — W Raciniewie jest 66 rodzin polskich i 19 ukraińskich. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+
 **1948** — Do gromady należą też Stara Huta i Leśna Huta. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 **V 1948** — Nadleśnictwo Stara Huta przeniesione do Czarnego. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up)
@@ -1005,7 +1011,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **von Mehling, Karl Alexander** — Pan na Raciniewie, szwagier Blüchera. Zmarł w 1791 roku, jak podaje drzewo rodu.
 
-**Miethke, Johannes** — Właściciel majątku w księdze adresowej z 1903 roku.
+**Miethke, Johannes** — Właściciel majątku w księdze adresowej z 1903 roku. W 1896 roku miał też młyn parowy.
 
 **Müller, Erhard** — Właściciel mleczarni parowej, wzmianki z lat 1912–1925.
 
@@ -1621,6 +1627,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427) · DE  
    S. 10 (obraz 40), pkt VII, i s. 139 (obraz 427), pkt XII, kronika personalna. — Odczyt ze skanu · XII 2026
+
+148. [C. Leuchs, Adressbuch aller Länder der Erde, tom 11a, 1896](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=375) · DE  
+   S. 221 (obraz 375): „Ruthenberg (Hammerstein): Miethke, Rittergut, Mühle, Dampfbetr.” Rok wydania według katalogu biblioteki. — Odczyt ze skanu · XII 2026
+
+149. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
+   Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 237, stan z 14 IX 1947 r.: 66 rodzin polskich, ukraińskie według kategorii A, B i C: 1, 6 i 12, odsetek w druku 30,5. O kategoriach s. 227. Podstawa: sprawozdanie starostwa z 20 IX 1947 r. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
