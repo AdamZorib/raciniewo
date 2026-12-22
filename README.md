@@ -11,7 +11,7 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Rac
 ## Zawartość wydania
 
 - Sześć części kroniki, 64 pozycje w czytelni, 146 wpisów bibliografii (stan z 22 grudnia 2026 roku, po dodaniu mleczarni, pogrzebów Przywickich i wzmianki o Blücherze). Źródła 1–91 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Osiem nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
-- Opowieść liczy 16 rozdziałów, prolog i epilog, około 7100 słów. Przy tempie 190–215 słów na minutę daje to około 35 minut cichej lektury. Wersja tekstowa, bez nagrania.
+- Opowieść liczy 16 rozdziałów, prolog i epilog, około 6000 słów. Przy tempie 200 słów na minutę daje to około 30 minut cichej lektury. Wersja tekstowa, bez nagrania.
 - Dwie mapy. Przy schemacie okolicy jest fragment dawnego arkusza z czterema punktami. W czytelni można powiększyć go bez oznaczeń. Działa wyszukiwanie w kronice pod Ctrl+K lub Cmd+K, osobno w źródłach po numerze, fragmencie opisu albo roku.
 - W źródłach 1, 26, 42 i 85 odczytano pełne karty. Źródła 50, 52, 53, 93 oraz 103–105 potwierdzają zakres i sygnatury akt. Nie udostępniają treści wymienionych teczek. Wspomnienie Eriki Janke z pozycji 48 zachowano i rozszerzono jego kontekst.
 - Nowe pozycje 92–105 obejmują regest porównawczy z 1398 roku, szkołę, prasę z lat 1986–2000, wykaz dróg, raport gminy i grudniowy plan funduszu, a także inwentarze gminy Łoża. Zapis nazwiska Ewy Łosińskiej przyjęto za odczytem gazety z 1986 roku. Plan funduszu nie potwierdza zakupu, a ogłoszenia o sprzedaży nie dowodzą transakcji.
