@@ -665,7 +665,7 @@ W 1948 roku w skład gromady Raciniewo oprócz samej wsi weszły dwa osiedla, St
 
 W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak wodny. Orzeczenie o przejęciu go przez państwo ma datę 11 maja 1949 roku. [157](https://api.sejm.gov.pl/eli/acts/MP/1949/493/text.pdf) W październiku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Łoża, a więc i z Raciniewa, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Łoża, a więc i z Raciniewa, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 W spisie telefonów na rok 1954 Stara Huta jest już majątkiem państwowym. Numer 5 w sieci Bińcza miało tamtejsze gospodarstwo PGR. Raciniewo nie miało własnej sieci. Nie ma go też wśród abonentów Bińcza, Biskupnicy, Czarnego i Domisławia. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [150](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
@@ -689,7 +689,7 @@ W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wp
 
 Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe normy obowiązkowych dostaw zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Stół na dożynkach i lotka sołtysa
 
@@ -1085,7 +1085,7 @@ W księgach cywilnych szukaj pod **Standesamt Loosen, Kreis Schlochau**. To dzis
 
 Sprawdź też wykaz Westpreussen.de. Przy oddziale archiwum w Słupsku wymienia on urodzenia z lat 1903–1905. Zapisuj razem z nazwiskiem nazwę osady, rok, numer aktu i urząd. Samo określenie Ruthenberg może odnosić się zarówno do gminy, jak i do dóbr. [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, a więc i z Raciniewa, zapisywał urząd stanu cywilnego w Czarnem. Księgi prowadził wspólnie dla miasta i okolicznych gromad. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, a więc i z Raciniewa, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i gromad Wyczechy i Sierpowo. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 W Archiwum Federalnym w Niemczech (Bundesarchiv), w zespole Ost-Dok 3, jest też spis dawnych mieszkańców Ruthenbergu, sporządzony po wojnie, oraz plan miejscowości. Znamy je tylko z wykazu, który podaje po jednej sztuce. [115](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=50)
 
