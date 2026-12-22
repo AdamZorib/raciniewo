@@ -951,7 +951,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **von Mehling, Karl i Karl** — Ojciec i syn w wykazie z lat siedemdziesiątych XVIII wieku.
 
-**von Mehling, Karl Alexander** — Pan na Raciniewie, szwagier Blüchera. Zmarł przed 1806 rokiem.
+**von Mehling, Karl Alexander** — Pan na Raciniewie, szwagier Blüchera. Zmarł w 1791 roku, jak podaje drzewo rodu.
 
 **Miethke, Johannes** — Właściciel majątku w księdze adresowej z 1903 roku.
 
