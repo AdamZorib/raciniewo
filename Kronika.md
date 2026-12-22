@@ -364,11 +364,47 @@ Wykaz rolników powiatu człuchowskiego. Litera R w nawiasie oznacza dobra rycer
 
 „Die Presse”, numer z 11 marca 1911 roku. Postępowanie upadłościowe dotyczyło spółdzielni w Lichtenhagen. W nagłówku korespondencji podano mylącą datę majową. [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
 
-W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. Koch'sche Hauptverwaltung Ruthenberg*, czyli główny zarząd dóbr von Kocha, a numer 7 tutejsza mleczarnia. Majątek zmienił więc właściciela najpóźniej w tym roku. Opracowanie o cmentarzu podaje za księgami adresowymi więcej szczegółów: Leonharda Spohna w 1909 roku, mieszkającego w Bińczu konsula generalnego Rudolfa von Kocha w 1912 i 1922 roku oraz inspektora Emila Stinshoffa. Tych ksiąg nie oglądaliśmy. Inwentaryzacja parku z 1979 roku podaje jeszcze inny ciąg, bez wskazania źródeł: 1888 Kraft, 1892 Mielke, 1898 Spohn, 1917 von Koch. W co najmniej dwóch punktach kłóci się on z drukami z epoki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
+W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. Koch'sche Hauptverwaltung Ruthenberg*, czyli główny zarząd dóbr von Kocha, a numer 7 tutejsza mleczarnia. Majątek zmienił więc właściciela najpóźniej w tym roku. Opracowanie o cmentarzu podaje za księgami adresowymi więcej szczegółów: Leonharda Spohna w 1909 roku, mieszkającego w Bińczu konsula generalnego Rudolfa von Kocha w 1912 i 1922 roku oraz inspektora Emila Stinshoffa. Tych ksiąg nie oglądaliśmy. Samego Rudolpha Kocha, radcę handlowego z Berlina i właściciela dóbr Bärenwalde, pruski dziennik urzędowy ogłosił szlachcicem 30 października 1908 roku. [114](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) Inwentaryzacja parku z 1979 roku podaje jeszcze inny ciąg, bez wskazania źródeł: 1888 Kraft, 1892 Mielke, 1898 Spohn, 1917 von Koch. W co najmniej dwóch punktach kłóci się on z drukami z epoki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
 ![Sześć numerów centrali w Łoży, 1914](assets/telefon14.webp)
 
 Numer 4 ma główny zarząd dóbr von Kocha w Ruthenbergu, numer 7 tutejsza mleczarnia. Pod piątką ekspedycja towarowa na stacji w Domisławiu. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+
+### Mleczarnia parowa pod numerem siódmym
+
+O tej mleczarni wiemy sporo dzięki branżowej gazecie z Hildesheim. „Molkerei-Zeitung” drukowała ogłoszenia o pracy, sprzedaży maszyn i całych zakładów. W marcu 1910 roku wymieniła wśród świeżo obsadzonych posad Arthura Waltera z Ruthenbergu. Jesienią Walter szukał młodej mleczarki. Dawał 25 marek pensji i miejsce przy rodzinnym stole. Zimą praca wypadała co drugi dzień. [106](https://archive.org/details/molkereizeitung241unse/page/n179/mode/1up)
+
+W styczniu 1911 roku zakład wystawiono na sprzedaż. Stał przy głównej szosie, około dwudziestu minut od stacji Domslaff, dzisiejszego Domisławia. Przerabiał około 900 litrów mleka i płacił za nie średnio 9 fenigów. Zarządca zapewniał, że drugie tyle mleka da się jeszcze pozyskać. Były tam też chlewy na około 80 świń, miejsce dla dwóch koni i dwie i pół morgi ziemi. Za całość żądano 30 000 marek. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up)
+
+![Mleczarnia na sprzedaż, styczeń 1911](assets/mleczarnia11.webp)
+
+Dwadzieścia minut od stacji, 900 litrów mleka, miejsce dla 80 świń, cena 30 000 marek. Zgłoszenia przyjmował zarządca Arthur Walther. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up)
+
+Kupiec nie znalazł się od razu. W marcu Walter oferował 60 cetnarów twarogu, po 10 marek za cetnar, a pod koniec miesiąca szukał uczennicy na rok nauki. 26 kwietnia mleczarnia wróciła do ogłoszeń, tym razem „znacznie poniżej wartości”. Mleka było już 1200 litrów. Budynki opisano jako murowane, a maszyny jako utrzymane bez zarzutu. Fachowcowi miało wystarczyć 7–8 tysięcy marek kapitału. Kto był wtedy właścicielem, ogłoszenia nie mówią. Walter podpisywał się jako zarządca. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up)
+
+#### Erhard Müller i 140 funtów węgla
+
+W marcu 1912 roku pojawia się właściciel, **Erhard Müller**. Przejął więc zakład najpewniej między wiosną 1911 a początkiem 1912 roku. Umowy nie znamy. Jego nazwisko zapisała berlińska firma Holzapfel, która sprzedawała oszczędne ruszty do kotłów. Według jej reklamy Müller donosił, że dzięki nim spala codziennie o 140 funtów węgla mniej, czyli o 70 kilogramów. W październiku firma wróciła do tego przykładu i podała oszczędność około 30 procent. To słowa sprzedawcy rusztów, nie niezależny pomiar. [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up)
+
+![Raciniewo w reklamie rusztów, październik 1912](assets/ruszty12.webp)
+
+Ogłoszenie berlińskiej firmy Holzapfel w kształcie podkowy. Dopisek na dole dotyczy mleczarni Ruthenberg koło Loosen. [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up)
+
+Mleko zamieniano na masło. We wrześniu 1912 roku mleczarnia miała co tydzień do sprzedania trzy beczki najlepszego masła stołowego, o 3 marki poniżej najwyższego notowania w Berlinie. W grudniu 1913 roku oferowała dwie lub trzy beczki, już o 4 marki poniżej notowania. W spisie telefonów z 1914 roku mleczarnia ma numer 7. [109](https://archive.org/details/molkereizeitung262unse/page/n410/mode/1up) [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+
+#### Sery, związek i dobra rada
+
+Po wojnie Müller prowadził zakład dalej. W grudniu 1919 roku szukał pomocnika za 80 marek. W 1920 roku potrzebował starszego fachowca do samodzielnego prowadzenia swojej „drugiej mleczarni”, najchętniej takiego, który znał się na serach harceńskich. Gdzie ta druga mleczarnia stała, ogłoszenie nie podaje. [110](https://archive.org/details/molkereizeitung341unse/page/n510/mode/1up)
+
+18 stycznia 1921 roku właściciele i dzierżawcy mleczarń i serowarni założyli w Pile związek dla prowincji Grenzmark Posen-Westpreußen. Na zastępcę przewodniczącego wybrano Müllera z Raciniewa. W sierpniu 1922 roku gazeta wymieniła go także w komisji nowego krajowego związku mleczarskiego. [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
+
+W styczniu 1924 roku ktoś zapytał redakcję, jak ogrzewać piwnicę na sery. Odpowiedział między innymi „Müller, Ruthenberg”. Radził budować głęboko, tak by nad ziemię wystawała najwyżej jedna trzecia piwnicy. Mury miały być z kamienia polnego, grube na co najmniej pół metra. Do tego ceglane sklepienie, otwory wentylacyjne co dwa i pół metra, metr ziemi na wierzchu i rury z ciepłą wodą przy ścianach. Dobrze wykonana instalacja, dodał, „sprawia prawdziwą radość”. Czy sam miał taką piwnicę, nie napisał. [112](https://archive.org/details/molkereizeitung381unse/page/n99/mode/1up)
+
+![Müller radzi, jak zbudować piwnicę na sery, 1924](assets/piwnica24.webp)
+
+Odpowiedź w rubryce porad. Na końcu podpis „Müller, Ruthenberg”. [112](https://archive.org/details/molkereizeitung381unse/page/n99/mode/1up)
+
+Ostatni znany nam ślad pochodzi z 8 stycznia 1925 roku. Müller szukał nowej posady dla trzydziestoletniego świniarza. Co stało się z mleczarnią później i gdzie dokładnie stała, na razie nie wiemy. [113](https://archive.org/details/molkereizeitung391unse/page/n34/mode/1up)
 
 ### Dwie części huty, dwa spisy mieszkańców
 
@@ -634,7 +670,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 XII 1910** — W obu jednostkach żyje 568 mieszkańców. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**18 I 1911** — Mleczarnia przy szosie na sprzedaż za 30 000 marek. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up)
+
+**15 III 1912** — Erhard Müller po raz pierwszy wymieniony jako właściciel mleczarni. [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up)
+
 **1914** — Telefon w zarządzie dóbr von Kocha i w mleczarni. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+
+**18 I 1921** — Müller z Raciniewa zastępcą przewodniczącego związku mleczarzy założonego w Pile. [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
 
 **16 VI 1925** — Spis ludności opublikowany w układzie gmin z 1930 roku. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -758,7 +800,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **von Jungingen, Konrad** — Wielki mistrz, odnowił przywilej.
 
-**von Koch, Rudolf** — Zarząd jego dóbr ma telefon w 1914 roku. Imię, tytuł oraz lata 1912 i 1922 znamy tylko z opracowania.
+**von Koch, Rudolf** — Zarząd jego dóbr ma telefon w 1914 roku. Szlachectwo ogłoszono w 1908 roku. Tytuł konsula generalnego oraz lata 1912 i 1922 znamy tylko z opracowania.
 
 **Kutz i Gustav Paetz** — Abonenci centrali w Łoży.
 
@@ -767,6 +809,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **von Mehling, Karl i Karl** — Ojciec i syn w wykazie z lat siedemdziesiątych XVIII wieku.
 
 **Miethke, Johannes** — Właściciel majątku w księdze adresowej z 1903 roku.
+
+**Müller, Erhard** — Właściciel mleczarni parowej, wzmianki z lat 1912–1925.
 
 **von Przywidzki, Christoph Albrecht** — Mąż Marii Elisabeth von Born. W innym wpisie tej samej księgi: von Przywicki.
 
@@ -781,6 +825,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **a Walde, Maciej** — Dziedzic części Raciniewa w 1570 roku.
 
 **Wallenrod, Konrad** — Komtur człuchowski, zlecił pomiar ziemi.
+
+**Walter (Walther), Arthur** — Zarządca mleczarni w latach 1910–1911.
 
 **von Zitzewitz, Pauline i Marie** — Właścicielki ziemi włączonej do dóbr w 1883 roku.
 
@@ -818,6 +864,8 @@ W księgach cywilnych szukaj pod **Standesamt Loosen, Kreis Schlochau**. To dzis
 
 Sprawdź też wykaz Westpreussen.de. Przy oddziale archiwum w Słupsku wymienia on urodzenia z lat 1903–1905. Zapisuj razem z nazwiskiem nazwę osady, rok, numer aktu i urząd. Samo określenie Ruthenberg może odnosić się zarówno do gminy, jak i do dóbr. [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+W Archiwum Federalnym w Niemczech (Bundesarchiv), w zespole Ost-Dok 3, jest też spis dawnych mieszkańców Ruthenbergu, sporządzony po wojnie, oraz plan miejscowości. Znamy je tylko z wykazu, który podaje po jednej sztuce. [115](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=50)
+
 ### Tropy do sprawdzenia
 
 Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych podajemy wskazówki do dalszych poszukiwań.
@@ -838,7 +886,7 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 8. Oba leksykony można już porównać na skanach. Gdzie dokładnie stały domy opisane w 1885 roku przy młynie parowym i które późniejsze wpisy obejmują Grünhof? [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
-9. Mleczarnia parowa w Ruthenbergu. Ogłoszenia w „Molkerei-Zeitung” z lat około 1910–1921 znamy tylko z tekstu rozpoznanego maszynowo, dlatego nie weszły do kroniki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+9. Mleczarnia parowa. Gdzie dokładnie stała, do kogo należała przed Müllerem, gdzie była jego „druga mleczarnia” i co stało się z zakładem po styczniu 1925 roku? [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up) [110](https://archive.org/details/molkereizeitung341unse/page/n510/mode/1up) [113](https://archive.org/details/molkereizeitung391unse/page/n34/mode/1up)
 
 10. Jeńcy ze Stalagu II B w październiku 1939 roku i zajęcie wsi 25 lutego 1945 roku. Jedyną podstawą jest strona gminy. Potrzebne są akta obozu i dzienniki bojowe. [4](https://czarne.pl/solectwo-raciniewo.html)
 
@@ -913,6 +961,8 @@ In der Volkszählung vom 1. Dezember 1885 stehen zwei Einträge. Die Landgemeind
 Im März 1893 wurde das Dominium Ruthenberg für 250 000 Mark verkauft. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) In den folgenden Jahren wurden Teile des Gutes parzelliert. Anzeigen nennen die Preise, die Bahnhöfe und sogar die Möglichkeit, während der Bauzeit kostenlos zu wohnen. Im Herbst 1904 wurde dem Pfarrer in Elsenau die Aufsicht über die geplante Schule übertragen. Im Januar 1905 war die Lehrerstelle ausgeschrieben. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_096_264459/page/n6/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
 
 Die Volkszählung von 1910 ergab 374 Einwohner in der Landgemeinde und 194 im Gutsbezirk. Die Bewohner der Kolonie und des Gutes Bärenwalderhütte sind in diesen Zahlen enthalten. 1928 wurde der Gutsbezirk Ruthenberg in die Landgemeinde eingegliedert. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://www.meyersgaz.org/entrypdf/20656072) [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Die Dampfmolkerei Ruthenberg lag an der Hauptchaussee, etwa zwanzig Minuten vom Bahnhof Domslaff. Im Januar 1911 wurde sie für 30 000 Mark angeboten. Spätestens seit März 1912 gehörte sie Erhard Müller. Im Januar 1921 wählte ihn der neue Verband der Molkereibesitzer in Schneidemühl zum stellvertretenden Vorsitzenden. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up) [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up) [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
 
 Die Schulakten sind unter Ruthenberg und der abweichenden Schreibweise „Racimiewo“ verzeichnet. Die Signaturen 55/907/0/2.1.2.5/5751 bis 5753 betreffen Bau und Ausstattung der Schule sowie die Lehrkräfte. Am 1. Mai 1927 besuchten fünfzehn Jungen und siebzehn Mädchen die evangelische Schule. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
@@ -1238,6 +1288,36 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 105. [Gmina Łoża · budynki i ludność](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434530&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
    Dział Administracyjny. 27/804/0/1.4/32, wykazy chłonności budynków z 1948 roku. Numery 33 i 34 dotyczą stanu i ruchu ludności w latach 1949 i 1950. — Opis archiwalny, bez skanów · XII 2026
+
+106. [Molkerei-Zeitung, 1910 · zarządca Arthur Walter](https://archive.org/details/molkereizeitung241unse/page/n179/mode/1up) · DE  
+   Hildesheim, nr 20 z 9 III 1910, lista obsadzonych posad: „Arthur Walter, Ruthenberg” (obraz 179). Drugie ogłoszenie, z 14 X 1910, o posadzie dla mleczarki, znajduje się w następnym tomie, molkereizeitung242unse, obraz 305. — Sprawdzono na obrazie strony · XII 2026
+
+107. [Molkerei-Zeitung, 1911 · mleczarnia na sprzedaż](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up) · DE  
+   Hildesheim. Nr 5 z 18 I 1911 (obraz 96): cena, położenie, chlewy. Nr 22 z 17 III (obraz 423): twaróg. Nr 26 z 31 III (obraz 493): uczennica. Nr 32 z 26 IV (obraz 620): drugie ogłoszenie o sprzedaży. Nr 39 z 19 V i nr 41 z 31 V (obrazy 751 i 798): pracownicy. — Sprawdzono na obrazie strony · XII 2026
+
+108. [Molkerei-Zeitung, 1912 · oszczędne ruszty i nowy właściciel](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up) · DE  
+   Hildesheim. Reklama firmy E. Holzapfel w nr 84 z 25 X 1912, s. 1589 (obraz 650). Wcześniejsza reklama, z nr 22 z 15 III 1912, wymienia właściciela: „Molkerei-Besitzer Erhard Müller in Rutenberg (Westpr.)” (molkereizeitung261unse, obraz 398). — Sprawdzono na obrazie strony · XII 2026
+
+109. [Molkerei-Zeitung, 1912 i 1913 · masło z Ruthenbergu](https://archive.org/details/molkereizeitung262unse/page/n410/mode/1up) · DE  
+   Hildesheim. Nr 71 z 11 IX 1912 (obraz 410): trzy beczki masła tygodniowo. Nr 97 z 17 XII 1913: dwie lub trzy beczki (molkereizeitung272unse, obraz 949). — Sprawdzono na obrazie strony · XII 2026
+
+110. [Molkerei-Zeitung, 1919 i 1920 · pomocnicy Müllera](https://archive.org/details/molkereizeitung341unse/page/n510/mode/1up) · DE  
+   Hildesheim. Ogłoszenie z 1920 roku o pomocniku do „drugiej mleczarni” (obraz 510, daty numeru nie ustalono, tom obejmuje pierwsze półrocze). Nr 51 z 18 XII 1919: „Dampfmolk. Ruthenberg Erhard Müller” (molkereizeitung332unse, obraz 572). — Sprawdzono na obrazie strony · XII 2026
+
+111. [Molkerei-Zeitung, 1921 i 1922 · związek mleczarzy w Pile](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up) · DE  
+   Hildesheim. Nr 6 z 10 II 1921, s. 148 (obraz 153): zarząd związku założonego 18 I 1921. Nr 62 z 18 VIII 1922, s. 1399: „Müller-Ruthenberg” w komisji branżowej (molkereizeitung362unse, obraz 298). — Sprawdzono na obrazie strony · XII 2026
+
+112. [Molkerei-Zeitung, nr 7 · piwnica na sery](https://archive.org/details/molkereizeitung381unse/page/n99/mode/1up) · DE  
+   Hildesheim, 24 I 1924, s. 90 (obraz 99). Rubryka porad, odpowiedź III na pytanie o ogrzewanie piwnicy serowej. Podpis „Müller, Ruthenberg”. — Sprawdzono na obrazie strony · XII 2026
+
+113. [Molkerei-Zeitung, nr 3 · posada dla świniarza](https://archive.org/details/molkereizeitung391unse/page/n34/mode/1up) · DE  
+   Hildesheim, 8 I 1925 (obraz 34). „E. Müller, Molkereibesitzer, Ruthenberg”. Najpóźniejsza znana nam wzmianka o tej mleczarni. — Sprawdzono na obrazie strony · XII 2026
+
+114. [Hans Fieker, Deutsche Standeserhebungen aus dem Jahre 1908](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) · DE  
+   Archiv für Stamm- und Wappenkunde, r. X, 1909/10, nr 1, s. 2. „Koch, Rudolph”, radca handlowy w Berlinie, właściciel dóbr Bärenwalde. W nawiasie data ogłoszenia w pruskim Staatsanzeiger: 30 października. Obraz 32. — Sprawdzono na obrazie strony · XII 2026
+
+115. [Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, wykaz K.-D. Kreplina](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=50) · DE  
+   Pommerscher Greif, powiat Schlochau, s. 50, poz. 62: Ruthenberg, jedna lista mieszkańców i jeden plan. Wykaz informuje, że materiały istnieją. Ich treści nie podaje. — Sprawdzono w wykazie · samej listy i planu nie widzieliśmy · XII 2026
 
 ## O opracowaniu
 
