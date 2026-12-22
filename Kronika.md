@@ -699,7 +699,9 @@ W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprz
 
 W lipcu 2010 roku gmina przyjęła plan odnowy Raciniewa. Na koniec poprzedniego roku mieszkało tu 111 osób. Obręb miał 1043,61 hektara, z czego trzy czwarte zajmowały użytki rolne. We wsi nie było wtedy sklepu, kanalizacji, placu zabaw ani boiska. Brakowało też szybkiego internetu. [139](https://bip.czarne.pl/dokumenty/1688)
 
-Najważniejszą sprawą była świetlica. Według planu wymagała kapitalnego remontu, nie miała ogrzewania ani wyposażenia. Miało tu siedzibę koło gospodyń. W tajnym głosowaniu wzięło udział dziesięć osób, a dziewięć opowiedziało się za rozbudową budynku. Chciano dobudować toalety, przerobić kuchnię i założyć ogrzewanie. Koszt oceniono na 155 tysięcy złotych. Czy i kiedy wykonano te prace, nie wiemy. [139](https://bip.czarne.pl/dokumenty/1688)
+Najważniejszą sprawą była świetlica. Według planu wymagała kapitalnego remontu, nie miała ogrzewania ani wyposażenia. Miało tu siedzibę koło gospodyń. W tajnym głosowaniu wzięło udział dziesięć osób, a dziewięć opowiedziało się za rozbudową budynku. Chciano dobudować toalety, przerobić kuchnię i założyć ogrzewanie. Koszt oceniono na 155 tysięcy złotych. [139](https://bip.czarne.pl/dokumenty/1688)
+
+Świetlicę rzeczywiście rozbudowano. Strategia gminy z lutego 2016 roku wymienia rozbudowę, przebudowę i wyposażenie budynku wśród zrealizowanych projektów. Całość kosztowała 165 931,13 zł, z czego 95 286 zł stanowiło dofinansowanie. Roku prac nie podano. [146](https://bip.czarne.pl/dokumenty/2813)
 
 ### Cmentarz, zbiornik i plac zabaw
 
@@ -892,6 +894,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **20 VII 2010** — Plan odnowy wsi. Najpilniejsza jest świetlica. [139](https://bip.czarne.pl/dokumenty/1688)
 
 **21 XII 2010** — Rada powiększa cmentarz o dziesięć arów. [140](https://bip.czarne.pl/dokumenty/1725)
+
+**przed II 2016** — Rozbudowa świetlicy. [146](https://bip.czarne.pl/dokumenty/2813)
 
 **2 IX 2016** — Zgłoszenie rozbiórki zbiornika przeciwpożarowego. [142](https://bip.czarne.pl/dokumenty/2970)
 
@@ -1607,6 +1611,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 145. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    S. 46 i 53, obrazy 48 i 55. Wydatki funduszu sołeckiego Raciniewa. — Odczyt ze skanu · XII 2026
+
+146. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 15 i 27, rozbudowa świetlicy w Raciniewie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
