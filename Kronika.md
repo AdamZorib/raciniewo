@@ -1525,7 +1525,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Schwerin 1878–1879, cz. 2, s. 399 (obraz 1024): „Karl Alexander v. Mehling (auf Ruthenberg bei Hammerstein)”. Cz. 1, s. 284–287 (obrazy 301–304): małżeństwo Blüchera z Karoline Amalie von Mehling i dzieje jej rodziców. — Sprawdzono na obrazie strony · XII 2026
 
 118. [Deutsches Geschlechterbuch, t. 145 · Friedrich Christian Eick](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up) · DE  
-   Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75 (obrazy 107–108). Rodowód „Hinze 2”, wzmianka o Eicku: 1797 „Amtmann zu Adlig Ruthenberg”. — Sprawdzono na obrazie strony · XII 2026
+   Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75 (obrazy 107–108). Rodowód „Hinze 2”, wzmianka o Eicku: 1797 „Amtmann zu Adlig Ruthenberg, Kr. Schlochau”. — Sprawdzono na obrazie strony · XII 2026
 
 119. [Mützell i Krug, Neues topographisch-statistisch-geographisches Wörterbuch, t. 4](https://archive.org/details/10000948bsb/page/n200/mode/1up) · DE  
    Halle 1823, s. 193, poz. 3369 (obraz 200): Ruthenberg, Hauptgut, prywatna własność szlachecka, filia Elsenau, 60 dusz, poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
