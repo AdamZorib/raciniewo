@@ -663,7 +663,7 @@ W 1948 roku w skład gromady Raciniewo oprócz samej wsi weszły dwa osiedla, St
 
 „Szczeciński Dziennik Wojewódzki” z 5 sierpnia 1948 roku. Trzy nazwy w wierszach gromady numer 7 warto porównać z wykazem części gminy w niemieckim tomie z 1930 roku. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
-W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak. W październiku 1949 roku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
+W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak wodny. Orzeczenie o przejęciu go przez państwo ma datę 11 maja 1949 roku. [157](https://api.sejm.gov.pl/eli/acts/MP/1949/493/text.pdf) W październiku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
 
 W maju 1951 roku wagi i odważniki z gminy Łoża, a więc i z Raciniewa, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
@@ -689,7 +689,7 @@ W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wp
 
 Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe normy obowiązkowych dostaw zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Stół na dożynkach i lotka sołtysa
 
@@ -1670,6 +1670,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 156. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
    S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
+
+157. [Monitor Polski 1949, nr A-33 z 30 V, poz. 493](https://api.sejm.gov.pl/eli/acts/MP/1949/493/text.pdf) · PL  
+   Orzeczenie nr 12 Ministra Leśnictwa z 11 V 1949 r. o przejściu przedsiębiorstw na własność państwa, s. 12, lp. 262: tartak wodny, Stara Huta, powiat Człuchów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
