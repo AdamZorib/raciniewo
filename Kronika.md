@@ -121,6 +121,8 @@ W środku nawa tworzy jedną przestrzeń. Nad wejściem jest empora, a po obu st
 
 Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że pierwszy pastor w Olszanowie, M. Pflug, jest wymieniany od 1691 roku. Kościół w Raciniewie służył okolicznym wiernym jako filia. Przez blisko dwa i pół stulecia nazwa *Elsenau* będzie powracać obok Ruthenbergu w spisach kościelnych i państwowych. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
+Znamy też zmianę pastora z 1847 roku. Stary pastor Agricola przeszedł na emeryturę. W styczniu dziennik urzędowy podał, że zastąpi go Julius Rudolph Alexander Kleckl, dotąd rektor szkoły w Hammersteinie. Miał objąć Elsenau, Rittersberg, Ruthenberg, Pogdanzig i Gotzkau. Pół roku później ten sam dziennik ogłosił jednak innego następcę. Był nim kandydat George Friedrich Wilhelm Born, powołany przez patronat. Dlaczego Kleckl nie został, nie wiemy. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
+
 Harnoch opisał też sam budynek. Kościół w Ruthenbergu, zbudowany w 1680 roku, jest u niego równie mały jak ten w Olszanowie, „tylko jeszcze skromniejszy i ciemniejszy”. Wieża miała dwa dzwony. Wszystkie kościoły parafii pozostawały pod patronatem dworów, a nabożeństwa odprawiano na zmianę co dwa tygodnie. Cała parafia składała się z pięciu gmin: Olszanowa, Raciniewa, Gockowa, Grodziska i Bińcza. Autor nazwał je małymi, biednymi i odległymi od siebie. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 ![Pięć gmin jednej parafii, 1890](assets/harnoch.webp)
@@ -790,6 +792,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1823** — Słownik Mützella i Kruga: majątek główny, 60 osób. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up)
 
 **1847** — Leksykon Huhna: 18 domów i 154 mieszkańców. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up)
+
+**1847** — Dwa ogłoszenia o następcy pastora Agricoli w parafii z Raciniewem. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
 
 **1851** — Zakończenie uwłaszczenia według historii gminy. [4](https://czarne.pl/solectwo-raciniewo.html)
 
@@ -1614,6 +1618,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 146. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 15 i 27, rozbudowa świetlicy w Raciniewie. — Odczyt ze skanu · XII 2026
+
+147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427) · DE  
+   S. 10 (obraz 40), pkt VII, i s. 139 (obraz 427), pkt XII, kronika personalna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
