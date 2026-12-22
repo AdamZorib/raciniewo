@@ -623,7 +623,11 @@ W 1948 roku w skład gromady Raciniewo oprócz samej wsi weszły dwa osiedla, St
 
 „Szczeciński Dziennik Wojewódzki” z 5 sierpnia 1948 roku. Trzy nazwy w wierszach gromady numer 7 warto porównać z wykazem części gminy w niemieckim tomie z 1930 roku. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
+W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak wodny. W październiku 1949 roku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
+
 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z pięciu dotychczasowych gromad gminy Łoża: Wyczech, Nadziejewa, Raciniewa, Łoży i Zalesia. Gromada pełniła odtąd funkcję dotychczasowej gminy. Uchwałą z 29 września 1971 roku gromady Sierpowo i Wyczechy połączono w gromadę Czarne z siedzibą w mieście. Uchwała weszła w życie 31 grudnia. Rok później, 9 grudnia 1972 roku, ta sama rada utworzyła gminę Czarne z dziewięciu sołectw, wśród nich Raciniewa. Gminy zaczęły działać 1 stycznia 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [57](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+Raciniewo miało też spółdzielnię produkcyjną. Nazywała się „Młoda Gwardia”. W czerwcu 1957 roku ogłoszono, że członkowie uchwalili jej rozwiązanie i likwidację. Kiedy powstała, nie wiemy. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up)
 
 ![Z gromad Sierpowo i Wyczechy powstaje gromada Czarne](assets/gromada71.webp)
 
@@ -793,7 +797,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1948** — Do gromady należą też Stara Huta i Leśna Huta. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
+**V 1948** — Nadleśnictwo Stara Huta przeniesione do Czarnego. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up)
+
 **5 X 1954** — Raciniewo w nowej gromadzie Wyczechy. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**VI 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Młoda Gwardia”. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up)
 
 **II 1959** — Wpis kościoła do rejestru zabytków. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
@@ -1458,6 +1466,15 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 124. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 5](https://archive.org/details/11121975bsb/page/n651/mode/1up) · DE  
    Hildburghausen 1847, s. 628. „Ruthenberg”, powiat Schlochau, majątek główny z kościołem filialnym, 18 domów i 154 mieszkańców. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+125. [Szczeciński Dziennik Wojewódzki, nr 10 z 22 VI 1948 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) · PL  
+   Komunikat Dyrekcji Lasów Państwowych w Szczecinku z 28 V 1948 r. o siedzibach nadleśnictw, pkt 16. — Odczyt ze skanu · XII 2026
+
+126. [Szczeciński Dziennik Wojewódzki, nr 17 z 23 X 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up) · PL  
+   Poz. 115, tartaki nieczynne przejęte na własność państwa, nr 82: Stara Huta, właściciel nieznany. — Odczyt ze skanu · XII 2026
+
+127. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 5 VI 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up) · PL  
+   Poz. 13, ogłoszenie o rozwiązaniu spółdzielni produkcyjnych, nr 16: RZS „Młoda Gwardia”, Raciniewo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
