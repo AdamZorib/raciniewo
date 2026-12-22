@@ -222,6 +222,10 @@ W 1797 roku majątkiem zajmował się Friedrich Christian Eick. Rodowód rodzin
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [137](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
+Tej zimy walczono też w samym Raciniewie. Pruski oddział Schilla wysyłał z Pomorza małe patrole przeciw polskim powstańcom, sojusznikom Napoleona. Podoficer Griese dowiedział się, że za Czarnem stoi ich pięćdziesięciu, a dwaj oficerowie są w Raciniewie. Przyjechał tu około północy z sześcioma ludźmi. Czterech wartowników przed dworem wziął do niewoli i z dwoma jeźdźcami wszedł do otwartego domu. Z pokoju padły strzały z pistoletów. Prusacy zabili szablami jednego oficera i jego teścia, drugi oficer uciekł. Griese nie pozwolił splądrować dworu i w gęstej śnieżycy wymknął się pościgowi. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) [161](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181)
+
+Nazwisk zabitych nie znamy. Czy teść oficera był właścicielem Raciniewa, źródło nie mówi. Dokładnej daty też nie ma. 7 lutego 1807 roku Griese przyjechał ze swoimi huzarami do Białogardu, więc było to później, najpewniej jeszcze w lutym. Opisał to pruski oficer Eduard von Höpfner ponad czterdzieści lat później, z pruskiego punktu widzenia. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
+
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Raciniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Raciniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
@@ -802,6 +806,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1797** — Friedrich Christian Eick jest amtmannem w majątku. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
 **II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [137](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+**II 1807** — Pruski patrol napada w nocy na dwór. Ginie polski oficer i jego teść. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
 
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
@@ -1684,6 +1690,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 159. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 474a i b: „Ruthenberg”, wdowa M. v. Przywidzki. Majątek 14 włók i 109 osób, wieś 12 włók i 71 osób. S. 35: rodzina właścicielki. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+160. [Eduard von Höpfner, Der Krieg von 1806 und 1807, t. 4, 1851](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) · DE  
+   S. 492–493: wypad podoficera Griesego z oddziału Schilla na Hammerstein i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+161. [Hermann Petrich, Pommersche Lebens- und Landesbilder, t. 2, cz. 1, 1884](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181) · DE  
+   S. 169: ten sam wypad w biografii Schilla. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
