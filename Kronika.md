@@ -647,9 +647,9 @@ Uchwała z 9 grudnia 1972 roku. Raciniewo stoi między Nadziejewem a Sierpowem. 
 
 W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni gospodarowali na 154 hektarach, a Państwowe Gospodarstwo Rolne na 589 hektarach. Z 743 hektarów ujętych w tych dwóch kategoriach prawie cztery piąte użytkował PGR. [4](https://czarne.pl/solectwo-raciniewo.html)
 
-Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
-
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
+
+Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
 ### Stół na dożynkach i lotka sołtysa
 
