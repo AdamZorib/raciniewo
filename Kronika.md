@@ -238,6 +238,8 @@ Podręcznik adresowy Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, k
 
 Jeszcze starszy jest wpis z 1823 roku. Słownik miejscowości Prus nazywa Ruthenberg *Hauptgut*, czyli majątkiem głównym, i liczy w nim 60 dusz. To mało przy 222 osobach z 1858 roku. Liczba obejmuje więc najpewniej sam dwór z folwarkiem, bez wsi. Kościół jest tu filią Olszanowa, tak samo jak u Goldbecka. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
 
+Kto był właścicielem w połowie XIX wieku? Wykaz szlachty z 1857 roku podaje „Frau v. Zitzewitz” i przypisuje jej dwa majątki w powiecie człuchowskim: Bärenwalde, czyli Bińcze, i Ruthenberg. Chodzi najpewniej o Pauline z domu von Brunn, żonę Ernsta von Zitzewitza, zapisanego tuż wyżej przy tym samym Bärenwalde. Dobra trafiły więc w ręce tej rodziny najpóźniej w 1857 roku. Dzierżawę ogłaszała piętnaście lat później. Kiedy i od kogo Raciniewo kupiono, wykaz nie mówi. [136](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up)
+
 Pomiędzy nimi stoi leksykon Niemiec Eugena Huhna. W tomie z 1847 roku Ruthenberg to znów majątek główny z kościołem filialnym. Ma 18 domów i 154 mieszkańców. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up)
 
 ![Raciniewo w słowniku z 1823 roku](assets/slownik23.webp)
@@ -758,6 +760,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1847** — Leksykon Huhna: 18 domów i 154 mieszkańców. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up)
 
 **1851** — Zakończenie uwłaszczenia według historii gminy. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+**1857** — Wykaz szlachty podaje panią von Zitzewitz jako właścicielkę Ruthenbergu. [136](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up)
 
 **1858** — Dobra rycerskie z ewangelickim kościołem filialnym, 222 mieszkańców. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up)
 
@@ -1533,6 +1537,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 135. [Der Deutsche Herold, rocznik 17, 1886](https://archive.org/details/derdeutscheherol1618unse/page/n248/mode/1up) · DE  
    S. 24–25, A. von Roeder: „Stammtafel der Freiherren von Mehling”. „Carl Alexander zu Ruthenberg bei Hammerstein, † 1791”. — Odczyt ze skanu · XII 2026
+
+136. [Karl Friedrich Rauer, Alphabetischer Nachweis (Adressbuch) des in den Preussischen Staaten mit Rittergütern angesessenen Adels](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) · DE  
+   Berlin 1857, s. 268: „Frau v. Zitzewitz. Bärenwalde. Schlochau. Ruthenberg. Schlochau.” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
