@@ -392,11 +392,11 @@ Almanach z 1911 roku, s. 91. Ruthenberg stoi w czwartym wierszu od końca, międ
 
 ### Majątek zmienia właścicieli
 
-Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks) [82](https://archive.org/details/Posen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
+Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks) [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
 
 ![Spohn w księdze adresowej z 1906 roku](assets/spohn06.webp)
 
-Wykaz rolników powiatu człuchowskiego. Litera R w nawiasie oznacza dobra rycerskie. [82](https://archive.org/details/Posen)
+Wykaz rolników powiatu człuchowskiego. Litera R w nawiasie oznacza dobra rycerskie. [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ![Spohn z Ruthenbergu pod Łożą](assets/spohn.webp)
 
@@ -749,7 +749,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 XII 1905** — Spis obejmuje 583 osoby, także mieszkańców cegielni. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
 
-**1906** — W księdze adresowej właścicielem dóbr jest Spohn. [82](https://archive.org/details/Posen)
+**1906** — W księdze adresowej właścicielem dóbr jest Spohn. [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 **1 XII 1910** — W obu jednostkach żyje 568 mieszkańców. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1325,7 +1325,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 81. [Der Gesellige, 1896, nr 41](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_041_257487) · DE  
    18 II 1896. Ogł. 9348, „Parzellirung”: parcele roli i karczowisk z dóbr rycerskich Ruthenberg, podpisane „Miethke”. — Sprawdzono na obrazie strony · XII 2026
 
-82. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+82. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. Adresy rolników, s. 614, powiat Schlochau: „Ruthenberg b. Hammerstein. (R.) Spohn.” — Sprawdzono na obrazie strony · XII 2026
 
 83. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
