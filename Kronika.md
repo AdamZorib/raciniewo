@@ -160,7 +160,7 @@ Dobrym przykładem jest Catharina Grossmanin, zapisana w drugiej serii jako Kath
 
 ### Dwóch Karlów i piętnaście palenisk
 
-W spisie wasali z lat 1774–1776 przy nazwie Rutenberg widnieje pani von Przywidzka, tym razem bez imienia. Tuż obok wpisano jej następcę. Karl von Mehling miał 37 lat. W 1776 roku odnotowano także jego rocznego syna, któremu również nadano imię Karl. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
+W spisie wasali z lat 1774–1776 przy nazwie Rutenberg widnieje pani von Przywidzka, tym razem bez imienia. Skrót przy nazwie majątku mówi, że mieszkała na miejscu. Tuż obok wpisano jej następcę. Karl von Mehling miał 37 lat. W 1776 roku odnotowano także jego rocznego syna, któremu również nadano imię Karl. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
 
 ![Ojciec i syn w jednym wierszu](assets/wasale.webp)
 
