@@ -663,6 +663,8 @@ W 1948 roku w skład gromady Raciniewo oprócz samej wsi weszły dwa osiedla, St
 
 W Starej Hucie miało siedzibę nadleśnictwo. W maju 1948 roku ogłoszono, że jego biuro przeniesiono do Czarnego. Stał tam także tartak. W październiku 1949 roku wpisano go na listę nieczynnych tartaków przejętych przez państwo, z uwagą, że właściciel jest nieznany. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) [126](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406163/page/n11/mode/1up)
 
+W spisie telefonów na rok 1954 Stara Huta jest już majątkiem państwowym. Numer 5 w sieci Bińcza miało tamtejsze gospodarstwo PGR. Raciniewo nie miało własnej sieci. Nie ma go też wśród abonentów Bińcza, Biskupnicy, Czarnego i Domisławia. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [150](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
+
 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z pięciu dotychczasowych gromad gminy Łoża: Wyczech, Nadziejewa, Raciniewa, Łoży i Zalesia. Gromada pełniła odtąd funkcję dotychczasowej gminy. Uchwałą z 29 września 1971 roku gromady Sierpowo i Wyczechy połączono w gromadę Czarne z siedzibą w mieście. Uchwała weszła w życie 31 grudnia. Rok później, 9 grudnia 1972 roku, ta sama rada utworzyła gminę Czarne z dziewięciu sołectw, wśród nich Raciniewa. Gminy zaczęły działać 1 stycznia 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [57](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
 Raciniewo miało też spółdzielnię produkcyjną. Nazywała się „Młoda Gwardia”. W czerwcu 1957 roku ogłoszono, że członkowie uchwalili jej rozwiązanie i likwidację. Kiedy powstała, nie wiemy. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109918/page/n0/mode/1up)
@@ -874,6 +876,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1948** — Do gromady należą też Stara Huta i Leśna Huta. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 **V 1948** — Nadleśnictwo Stara Huta przeniesione do Czarnego. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up)
+
+**1954** — Majątek PGR Stara Huta ma telefon w sieci Bińcza. [150](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
 **5 X 1954** — Raciniewo w nowej gromadzie Wyczechy. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1633,6 +1637,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 149. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
    Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 237, stan z 14 IX 1947 r.: 66 rodzin polskich, ukraińskie według kategorii A, B i C: 1, 6 i 12, odsetek w druku 30,5. O kategoriach s. 227. Podstawa: sprawozdanie starostwa z 20 IX 1947 r. — Sprawdzono na obrazie strony · XII 2026
+
+150. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) · PL  
+   Warszawa 1954. S. 48, sieć Bińcze, Państwowe Gospodarstwa Rolne: majątek Stara Huta, nr 5. Raciniewa nie ma w sieciach Bińcze, Biskupnica, Czarne (s. 52) i Domisław (s. 57). — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
