@@ -1700,22 +1700,22 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    S. 128, poz. 474a i b: „Ruthenberg”, wdowa M. v. Przywidzki. Majątek 14 włók i 109 osób, wieś 12 włók i 71 osób. S. 35: rodzina właścicielki. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 160. [Eduard von Höpfner, Der Krieg von 1806 und 1807, t. 4, 1851](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) · DE  
-   S. 492–493: wypad podoficera Griesego z oddziału Schilla na Hammerstein i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 492–493: wypad podoficera Griesego z oddziału Schilla na Hammerstein i Ruthenberg. — Odczyt ze skanu · XII 2026
 
 161. [Hermann Petrich, Pommersche Lebens- und Landesbilder, t. 2, cz. 1, 1884](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181) · DE  
    S. 169: ten sam wypad w biografii Schilla. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 162. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 163. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 164. [„Germania” nr 235 z 10 października 1884 roku, pierwszy arkusz](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) · DE  
-   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. — Odczyt ze skanu · XII 2026
 
 165. [„Der praktische Landwirth”, rocznik 1894](https://www.digitale-sammlungen.de/de/view/bsb11517486?page=41) · DE  
-   Strona z ogłoszeniami, w lewej kolumnie: „Dominium Ruthenberg bei Hammerstein i. Westpr.” Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Strona z ogłoszeniami, w lewej kolumnie: „Dominium Ruthenberg bei Hammerstein i. Westpr.” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
