@@ -20,10 +20,6 @@ Historycy rozróżniają tu trzy wydarzenia. Najpierw było nadanie dla ojca. Po
 
 Friedrich Lorentz zestawił w jednym akapicie nadanie, obmiar i wystawienie nowego przywileju. Przybliżoną datę poprzedza skrót „ca.”. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
-W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Raciniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
-
-Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Raciniewa nie podaje i my ich nie znamy. [129](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
-
 ### Cztery włóki nadwyżki
 
 Kiedy mierniczy skończyli pracę, w obrębie starych granic doliczyli się jeszcze czterech włók. Za nadwyżkę zapłacono 40 grzywien. W zdaniu o zakupie pisarz użył liczby mnogiej. Najpewniej miał na myśli obu braci, bo to do nich wielokrotnie wraca w całym akcie. Przy samej zapłacie nie powtórzył ich imion. Wszystkie 46 włók objęto tym samym prawem chełmińskim i obowiązkiem służby. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -48,13 +44,17 @@ Na s. 163 od słów „155. Rutenberge” zaczyna się przywilej. Nad nim koniec
 
 U góry s. 164 stoi nazwisko Folkolt. Dalej kapelan, towarzysze i pisarze. Poniżej rozpoczyna się już kolejny akt. Daty z innych wpisów nie dotyczą Raciniewa. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Ci ludzie pojawiają się też w dokumentach dotyczących innych ziem. W regeście aktu wystawionego w Tolleinen 21 września 1398 roku znajdujemy wielkiego komtura, kapelana, obu towarzyszy i parę pisarzy. Wśród świadków jest tam również wielki marszałek Wernher von Tettingen. Podobieństwo obu list dobrze pasuje do datowania przywileju Raciniewa na przełom XIV i XV wieku. Dzień i rok należą wyłącznie do aktu z Tolleinen. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [92](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html)
+Ci ludzie pojawiają się też w dokumentach dotyczących innych ziem. Prawie ta sama lista świadków stoi pod aktem wystawionym w Tolleinen 21 września 1398 roku. Dlatego przywilej Raciniewa najpewniej powstał w podobnym czasie, na przełomie XIV i XV wieku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [92](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html)
 
 ### Owies, wosk i denar
 
 Ziemię bracia mogli przekazać potomkom. Mieli stawiać się na wyprawy, uczestniczyć w obronie kraju i w pracach przy zamkach. Należało budować nowe, naprawiać stare, a czasem je rozbierać. Wśród tych powinności znalazła się krótka uwaga o jakości tutejszych pól. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Rola była słaba. Dlatego jako daninę zbożową wyznaczono po jednym szeflu owsa z włóki. Na dzień św. Marcina, na znak uznania zwierzchności zakonu, należał się jeszcze funt wosku i jeden denar koloński. Ten ostatni można było zastąpić pięcioma denarami pruskimi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Raciniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Raciniewa nie podaje i my ich nie znamy. [129](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 > **Pod którą nazwą szukać wsi?**  
 > W dokumentach występują m.in. Rutenberge, Rautenberg i Ruthenberg. Językoznawcy biorą pod uwagę przeniesienie nazwy z Marchii Wkrzańskiej. Rozważają też związki z niemieckim *roden*, czyli karczować, oraz *Rute*, czyli pręt. Raciniewo koło Unisławia ma w słowniku własne hasło i inną historię. [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16)
@@ -180,7 +180,7 @@ Na filmie 6039 znajdziemy dziewiętnaście pozycji, a na filmie 6041 dwadzieści
 
 Wszystkich mieszkańców policzył z odpisów katastru Georg Dabinnus. W majątku, na 14 włókach, żyło 109 osób, a we wsi, na 12 włókach, 71. Razem 180. Właścicielką była wdowa Maria Elisabeth von Przywidzka z domu von Born. Mieszkała na miejscu z jedną córką. [159](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
 
-Dobrym przykładem jest Catharina Grossmanin, zapisana w drugiej serii jako Katharina Grossmanin. Jeszcze dalej od siebie są dwie formy przy imieniu Marianna — *Przycvidska* i *Przyotvoidska von*. Podobieństwo do nazwiska znanego z księgi gruntowej jest intrygujące. Imię Maria Elisabeth z tamtego wypisu pozostaje jednak inne. [13](https://www.odessa3.org/collections/land/wprussia/) [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
+Te same osoby zapisywano w obu seriach różnie. Catharina Grossmanin w drugiej jest Kathariną. Jeszcze dalej od siebie są dwie formy przy imieniu Marianna — *Przycvidska* i *Przyotvoidska von*. Podobieństwo do nazwiska znanego z księgi gruntowej jest intrygujące. Imię Maria Elisabeth z tamtego wypisu pozostaje jednak inne. [13](https://www.odessa3.org/collections/land/wprussia/) [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
 ### Dwóch Karlów i piętnaście palenisk
 
@@ -218,17 +218,21 @@ Jedna rzecz się nie zgadza. Spis wasali daje Karlowi von Mehling 37 lat. Urodzi
 
 W 1797 roku majątkiem zajmował się Friedrich Christian Eick. Rodowód rodziny Hinze nazywa go „Amtmann zu Adlig Ruthenberg”. Mógł być zarządcą albo dzierżawcą, samo słowo tego nie rozstrzyga. Eick był pierwszym mężem jednej z przodkiń tej rodziny. Rozwiedli się około 1804 roku. Zapisano o nim krótko: „dobry myśliwy, ale zły gospodarz”. [118](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
-### Wojsko w okolicy, 1807 i 1813
+### Wojsko w okolicy, 1807
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [137](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
-Tej zimy walczono też w samym Raciniewie. Pruski oddział Schilla wysyłał z Pomorza małe patrole przeciw polskim powstańcom, sojusznikom Napoleona. Podoficer Griese dowiedział się, że za Czarnem stoi ich pięćdziesięciu, a dwaj oficerowie są w Raciniewie. Przyjechał tu około północy z sześcioma ludźmi. Czterech wartowników przed dworem wziął do niewoli i z dwoma jeźdźcami wszedł do otwartego domu. Z pokoju padły strzały z pistoletów. Prusacy zabili szablami jednego oficera i jego teścia, drugi oficer uciekł. Griese nie pozwolił splądrować dworu i w gęstej śnieżycy wymknął się pościgowi. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) [161](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181)
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Raciniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+### Nocny napad na dwór
+
+W tym samym czasie walczono też w samym Raciniewie. Pruski oddział Schilla wysyłał z Pomorza małe patrole przeciw polskim powstańcom, sojusznikom Napoleona. Podoficer Griese dowiedział się, że za Czarnem stoi ich pięćdziesięciu, a dwaj oficerowie są w Raciniewie. Przyjechał tu około północy z sześcioma ludźmi. Czterech wartowników przed dworem wziął do niewoli i z dwoma jeźdźcami wszedł do otwartego domu. Z pokoju padły strzały z pistoletów. Prusacy zabili szablami jednego oficera i jego teścia, drugi oficer uciekł. Griese nie pozwolił splądrować dworu i w gęstej śnieżycy wymknął się pościgowi. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) [161](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181)
 
 Nazwisk zabitych nie znamy. Czy teść oficera był właścicielem Raciniewa, źródło nie mówi. Dokładnej daty też nie ma. 7 lutego 1807 roku Griese przyjechał ze swoimi huzarami do Białogardu, więc było to później, najpewniej jeszcze w lutym. Opisał to pruski oficer Eduard von Höpfner ponad czterdzieści lat później, z pruskiego punktu widzenia. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
 
-Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Raciniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+### Pobór do wojska, 1813
 
-Sześć lat później Prusy powołały obronę krajową, Landwehrę. Raciniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+W 1813 roku Prusy powołały obronę krajową, Landwehrę. Raciniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Raciniewa trafił do Landwehry, nie wiemy. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
@@ -268,9 +272,9 @@ Pozycja 3369. „Fil. v. Elsenau” to filia Olszanowa, liczba 60 oznacza mieszk
 
 ### Dzierżawa od dnia Zwiastowania
 
-Wcześniejszym dzierżawcą był W. Reschenberg. Jego nazwisko stoi na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku, przy kwocie 200 talarów. Czy zapłacił, nie wiemy. [158](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+Około 1870 roku Raciniewo dzierżawił W. Reschenberg. Jego nazwisko stoi na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku, przy kwocie 200 talarów. Czy zapłacił, nie wiemy. [158](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
-W październiku 1872 roku na łamach *Danziger Zeitung* ukazało się ogłoszenie podpisane w Bińczu przez panią von Zitzewitz z domu von Brunn. Zamierzała wydzierżawić Ruthenberg i Neuberg na dwanaście lat, od 25 marca następnego roku. Chętni mogli przejąć oba majątki razem albo każdy z osobna. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
+W październiku 1872 roku na łamach *Danziger Zeitung* ukazało się ogłoszenie podpisane w Bińczu przez panią von Zitzewitz z domu von Brunn. Zamierzała wydzierżawić Ruthenberg i Neuberg, najpewniej dzisiejsze Przygórze, na dwanaście lat, od 25 marca następnego roku. Chętni mogli przejąć oba majątki razem albo każdy z osobna. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
 
 Przy Raciniewie wyliczyła około dwóch tysięcy mórg ziemi, 66 mórg łąk i dobre zabudowania gospodarcze. Zostawiła przyszłemu dzierżawcy jeszcze jedną możliwość. Jeśli zechce, właścicielka wybuduje gorzelnię. Z samej oferty nie wiadomo, czy któryś z dzierżawców o nią poprosił. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
 
@@ -296,7 +300,7 @@ Pod ogłoszeniem z 11 lipca 1876 roku podpisał się landrat von Tepper. W tekś
 
 Wieczorne wydanie „Stettiner Zeitung”. Powierzchnia podana w ogłoszeniu dotyczy obu posiadłości razem. [24](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022/page/n2/mode/1up)
 
-**29 grudnia 1883 roku.** Wydział powiatowy przyłączył do Raciniewa dwa obszary należące dotąd administracyjnie do Bińcza. Większy, o powierzchni 862,8591 ha, należał do wdowy Pauline von Zitzewitz z domu von Brunn. Drugi, liczący 92,8940 ha, był własnością Marie von Zitzewitz. Razem zmieniło przynależność **955,7531 ha**. Uchwała pozostawia otwarte pytanie o wynik sierpniowej oferty sprzedaży. [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2) [24](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022/page/n2/mode/1up)
+**29 grudnia 1883 roku.** Wydział powiatowy przyłączył do Raciniewa dwa obszary należące dotąd administracyjnie do Bińcza. Większy, o powierzchni około 863 hektarów, należał do wdowy Pauline von Zitzewitz z domu von Brunn. Drugi, liczący niecałe 93 hektary, był własnością Marie von Zitzewitz. Razem zmieniło przynależność **956 hektarów**. [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2) [24](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022/page/n2/mode/1up)
 
 ![Dwie właścicielki wymienione z imienia](assets/pauline.webp)
 
@@ -458,7 +462,7 @@ W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. K
 
 Numer 4 ma główny zarząd dóbr von Kocha w Ruthenbergu, numer 7 tutejsza mleczarnia. Pod piątką ekspedycja towarowa na stacji w Domisławiu. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
-Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie pokazuje w Raciniewie transformatora. Najbliższe miały Łoża i Bärenwalder Glashütte, dzisiejsza Biernatka. To nie dowodzi, że prądu nie było we wsi później. [123](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie pokazuje w Raciniewie transformatora. Najbliższe miały Łoża i osada przy hucie, dzisiejsza Biernatka. To nie dowodzi, że prądu nie było we wsi później. [123](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 ### Mleczarnia parowa pod numerem siódmym
 
@@ -557,16 +561,6 @@ Leksykon Meyersa zaczyna od tych samych liczb. Dopiero dalej wyjaśnia, że w 37
 
 25 maja 1927 roku z obszaru dworskiego Raciniewa przekazano do Bińcza jeszcze 1,1661 ha. 30 września 1928 roku obszar dworski włączono do gminy wiejskiej Ruthenberg. Odtąd oba tereny miały wspólną administrację. [20](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-W urzędowym wykazie z 1927 roku przy obszarze dworskim zapisano 1050,5811 ha i 268 mieszkańców według spisu z 1925 roku. Odejmując 268 od 602, otrzymujemy 334. To przybliżenie dla dawnej gminy wiejskiej. W międzyczasie przenoszono grunty między jednostkami, więc granice w obu tabelach mogły nie być identyczne. [84](https://archive.org/details/zpsl-67) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
-
-### Piętnaście i siedemnaście
-
-1 maja 1927 roku w szkole ewangelickiej był jeden nauczyciel, jedna klasa i 32 dzieci. Z piętnastu chłopców czternastu było ewangelikami, jeden katolikiem. Wśród siedemnastu dziewczynek było czternaście ewangeliczek i trzy katoliczki. Przy nazwie szkoły widnieje więc jedno wyznanie, a w rubrykach dzieci dwa. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
-
-![Klasa w maju 1927 roku](assets/szkola27.jpg)
-
-Wiersz 348 między Runow i Ryschau. W kolumnach 9–11 podano oddzielnie chłopców, dziewczynki i całą klasę. Powiększ stronę, żeby odczytać drobne nagłówki. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
-
 W tomie spisowym wydanym w Berlinie w 1930 roku pod numerem 62 jest już jedna gmina. Nagłówek podaje obszar z 1930 roku, ale ludność według spisu z 16 czerwca 1925 roku. Otrzymujemy 100 budynków mieszkalnych, 122 gospodarstwa domowe i 602 osoby. Było wśród nich 548 ewangelików i 54 katolików. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ![Dwie daty w nagłówku tabeli](assets/spis25.webp)
@@ -580,6 +574,16 @@ Wykaz pod tabelą zaczyna opis pozycji 62 na końcu lewej kolumny. Ostatnie lite
 Na 1733,4 hektara przypadało 311 mężczyzn i, po odjęciu od ogółu, 291 kobiet. Przy głównym wpisie parafią katolicką jest Hammerstein. Tymczasem obie osady przy hucie mają osobną adnotację *kth Ksp Heinrichswalde*. Kto tropi w księgach katolickich rodzinę z majątku Bärenhütte lub kolonii Bärenwalderhütte, powinien zatem sprawdzić również parafię w Uniechowie. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 W nazwach obu części huty pojawia się teraz różnica. Majątek zapisano krócej, jako *Bärenhütte*. To pod tą nazwą można odnaleźć dzisiejszą Biernatkę na niemieckiej mapie. Zestawienie Michaela Rademachera podaje dla gminy Ruthenberg 500 mieszkańców w roku 1933 i 433 w 1939. Przy porównaniu z wcześniejszymi liczbami trzeba więc wrócić do granic i wykazów osad. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [44](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [46](https://adamzorib.github.io/biernatka/) [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+W urzędowym wykazie z 1927 roku przy obszarze dworskim zapisano 1050,6 ha i 268 mieszkańców według spisu z 1925 roku. Jeśli odjąć je od 602, na samą wieś zostają 334 osoby. To przybliżenie. W międzyczasie przenoszono grunty między jednostkami, więc granice w obu tabelach mogły nie być identyczne. [84](https://archive.org/details/zpsl-67) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Piętnaście i siedemnaście
+
+1 maja 1927 roku w szkole ewangelickiej był jeden nauczyciel, jedna klasa i 32 dzieci. Z piętnastu chłopców czternastu było ewangelikami, jeden katolikiem. Wśród siedemnastu dziewczynek było czternaście ewangeliczek i trzy katoliczki. Przy nazwie szkoły widnieje więc jedno wyznanie, a w rubrykach dzieci dwa. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+![Klasa w maju 1927 roku](assets/szkola27.jpg)
+
+Wiersz 348 między Runow i Ryschau. W kolumnach 9–11 podano oddzielnie chłopców, dziewczynki i całą klasę. Powiększ stronę, żeby odczytać drobne nagłówki. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 ![Ruthenberg na arkuszu własnego imienia](assets/mapa.webp)
 
@@ -601,7 +605,7 @@ W 1942 roku pod numerem 21 w centrali Domisław figuruje „Schröder, August,
 
 Erika Janke z domu Kutz urodziła się 27 stycznia 1911 roku. Przyszła na świat w Mariensee w powiecie chodzieskim. Potem rodzina przeniosła się na ojcowiznę w Briesenitz w powiecie wałeckim. Gdy ojciec kupił gospodarstwo w Ruthenbergu, córka umiała już ciężko pracować. W pisanej po latach relacji wspominała z uznaniem rozmiary i urodę nowego gospodarstwa. Zaraz potem dopisała, co ta przeprowadzka znaczyła dla jej nauki. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
-W liście łatwo przenieść jedną liczbę o wieś za daleko. Sto czterdzieści mórg miało gospodarstwo w Briesenitz. Dopiero w następnym zdaniu autorka przenosi się do Ruthenbergu. Dla nowego gospodarstwa nie podaje liczby mórg. Jego rozmiar oddaje przez to, ile rąk trzeba było do pracy. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
+Poprzednie gospodarstwo, w Briesenitz, miało sto czterdzieści mórg. Ile miało to w Ruthenbergu, Erika nie napisała. Jego rozmiar oddaje przez to, ile rąk trzeba było do pracy. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
 > „Każda para rąk była potrzebna, żebyśmy dali radę”.Erika Janke z domu Kutz, wspomnienie opublikowane w marcu 1992 roku, s. 7. Przekład z niemieckiego.
 
@@ -635,9 +639,15 @@ Co stało się z pałacem? Inwentaryzacja z 1979 roku mówi, że został „cał
 
 Po zmianie granic wieś znalazła się w Polsce. Dzieje wyjazdów niemieckich mieszkańców i przyjazdów polskich rodzin można badać w dwóch zespołach dokumentów. Pierwszy pozostawił człuchowski oddział Państwowego Urzędu Repatriacyjnego, drugi powojenna gmina Łoża, do której należało Raciniewo. W oddziale archiwum w Słupsku skatalogowano akta tej gminy z lat 1946–1954. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [162](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [163](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [162](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [163](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 Poszukiwania rodziny można zacząć od zespołu **27/804/0**. W dziale gospodarczym gminy Łoża zachowały się wykazy osadników rolnych i spisy zasiewów. Zestawienia dla poszczególnych gromad są w dziale ogólnoorganizacyjnym, dane o ludności i budynkach w administracyjnym. Na poziomie powiatu do porównania służą wykazy z 1947 roku w zespole **65/323/0**. Inwentarze wskazują rodzaj materiału. Dopiero lektura poszczególnych wykazów pokaże, które rodziny z Raciniewa w nich ujęto. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+### Kościół od 1946 roku
+
+**28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. W 1959 roku kościół należał do parafii w Czarnem. Czy należał do niej od początku, nie wiemy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Ogłoszenie w dzienniku urzędowym podaje orzeczenie nr 173 z 23 lutego. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
+
+Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
 
 ### Co zamówić w czytelni w Słupsku
 
@@ -645,11 +655,7 @@ Najlepszy punkt wyjścia to **27/804/0/1.1/6**. Tytuł teczki z lat 1948–1949 
 
 Wykazy osadników rolnych z 1948 roku mają sygnaturę 27/804/0/1.3/25. Tuż za nimi skatalogowano spis zwierząt. Przy pytaniach o dom warto zacząć od 27/804/0/1.4/32, a potem zajrzeć do dwóch kolejnych jednostek, z lat 1949 i 1950. To opisy akt gminy. Sam katalog nie wymienia w tych trzech teczkach nazwisk ani adresów z Raciniewa. [104](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [105](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434530&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-Brakuje jeszcze odczytanych dokumentów, które pozwoliłyby ustalić, kto i kiedy zamieszkał w konkretnym domu. Jedną z pierwszych dokładnych dat z życia nowej wspólnoty zachowała za to parafia. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
-
-**28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. W 1959 roku kościół należał do parafii w Czarnem. Czy należał do niej od początku, nie wiemy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Ogłoszenie w dzienniku urzędowym podaje orzeczenie nr 173 z 23 lutego. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
-
-Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
+Brakuje jeszcze odczytanych dokumentów, które pozwoliłyby ustalić, kto i kiedy zamieszkał w konkretnym domu. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
 ### Raciniewo, Raciniewa, raciniewski
 
@@ -665,7 +671,7 @@ Cztery miesiące później nazwę powtórzył *Monitor Polski*. W numerze z 22 s
 
 Nagłówek i wiersz z prawej kolumny wykazu. Nazwa powiatu pozwala odróżnić tę wieś od Raciniewa w ziemi chełmińskiej. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
 
-14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Tabela podaje przy wsi odsetek 30,5, ale z jej własnych liczb wychodzi 22,4 procent. Błędny jest najpewniej odsetek, bo liczby rodzin zgadzają się z sumą dla całej gminy Łoża. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Rodziny ukraińskie stanowiły więc ponad jedną piątą. Wydrukowany w tabeli odsetek, 30,5, jest najpewniej błędny. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ### Gromada numer siedem
 
