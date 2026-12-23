@@ -330,6 +330,8 @@ Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzec
 
 W 1890 roku było podobnie: piętnaście osób w gminie i 236 przy dworze. Dziesięcioro z nich to katolicy. [176](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
+W grudniu 1895 roku pod tą nazwą mieszkało już prawie czterysta osób: 34 w gminie i 355 przy dworze. Skąd ten skok? Do obszaru dworskiego należała też dzisiejsza Biernatka. Przy dawnej hucie wyrosła tam kolonia, a w niej 133 osoby. W majątku przy hucie, razem z folwarkiem Grünhof, mieszkało 97. W samym Raciniewie, we wsi i przy dworze, było więc 159 osób. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+
 ### Jak znaleźć 91 osób w przypisie
 
 Wiersz 70 opisuje gminę wiejską o powierzchni 78 hektarów. Dziewięciu mężczyzn i siedem kobiet tworzyło łącznie pięć gospodarstw domowych. W rubrykach parafii czytamy Elsenau i Hammerstein, czyli Olszanowo i Czarne. W rubryce urzędu stanu cywilnego widnieje Loosen, dzisiejsza Łoża. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -919,6 +921,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1895–1898** — Majątek sprzedaje ziemię w parcelach. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up) [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up)
 
+**2 XII 1895** — Spis: 34 osoby w gminie i 355 w obszarze dworskim, z tego 230 w dzisiejszej Biernatce. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+
 **1902–1942** — Akta szkoły w trzech teczkach. [93](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=12&_Seria_delta=40&_Seria_id_serii=486219&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1904–1905** — Wiadomości o utworzeniu miejscowej szkoły. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up)
@@ -1045,6 +1049,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) |
 | 1868 | 214 | Wieś i majątek, według podręcznika wydanego w tym roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
 | 1885 | 262 | Gmina wiejska 16, obszar dworski 246. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) |
+| 1895 | 389 | Gmina wiejska 34, obszar dworski 355. W tym 230 osób w dzisiejszej Biernatce. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 583 | Gmina wiejska 366, obszar dworski 217. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
 | 1910 | 568 | Wieś 374 i obszar dworski 194. Wliczono obie części huty. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://www.meyersgaz.org/entrypdf/20656072) |
 | 1925 | 602 | Ludność spisana 16 czerwca. Układ gmin z 1930 r. wraz z osadami przy hucie. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
@@ -1880,6 +1885,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 193. [„Konitzer Tageblatt”, Pięćdziesiąt skopów na sprzedaż](https://bibliotekacyfrowa.eu/Content/84147/90115.pdf#page=4) · DE  
    5 VII 1887, nr 153, s. 4. Ogłoszenie z Raciniewa. — Odczyt ze skanu · XII 2026
+
+194. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 70 na s. 158–159, obszar dworski nr 131 na s. 162–163 i przypis z nazwami osad. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
