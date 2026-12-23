@@ -8,7 +8,7 @@ Herman i Nitze von Butzkendorff mieli kłopot. Od ojca odziedziczyli ziemię w R
 
 ### Czterdzieści dwie włóki dla Wawrzyńca
 
-Wielki mistrz zakonu krzyżackiego Konrad von Jungingen przychylił się do prośby braci. Kazał zapisać, co im się należało, a przy okazji opowiedział, jak ziemia trafiła do rodziny. Ich ojciec, w dokumencie *Lorencz Butzken*, otrzymał ją jeszcze od Winricha von Kniprode. Nadanie obejmowało 42 włóki w granicach komturstwa człuchowskiego. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
+Wielki mistrz zakonu krzyżackiego Konrad von Jungingen przychylił się do prośby braci. Kazał zapisać, co im się należało, a przy okazji opowiedział, jak ziemia trafiła do rodziny. Ich ojciec, w dokumencie *Lorencz Butzken*, otrzymał ją jeszcze od Winricha von Kniprode. Nadanie obejmowało 42 włóki w granicach komturstwa człuchowskiego, czyli okręgu zarządzanego z zamku w Człuchowie. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
 ![Bracia proszą o drugi dokument](assets/przywilej.webp)
 
@@ -50,7 +50,7 @@ Ci ludzie pojawiają się też w dokumentach dotyczących innych ziem. Prawie ta
 
 Ziemię bracia mogli przekazać potomkom. Mieli stawiać się na wyprawy, uczestniczyć w obronie kraju i w pracach przy zamkach. Należało budować nowe, naprawiać stare, a czasem je rozbierać. Wśród tych powinności znalazła się krótka uwaga o jakości tutejszych pól. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Rola była słaba. Dlatego jako daninę zbożową wyznaczono po jednym szeflu owsa z włóki. Na dzień św. Marcina, na znak uznania zwierzchności zakonu, należał się jeszcze funt wosku i jeden denar koloński. Ten ostatni można było zastąpić pięcioma denarami pruskimi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Rola była słaba. Dlatego jako daninę zbożową wyznaczono po jednym szeflu owsa z włóki. Szefel to dawna miara zboża. Na dzień św. Marcina, na znak uznania zwierzchności zakonu, należał się jeszcze funt wosku i jeden denar koloński. Ten ostatni można było zastąpić pięcioma denarami pruskimi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Raciniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
@@ -101,11 +101,11 @@ Fotografia Andrzeja Remusa z 16 sierpnia 2009 roku. Wikimedia Commons, CC BY-SA 
 
 Gdy w 1617 roku arcybiskup Wawrzyniec Gembicki wyliczał kościoły dekanatu czarneńskiego, umieścił między Olszanowem a Gockowem także Ruthenberg. Zestawienie odtworzone przez Ernsta Bahra pozwala zobaczyć, jak blisko związane były kościelne dzieje tych miejscowości. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157)
 
-W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach, której nie oglądaliśmy. Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
+W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Historyk Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach, której nie oglądaliśmy. Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
 To samo hasło kończy się zdaniem, że drewniany kościół ewangelicki jest „filialny par. w Łoży”. Niemieckie druki mówią co innego. U Goldbecka w 1789 roku i u Harnocha w 1890 roku Raciniewo jest filią Olszanowa. Zdanie słownika trzeba uznać za pomyłkę albo skrót myślowy. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [15](https://archive.org/details/10000859bsb/page/n340/mode/1up) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-Historyk Lech Łbik uważa, że kościół w Raciniewie zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Roku budowy nie podaje. W 1570 roku Raciniewo nie miało własnej parafii. Jedną część wsi zapisano pod Domisławiem, drugą pod Łożą. [152](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+Łbik zalicza kościół w Raciniewie do osiemnastu, które luteranie zbudowali w powiecie w drugiej połowie XVI wieku. Byłby to więc najpewniej poprzednik dzisiejszego, który stoi od 1680 roku. Roku budowy Łbik nie podaje. W 1570 roku Raciniewo nie miało własnej parafii. Jedną część wsi zapisano pod Domisławiem, drugą pod Łożą. [152](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ### Osiem włók osiadłych i cztery puste
 
@@ -184,7 +184,7 @@ Te same osoby zapisywano w obu seriach różnie. Catharina Grossmanin w drugiej 
 
 ### Dwóch Karlów i piętnaście palenisk
 
-W spisie wasali z lat 1774–1776 przy nazwie Rutenberg widnieje pani von Przywidzka, tym razem bez imienia. Skrót przy nazwie majątku mówi, że mieszkała na miejscu. Tuż obok wpisano jej następcę. Karl von Mehling miał 37 lat. W 1776 roku odnotowano także jego rocznego syna, któremu również nadano imię Karl. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
+W spisie wasali, czyli szlachty posiadającej dobra w państwie pruskim, z lat 1774–1776 przy nazwie Rutenberg widnieje pani von Przywidzka, tym razem bez imienia. Skrót przy nazwie majątku mówi, że mieszkała na miejscu. Tuż obok wpisano jej następcę. Karl von Mehling miał 37 lat. W 1776 roku odnotowano także jego rocznego syna, któremu również nadano imię Karl. [14](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
 
 ![Ojciec i syn w jednym wierszu](assets/wasale.webp)
 
@@ -244,7 +244,7 @@ Kto przyjechałby do Raciniewa w poniedziałek 14 czerwca 1897 roku o dziewiąte
 
 Żeby zrozumieć, skąd brała się ziemia wystawiana pod koniec stulecia na sprzedaż, warto cofnąć się o pół wieku. Według autorów historii gminy proces uwłaszczenia miejscowych chłopów zakończył się w 1851 roku. W wydanym siedemnaście lat później podręczniku statystycznym Jacobsona widać już bardzo wyraźnie dwa rodzaje własności. [4](https://czarne.pl/solectwo-raciniewo.html) [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
-Jeden wiersz, oznaczony numerem 272, opisuje zarazem dobra rycerskie i wieś. Przy literach *Gt.* widnieje 2268,22 morgi magdeburskiej, przy *Df.* 828,50. Na dwór przypadało zatem prawie trzy czwarte wykazanego areału. Urzędnik policzył w obu częściach razem 50 budynków. Wśród nich 22 były domami mieszkalnymi. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
+Jeden wiersz, oznaczony numerem 272, opisuje zarazem dobra rycerskie i wieś. Przy literach *Gt.* widnieje 2268,22 morgi magdeburskiej, przy *Df.* 828,50. Taka morga to około jednej czwartej hektara. Na dwór przypadało zatem prawie trzy czwarte wykazanego areału. Urzędnik policzył w obu częściach razem 50 budynków. Wśród nich 22 były domami mieszkalnymi. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
 ![Ruthenberg na obu stronach księgi z 1868 roku](assets/jacobson.webp)
 
@@ -284,7 +284,7 @@ Wydanie poranne z 19 października 1872 roku. Warunek dotyczący gorzelni kryje 
 
 ### Jak ziemia wędrowała między wsiami
 
-W czerwcu 1874 roku wieś i obszar dworski Ruthenberg weszły w skład okręgu urzędowego Loosen. Miały osobne granice administracyjne. Trzy ogłoszenia władz w Kwidzynie pokazują, jak w ciągu zaledwie kilku lat zmieniała się przynależność pól i łąk. [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4) [23](https://pbc.gda.pl/Content/74386/Nr_39.pdf#page=3) [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2)
+W czerwcu 1874 roku wieś i obszar dworski Ruthenberg weszły w skład okręgu urzędowego Loosen. Obszar dworski, czyli majątek z domami robotników, był jednostką osobną od gminy wiejskiej. Obie miały więc osobne granice administracyjne. Trzy ogłoszenia władz w Kwidzynie pokazują, jak w ciągu zaledwie kilku lat zmieniała się przynależność pól i łąk. [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4) [23](https://pbc.gda.pl/Content/74386/Nr_39.pdf#page=3) [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2)
 
 **6 lipca 1876 roku.** Wydział powiatowy zgodził się na wyłączenie z obszaru dworskiego Raciniewa 13 hektarów, 61 arów i 50 metrów kwadratowych. Grunt oddano wcześniej majątkowi przy hucie szkła w Bińczu. Teraz włączono go administracyjnie do obszaru dworskiego Bärenwalde. W piśmie zaznaczono zgodę wszystkich zainteresowanych. [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4)
 
@@ -400,11 +400,11 @@ Ogłoszenie z 3 sierpnia 1898 roku. Do stacji w Domisławiu podano dwa kilometry
 
 ### Snopy żyta na granicy pól
 
-Jesienią 1900 roku na łamy gazety trafiła sprawa z wybudowań Raciniewa, określanych jako *Abbau Ruthenberg*. Według relacji sądowej gospodarz Franz Rudnick i jego ojciec, także Franz, zabrali między 1 a 6 sierpnia z sąsiedniego pola snopy żyta warte 150 marek. Pole należało do właściciela majątku w Domisławiu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_226_260904/page/n1/mode/1up)
+Jesienią 1900 roku na łamy gazety trafiła sprawa z wybudowań Raciniewa, czyli gospodarstw poza zwartą wsią, określanych jako *Abbau Ruthenberg*. Według relacji sądowej gospodarz Franz Rudnick i jego ojciec, także Franz, zabrali między 1 a 6 sierpnia z sąsiedniego pola snopy żyta warte 150 marek. Pole należało do właściciela majątku w Domisławiu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_226_260904/page/n1/mode/1up)
 
 ![Ojciec i syn w korespondencji z Chojnic](assets/zyto.webp)
 
-Gazeta z 27 września 1900 roku podała, że obaj usłyszeli wyroki po sześć miesięcy więzienia. Starszego z nich określono słowem „Altsitzer”, czyli dożywotnik. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_226_260904/page/n1/mode/1up)
+Gazeta z 27 września 1900 roku podała, że obaj usłyszeli wyroki po sześć miesięcy więzienia. Starszego z nich określono słowem „Altsitzer”, czyli dożywotnik. Tak nazywano gospodarza, który oddał ziemię następcy i miał u niego utrzymanie do śmierci. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_226_260904/page/n1/mode/1up)
 
 ## 1901–1945 · Dzieci z Ruthenbergu
 
