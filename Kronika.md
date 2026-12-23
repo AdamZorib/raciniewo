@@ -631,6 +631,8 @@ Co stało się z pałacem? Inwentaryzacja z 1979 roku mówi, że został „cał
 
 ### Pierwsze powojenne lata
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [162](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [163](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 Po zmianie granic wieś znalazła się w Polsce. Dzieje wyjazdów niemieckich mieszkańców i przyjazdów polskich rodzin można badać w dwóch zespołach dokumentów. Pierwszy pozostawił człuchowski oddział Państwowego Urzędu Repatriacyjnego, drugi powojenna gmina Łoża, do której należało Raciniewo. W oddziale archiwum w Słupsku skatalogowano akta tej gminy z lat 1946–1954. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 Poszukiwania rodziny można zacząć od zespołu **27/804/0**. W dziale gospodarczym gminy Łoża zachowały się wykazy osadników rolnych i spisy zasiewów. Zestawienia dla poszczególnych gromad są w dziale ogólnoorganizacyjnym, dane o ludności i budynkach w administracyjnym. Na poziomie powiatu do porównania służą wykazy z 1947 roku w zespole **65/323/0**. Inwentarze wskazują rodzaj materiału. Dopiero lektura poszczególnych wykazów pokaże, które rodziny z Raciniewa w nich ujęto. [52](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [53](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
@@ -1696,6 +1698,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 161. [Hermann Petrich, Pommersche Lebens- und Landesbilder, t. 2, cz. 1, 1884](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181) · DE  
    S. 169: ten sam wypad w biografii Schilla. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+
+162. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+163. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
