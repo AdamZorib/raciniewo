@@ -344,6 +344,8 @@ W październiku 1877 roku urząd w Kwidzynie ogłosił listę przejazdów na n
 
 22 sierpnia 1887 roku botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę w stronę Bińcza. Między Ruthenbergiem a hutą szkła zanotował rozchodnik, zapisany jako *Sedum boloniense*. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
 
+W lutym 1890 roku elbląska gazeta opisała wypadek przy młóceniu w majątku „Rauthenberg” pod Hammersteinem. To najpewniej Raciniewo. Wał młockarni wciągnął dziewczynę, która tam pracowała, choć maszyna miała osłonę. Dziewczyna została ciężko poraniona w plecy, ale kości miała całe. Uratował ją inspektor majątku. Szybko zerwał pas napędowy i zatrzymał maszynę. [166](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up)
+
 ![Nazwa rośliny rozdzielona między dwie strony](assets/rosliny.webp)
 
 Koniec strony 89 i początek strony 90. Na ostatniej linijce zaczyna się „Sedum bolo-”, na następnej stronie kończy „niense”. Dalej widnieją słowa „an der Chaussee”, przy szosie. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
@@ -850,6 +852,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 XII 1885** — Spis osobno wykazuje 16 i 246 mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **22 VIII 1887** — Botanik odnotowuje rozchodnik na drodze do huty. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
+
+**II 1890** — Wypadek przy młockarni w majątku. Inspektor ratuje robotnicę. [166](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up)
 
 **III 1893** — Dominium sprzedane za 250 000 marek rolnikowi z Oderbruchu. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394)
 
@@ -1722,6 +1726,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 165. [„Der praktische Landwirth”, rocznik 1894](https://www.digitale-sammlungen.de/de/view/bsb11517486?page=41) · DE  
    Strona z ogłoszeniami, w lewej kolumnie: „Dominium Ruthenberg bei Hammerstein i. Westpr.” — Odczyt ze skanu · XII 2026
+
+166. [„Altpreußische Zeitung” (Elbląg) nr 40, 16 II 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up) · DE  
+   Korespondencja z Hammersteinu z 14 II: „Auf dem benachbarten Gute Rauthenberg”. Imienia rannej nie podano. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
