@@ -101,7 +101,7 @@ Fotografia Andrzeja Remusa z 16 sierpnia 2009 roku. Wikimedia Commons, CC BY-SA 
 
 Gdy w 1617 roku arcybiskup Wawrzyniec Gembicki wyliczał kościoły dekanatu czarneńskiego, umieścił między Olszanowem a Gockowem także Ruthenberg. Zestawienie odtworzone przez Ernsta Bahra pozwala zobaczyć, jak blisko związane były kościelne dzieje tych miejscowości. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157)
 
-W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Historyk Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach z 1880 roku. Stoi w niej to samo i nic więcej: kościół „jest oddawna zamieniony na zbór luterski”. [175](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
+W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Historyk Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Ksiądz Paweł Panske, który badał reformację w okolicy, w 1925 roku zaliczył Ruthenberg do zborów założonych od nowa. [177](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach z 1880 roku. Stoi w niej to samo i nic więcej: kościół „jest oddawna zamieniony na zbór luterski”. [175](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
 To samo hasło kończy się zdaniem, że drewniany kościół ewangelicki jest „filialny par. w Łoży”. Niemieckie druki mówią co innego. U Goldbecka w 1789 roku i u Harnocha w 1890 roku Raciniewo jest filią Olszanowa. Zdanie słownika trzeba uznać za pomyłkę albo skrót myślowy. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [15](https://archive.org/details/10000859bsb/page/n340/mode/1up) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -244,6 +244,8 @@ W tym samym czasie walczono też w samym Raciniewie. Pruski oddział Schilla wys
 
 Nazwisk zabitych nie znamy. Czy teść oficera był właścicielem Raciniewa, źródło nie mówi. Dokładnej daty też nie ma. 7 lutego 1807 roku Griese przyjechał ze swoimi huzarami do Białogardu, więc było to później, najpewniej jeszcze w lutym. Opisał to pruski oficer Eduard von Höpfner ponad czterdzieści lat później, z pruskiego punktu widzenia. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
 
+Polskie pospolite ruszenie rzeczywiście stało wtedy w pobliżu. Od 29 stycznia do 3 lutego 1807 roku w Czarnem był z nim generał Jan Łubieński. O tamtych dniach opowiada [rozdział o Czarnem w zimie 1807 roku](https://adamzorib.github.io/czarne/miasto/#piki1807).
+
 ### Pobór do wojska, 1813
 
 W 1813 roku Prusy powołały obronę krajową, Landwehrę. Raciniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [138](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
@@ -323,6 +325,8 @@ Pismo z 10 stycznia opublikowano 30 stycznia 1884 roku. Wielkość obu obszarów
 ### Gdzie mieszkało szesnaście osób
 
 Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzech domach gminy wiejskiej żyło zaledwie szesnaście osób, wszystkie wyznania ewangelickiego. Cztery strony dalej na czytelnika czeka następny Ruthenberg. W 26 domach obszaru dworskiego naliczono 246 osób, w tym 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) Z gminy nikt nie jeździł na sezon „na saksy”, do pracy przy burakach w Saksonii. [172](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+W 1890 roku było podobnie: piętnaście osób w gminie i 236 przy dworze. Dziesięcioro z nich to katolicy. [176](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Jak znaleźć 91 osób w przypisie
 
@@ -1778,6 +1782,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 175. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 336, „Kościół w Ruthenberg”. Autor powołuje się na spis arcybiskupa z 1617 roku i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
+
+176. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 179. Ruthenberg, wieś i obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+177. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
