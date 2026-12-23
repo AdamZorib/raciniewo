@@ -141,6 +141,18 @@ Pośrodku kolumny widać skrót „9½ den.”. Autor odsyła do strony 95 kodek
 
 Kwotę znamy z dziewiętnastowiecznego wypisu. Autor zestawił ją z należnością pana Borny sprzed blisko siedemdziesięciu lat. Łatwo byłoby uznać, że różnica między nimi mówi coś o zamożności wsi. Jeden rachunek dotyczy jednak konkretnego właściciela i nadzwyczajnego poboru, drugi pojedynczej stawki. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
+### Testament w czasie zarazy
+
+Pod koniec XVII wieku Raciniewo i Olszanowo miały jednego pana. 12 sierpnia 1684 roku elektor brandenburski zatwierdził umowę o zastaw innego majątku, którą zawarł Hans Jürgen von Born z żoną. Nazwano go przy tym panem „auf Elsenow und Rautenberg”. [167](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=405) Autor dziejów rodu przypuszczał, że to ojciec trzech braci, których spotykamy tu później: Johanna Georga, Joachima Gottfrieda i Krispina Friedricha. [171](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=204)
+
+3 października 1709 roku Joachim Gottfried, królewski major, stanął z żoną Elżbietą na zamku w Wałczu. Była córką sędziego ziemskiego z Człuchowa, Melchiora Stolińskiego. Małżonkowie zapisali sobie nawzajem cały majątek w dożywocie. Powiedzieli też, skąd ten pośpiech. Panowała zaraza. Obce wojsko podchodziło pod miasta warowne i trudno było do nich dotrzeć nawet z narażeniem życia. A oni nie byli już młodzi. Obiecali spisać wszystko jak należy, gdy ojczyzna się podniesie, zaraza ustanie i sądy znów będą dostępne. [168](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
+
+Oboje przeżyli. 20 lipca 1723 roku znów stanęli w Wałczu. Elżbieta wniosła sześć tysięcy guldenów pruskich posagu. Pieniądze przeniesiono na Raciniewo z Łoży i Wyczech, bo tam miał dobra jej pierwszy mąż, rotmistrz Puttkamer. Teraz część rozdzieliła. Dwa tysiące zapisała siostrzenicy Elżbiecie Stanisławskiej, którą, jak powiedziała, wychowała od kołyski. Bratankowi Michałowi Stolińskiemu zapisała półtora tysiąca. [169](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=461)
+
+Po sto guldenów przeznaczyła na jezuitów w Chojnicach i na naprawę kościołów w Czarnem, Łoży i Człuchowie. Sto dostali też ubodzy z człuchowskiego szpitala. Kościoła w Raciniewie na tej liście nie ma. Wszystko miało być wypłacone dopiero po śmierci męża. Czy tak się stało, nie wiemy. [169](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=461)
+
+Trzej bracia umarli w Raciniewie. Johann Georg, poborca podatków w powiecie człuchowskim, 27 stycznia 1728 roku. Joachim Gottfried 17 kwietnia 1729 roku. Krispin Friedrich żył najdłużej. Zmarł 15 kwietnia 1748 roku, po sześciu dniach choroby. [170](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=629)
+
 ### Trzy córki Krispina Friedricha
 
 W wypisie nr 1352, który ogłosił pruski archiwista Max Bär, obok Ruthenbergu figuruje pustkowie *Grunenhof*, później zapisywane jako *Grünhof*. Pierwszym wymienionym właścicielem jest Joachim von Born. Po nim dobra przejął jego brat Krispin Friedrich. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
@@ -801,7 +813,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1680** — Powstaje zachowany do dziś kościół ryglowy. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+**3 X 1709** — Joachim Gottfried Born i jego żona Elżbieta zapisują sobie dożywocie w czasie zarazy. [168](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
+
 **1717** — Taryfa na symplę. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
+
+**20 VII 1723** — Elżbieta Bornowa rozdziela posag zapisany na Raciniewie między krewnych, kościoły i ubogich. [169](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=461)
 
 **1753** — Dobra w rękach małżeństwa Przywidzkich. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
@@ -1729,6 +1745,21 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 166. [„Altpreußische Zeitung” (Elbląg) nr 40, 16 II 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up) · DE  
    Korespondencja z Hammersteinu z 14 II: „Auf dem benachbarten Gute Rauthenberg”. Imienia rannej nie podano. — Odczyt ze skanu · XII 2026
+
+167. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=405) · DE  
+   Merseburg 1889, dokument nr 588, s. 391. Zgoda elektora brandenburskiego z 12 VIII 1684 na umowę o zastaw dóbr Soltenitz, którą zawarli Hans Jürgen von Born „auf Elsenow und Rautenberg” i jego żona. — Odczyt ze skanu · XII 2026
+
+168. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454) · DE  
+   Dokument nr 699, s. 440–441, Wałcz, 3 X 1709. Joachim Gottfried Borna i Elżbieta ze Stolińskich zapisują sobie nawzajem dożywocie. — Odczyt ze skanu · XII 2026
+
+169. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=461) · DE  
+   Dokumenty nr 707–710, s. 446–448, Wałcz, 20 VII 1723. Posag Elżbiety Bornowej na Raciniewie, zapisy dla krewnych, kościołów i szpitala. — Odczyt ze skanu · XII 2026
+
+170. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=629) · DE  
+   Uzupełnienia, s. 611. Daty śmierci trzech braci Bornów, z powołaniem na olszanowskie archiwum parafialne i księgę kościelną. — Odczyt ze skanu · XII 2026
+
+171. [Georg Schmidt, Die Familie von dem Borne, t. I](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=204) · DE  
+   Rozdział o linii na Szczytnie i Raciniewie, s. 196–201. Przypuszczenie o ojcu trzech braci, s. 198. Joachim Gottfried, major, na Raciniewie, i jego żona, s. 199–200. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
