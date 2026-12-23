@@ -101,7 +101,7 @@ Fotografia Andrzeja Remusa z 16 sierpnia 2009 roku. Wikimedia Commons, CC BY-SA 
 
 Gdy w 1617 roku arcybiskup Wawrzyniec Gembicki wyliczał kościoły dekanatu czarneńskiego, umieścił między Olszanowem a Gockowem także Ruthenberg. Zestawienie odtworzone przez Ernsta Bahra pozwala zobaczyć, jak blisko związane były kościelne dzieje tych miejscowości. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157)
 
-W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Historyk Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach, której nie oglądaliśmy. Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
+W połowie stulecia kościół służył już protestantom. Źródła nie zgadzają się, od kiedy. Historyk Lech Łbik uważa, że od początku był ewangelicki. Słownik mówi o zmianie wyznania. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. Fr.”, pisze, że wizytator Trebnic doniósł w 1653 roku, iż kościół „już oddawna jest zamieniony na ewang.”. Odsyła przy tym do książki księdza Fankidejskiego o utraconych kościołach z 1880 roku. Stoi w niej to samo i nic więcej: kościół „jest oddawna zamieniony na zbór luterski”. [175](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Według Ernsta Bahra wizytator nie zostawił o Raciniewie osobnego opisu. Kościół znalazł się tylko na wspólnej liście świątyń protestanckich, razem z Krzemieniewem, Gockowem i Olszanowem. Bahr przy obu datach, 1570 i 1653, łączy Raciniewo i Wyczechy z Łożą. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
 To samo hasło kończy się zdaniem, że drewniany kościół ewangelicki jest „filialny par. w Łoży”. Niemieckie druki mówią co innego. U Goldbecka w 1789 roku i u Harnocha w 1890 roku Raciniewo jest filią Olszanowa. Zdanie słownika trzeba uznać za pomyłkę albo skrót myślowy. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) [15](https://archive.org/details/10000859bsb/page/n340/mode/1up) [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -1146,7 +1146,7 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 1. Pełne zakończenie przywileju jest już w czytelni. Kiedy Wilhelm Folkolt i dwaj pisarze występują razem w innych datowanych aktach? Mogłoby to zawęzić czas wystawienia dokumentu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [92](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1398.html)
 
-2. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 366, oraz wizytacja Trebnica z 1653 roku, wydana w „Fontes”, z. 11–15, s. 84 i 160. Według Bahra wizytacja nie zawiera osobnego opisu kościoła, więc więcej może powiedzieć Fankidejski. [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
+2. Wizytacja Trebnica z 1653 roku, wydana w „Fontes”, z. 11–15, s. 84 i 160. Według Bahra nie zawiera osobnego opisu kościoła. Książkę księdza Fankidejskiego już przeczytaliśmy. Poza wzmianką z tej wizytacji nic o Raciniewie w niej nie ma. [175](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [8](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=157) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
 3. Roczniki Towarzystwa Przyjaciół Nauk Poznańskiego, 1871, s. 190: taryfa z 1648 roku, z której słownik wziął pana Bornę. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
@@ -1775,6 +1775,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 174. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
    Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Wśród mocodawców Franza Ewalda von Manteuffel: „Przywidzka, Maria, Wittwe (W.: Leliwa)”. — Odczyt ze skanu · XII 2026
+
+175. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
+   Pelplin 1880, s. 336, „Kościół w Ruthenberg”. Autor powołuje się na spis arcybiskupa z 1617 roku i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
