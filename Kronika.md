@@ -346,13 +346,15 @@ Koniec strony 89 i początek strony 90. Na ostatniej linijce zaczyna się „Sed
 
 ### Dominium za 250 000 marek
 
-Panią von Zitzewitz przy dobrach Bińcze i Ruthenberg wymienia już spis szlachty osiadłej w dobrach rycerskich z 1857 roku. Sprzedać próbowała co najmniej trzy razy. W lipcu 1875 roku w gdańskiej gazecie oferowała Ruthenberg i Neuberg, razem 6000 mórg, „z całymi zbiorami i kompletnym inwentarzem”, łącznie lub osobno. W kwietniu 1878 roku we wrocławskiej gazecie wystawiła Bińcze z oboma majątkami, 9000 mórg, w tym 2000 mórg lasu. Trzecią ofertę, z 1883 roku, opisaliśmy wyżej. Jeszcze w księdze adresowej z 1885 roku przy Ruthenbergu stoi „v. Zitzewitz, Pauline”. [76](https://archive.org/details/10455594bsb) [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576) [78](https://archive.org/details/jbc.bj.uj.edu.pl.0233_NDIGCZAS041932_112347006) [79](https://archive.org/details/17524144128888bsb-11654085)
+Panią von Zitzewitz przy dobrach Bińcze i Ruthenberg wymienia już spis szlachty osiadłej w dobrach rycerskich z 1857 roku. Sprzedać próbowała co najmniej cztery razy. W lipcu 1875 roku w gdańskiej gazecie oferowała Ruthenberg i Neuberg, razem 6000 mórg, „z całymi zbiorami i kompletnym inwentarzem”, łącznie lub osobno. W kwietniu 1878 roku we wrocławskiej gazecie wystawiła Bińcze z oboma majątkami, 9000 mórg, w tym 2000 mórg lasu. Trzecią ofertę, z 1883 roku, opisaliśmy wyżej. 10 października 1884 roku ogłosiła sprzedaż po raz czwarty, w berlińskiej „Germanii”, którą czytali katolicy. Dodała, że do katolickich kościołów w sąsiednich miastach jest pół godziny jazdy. [164](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) Jeszcze w księdze adresowej z 1885 roku przy Ruthenbergu stoi „v. Zitzewitz, Pauline”. [76](https://archive.org/details/10455594bsb) [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576) [78](https://archive.org/details/jbc.bj.uj.edu.pl.0233_NDIGCZAS041932_112347006) [79](https://archive.org/details/17524144128888bsb-11654085)
 
 ![Ruthenberg i Neuberg na sprzedaż, lipiec 1875](assets/oferta75.webp)
 
 „Danziger Zeitung” z 14 lipca. Sześć tysięcy mórg „z całymi zbiorami i kompletnym inwentarzem”, razem albo osobno. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576)
 
 O sprzedaży prasa doniosła wiosną 1893 roku. Korespondent z Czarnego donosił 19 marca elbląskiej gazecie: dominium Ruthenberg sprzedano za 250 000 marek rolnikowi z Oderbruchu, żyznej doliny nad dolną Odrą. Nazwiska gazeta nie podała. Kto sprzedawał, też nie wiemy. Dwa późniejsze opracowania wymieniają przed tą datą właściciela o nazwisku Kraft lub Krafft. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) Dwa i pół roku później „swoje dobra rycerskie Ruthenberg” parceluje Miethke. Że to on był kupcem z 1893 roku, wolno przypuszczać, lecz żaden znany nam druk tego nie mówi. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394) [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up)
+
+Na początku 1894 roku dominium szukało przez gazetę rolniczą „energicznego młodego człowieka” do nauki gospodarowania. Miał przyjść 1 kwietnia. Za utrzymanie liczono 300 marek rocznie. Kto dał ogłoszenie, nie wiadomo, bo podpisano je tylko nazwą majątku. [165](https://www.digitale-sammlungen.de/de/view/bsb11517486?page=41)
 
 ![Dwieście pięćdziesiąt tysięcy marek](assets/dominium93.webp)
 
@@ -837,11 +839,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **29 XII 1883** — Ponad 955 hektarów przechodzi administracyjnie z Bińcza do Raciniewa. [25](https://pbc.gda.pl/Content/76248/Nr_05.pdf#page=2)
 
+**10 X 1884** — Pani von Zitzewitz czwarty raz ogłasza sprzedaż majątku. [164](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
+
 **1 XII 1885** — Spis osobno wykazuje 16 i 246 mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **22 VIII 1887** — Botanik odnotowuje rozchodnik na drodze do huty. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
 
 **III 1893** — Dominium sprzedane za 250 000 marek rolnikowi z Oderbruchu. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.070.10434394)
+
+**1894** — Majątek szuka ucznia do nauki gospodarowania. [165](https://www.digitale-sammlungen.de/de/view/bsb11517486?page=41)
 
 **1895–1898** — Majątek sprzedaje ziemię w parcelach. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_269_257593/page/n9/mode/1up) [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_134_264506/page/n9/mode/1up) [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n6/mode/1up)
 
@@ -1704,6 +1710,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 163. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+164. [„Germania” nr 235 z 10 października 1884 roku, pierwszy arkusz](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) · DE  
+   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+165. [„Der praktische Landwirth”, rocznik 1894](https://www.digitale-sammlungen.de/de/view/bsb11517486?page=41) · DE  
+   Strona z ogłoszeniami, w lewej kolumnie: „Dominium Ruthenberg bei Hammerstein i. Westpr.” Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
