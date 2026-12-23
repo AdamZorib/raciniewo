@@ -143,7 +143,7 @@ Kwotę znamy z dziewiętnastowiecznego wypisu. Autor zestawił ją z należnośc
 
 ### Testament w czasie zarazy
 
-Pod koniec XVII wieku Raciniewo i Olszanowo miały jednego pana. 12 sierpnia 1684 roku elektor brandenburski zatwierdził umowę o zastaw innego majątku, którą zawarł Hans Jürgen von Born z żoną. Nazwano go przy tym panem „auf Elsenow und Rautenberg”. [167](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=405) Autor dziejów rodu przypuszczał, że to ojciec trzech braci, których spotykamy tu później: Johanna Georga, Joachima Gottfrieda i Krispina Friedricha. [171](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=204)
+Pod koniec XVII wieku Raciniewo i Olszanowo miały jednego pana. 12 sierpnia 1684 roku elektor brandenburski zatwierdził umowę o zastaw innego majątku, którą zawarł Hans Jürgen von Born z żoną. Nazwano go przy tym panem „auf Elsenow und Rautenberg”. [167](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=405) Autor dziejów rodu przypuszczał, że to ojciec trzech braci, których spotykamy tu później: Johanna Georga, Joachima Gottfrieda i Krispina Friedricha. [171](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=204) W lipcu 1699 roku Johann Georg sprzedał Olszanowo Janowi Kurnatowskiemu z Bytynia. Więcej o tej umowie jest w [Kronice Olszanowa](https://adamzorib.github.io/olszanowo/#sprzedaz1699). Bornom zostało Raciniewo. [173](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=447)
 
 3 października 1709 roku Joachim Gottfried, królewski major, stanął z żoną Elżbietą na zamku w Wałczu. Była córką sędziego ziemskiego z Człuchowa, Melchiora Stolińskiego. Małżonkowie zapisali sobie nawzajem cały majątek w dożywocie. Powiedzieli też, skąd ten pośpiech. Panowała zaraza. Obce wojsko podchodziło pod miasta warowne i trudno było do nich dotrzeć nawet z narażeniem życia. A oni nie byli już młodzi. Obiecali spisać wszystko jak należy, gdy ojczyzna się podniesie, zaraza ustanie i sądy znów będą dostępne. [168](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
 
@@ -191,6 +191,8 @@ Po pierwszym rozbiorze w 1772 roku pruska administracja zaczęła spisywać prze
 Na filmie 6039 znajdziemy dziewiętnaście pozycji, a na filmie 6041 dwadzieścia dwie. W obu seriach widnieją m.in. Johan Damrau, Christian Doring, Johan i Michael Foytke, Frantz Kranz oraz Maria Petzin. Michael Spann w drugim zestawieniu występuje nawet dwukrotnie. Dlatego w indeksie na końcu tej kroniki policzono **41 wpisów**. Wiele rodzin pojawia się w obu seriach, a dzieci wpisywano przeważnie tylko liczbowo. [13](https://www.odessa3.org/collections/land/wprussia/)
 
 Wszystkich mieszkańców policzył z odpisów katastru Georg Dabinnus. W majątku, na 14 włókach, żyło 109 osób, a we wsi, na 12 włókach, 71. Razem 180. Właścicielką była wdowa Maria Elisabeth von Przywidzka z domu von Born. Mieszkała na miejscu z jedną córką. [159](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
+27 września 1772 roku w Malborku szlachta przejętych ziem składała hołd królowi pruskiemu. Wdowa Przywidzka tam nie pojechała. Upoważniła [Franza Ewalda von Manteuffel z Olszanowa](https://adamzorib.github.io/olszanowo/#hold), żeby zrobił to w jej imieniu. Wdową była od szesnastu lat. [174](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
 
 Te same osoby zapisywano w obu seriach różnie. Catharina Grossmanin w drugiej jest Kathariną. Jeszcze dalej od siebie są dwie formy przy imieniu Marianna — *Przycvidska* i *Przyotvoidska von*. Podobieństwo do nazwiska znanego z księgi gruntowej jest intrygujące. Imię Maria Elisabeth z tamtego wypisu pozostaje jednak inne. [13](https://www.odessa3.org/collections/land/wprussia/) [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
@@ -320,7 +322,7 @@ Pismo z 10 stycznia opublikowano 30 stycznia 1884 roku. Wielkość obu obszarów
 
 ### Gdzie mieszkało szesnaście osób
 
-Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzech domach gminy wiejskiej żyło zaledwie szesnaście osób, wszystkie wyznania ewangelickiego. Cztery strony dalej na czytelnika czeka następny Ruthenberg. W 26 domach obszaru dworskiego naliczono 246 osób, w tym 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
+Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzech domach gminy wiejskiej żyło zaledwie szesnaście osób, wszystkie wyznania ewangelickiego. Cztery strony dalej na czytelnika czeka następny Ruthenberg. W 26 domach obszaru dworskiego naliczono 246 osób, w tym 237 ewangelików i dziewięcioro katolików. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) Z gminy nikt nie jeździł na sezon „na saksy”, do pracy przy burakach w Saksonii. [172](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Jak znaleźć 91 osób w przypisie
 
@@ -813,6 +815,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1680** — Powstaje zachowany do dziś kościół ryglowy. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+**VII 1699** — Johann Georg von Born sprzedaje sąsiednie Olszanowo. [173](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=447)
+
 **3 X 1709** — Joachim Gottfried Born i jego żona Elżbieta zapisują sobie dożywocie w czasie zarazy. [168](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
 
 **1717** — Taryfa na symplę. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
@@ -824,6 +828,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **21 III 1756** — Pogrzeb Christopha Albrechta von Przywickiego, pana na Raciniewie. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-18/page/n58/mode/1up)
 
 **1772–1773** — Ruttenberg w dwóch seriach indeksu katastru. [13](https://www.odessa3.org/collections/land/wprussia/)
+
+**27 IX 1772** — Hołd królowi pruskiemu w Malborku. Wdowę Przywidzką z Raciniewa zastępuje właściciel Olszanowa. [174](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
 
 **1775–1830** — Z tego okresu zachowały się ewangelickie księgi metrykalne. [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
 
@@ -1760,6 +1766,15 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 171. [Georg Schmidt, Die Familie von dem Borne, t. I](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=204) · DE  
    Rozdział o linii na Szczytnie i Raciniewie, s. 196–201. Przypuszczenie o ojcu trzech braci, s. 198. Joachim Gottfried, major, na Raciniewie, i jego żona, s. 199–200. — Odczyt ze skanu · XII 2026
+
+172. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Ruthenberg: 16 mieszkańców, nikt nie wyjeżdżał. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+173. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=447) · DE  
+   Merseburg 1889, s. 433–435. Umowy z lipca 1699 i czerwca 1700 o sprzedaży Olszanowa (Elsenow) Janowi Kurnatowskiemu. — Odczyt ze skanu · XII 2026
+
+174. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
+   Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Wśród mocodawców Franza Ewalda von Manteuffel: „Przywidzka, Maria, Wittwe (W.: Leliwa)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
