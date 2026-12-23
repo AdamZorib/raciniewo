@@ -121,6 +121,8 @@ Podanie trafiło nawet do urzędowego ogłoszenia. W maju 1959 roku dziennik w K
 
 W środku nawa tworzy jedną przestrzeń. Nad wejściem jest empora, a po obu stronach ciągną się krótsze galerie. Siedemnastowieczny ołtarz barokowy mieści współczesny obraz. Ławki i konfesjonały pochodzą z XVIII i XIX stulecia. W jednym wnętrzu zachowały się więc sprzęty, które trafiły tu w różnych pokoleniach. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+W styczniu 2010 roku „Dziennik Człuchowski” podał o ołtarzu coś innego. Według gazety to ołtarz typu niderlandzkiego z 1715 roku, do którego użyto części jakiegoś starszego ołtarza. Wskazuje na to napis „1514”. Skąd pochodził ten starszy ołtarz, artykuł nie mówi. Opisy z 1959 roku i z nowszych lat datują ołtarz inaczej, więc sprawę trzeba by sprawdzić na miejscu. [188](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
+
 Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że pierwszy pastor w Olszanowie, M. Pflug, jest wymieniany od 1691 roku. Kościół w Raciniewie służył okolicznym wiernym jako filia. Przez blisko dwa i pół stulecia nazwa *Elsenau* będzie powracać obok Ruthenbergu w spisach kościelnych i państwowych. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [16](https://archive.org/details/10000859bsb/page/n92/mode/1up) [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 Znamy też zmianę pastora z 1847 roku. Stary pastor Agricola przeszedł na emeryturę. W styczniu dziennik urzędowy podał, że zastąpi go Julius Rudolph Alexander Kleckl, dotąd rektor szkoły w Hammersteinie. Miał objąć Elsenau, Rittersberg, Ruthenberg, Pogdanzig i Gotzkau. Pół roku później ten sam dziennik ogłosił jednak innego następcę. Był nim kandydat George Friedrich Wilhelm Born, powołany przez patronat. Dlaczego Kleckl nie został, nie wiemy. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
@@ -361,6 +363,8 @@ W październiku 1877 roku urząd w Kwidzynie ogłosił listę przejazdów na n
 ### Rozchodnik przy szosie
 
 22 sierpnia 1887 roku botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę w stronę Bińcza. Między Ruthenbergiem a hutą szkła zanotował rozchodnik, zapisany jako *Sedum boloniense*. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
+
+W tym samym roku, na początku lipca, w Raciniewie można było kupić pięćdziesiąt młodych skopów, czyli wykastrowanych baranów. [193](https://bibliotekacyfrowa.eu/Content/84147/90115.pdf#page=4) Ogłoszenie nie podaje nazwiska. Tak duża partia pochodziła najpewniej z owczarni dworskiej.
 
 W lutym 1890 roku elbląska gazeta opisała wypadek przy młóceniu w majątku „Rauthenberg” pod Hammersteinem. To najpewniej Raciniewo. Wał młockarni wciągnął dziewczynę, która tam pracowała, choć maszyna miała osłonę. Dziewczyna została ciężko poraniona w plecy, ale kości miała całe. Uratował ją inspektor majątku. Szybko zerwał pas napędowy i zatrzymał maszynę. [166](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up)
 
@@ -723,19 +727,29 @@ Uchwała z 9 grudnia 1972 roku. Raciniewo stoi między Nadziejewem a Sierpowem. 
 
 W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni gospodarowali na 154 hektarach, a Państwowe Gospodarstwo Rolne na 589 hektarach. Z 743 hektarów ujętych w tych dwóch kategoriach prawie cztery piąte użytkował PGR. [4](https://czarne.pl/solectwo-raciniewo.html)
 
+W Raciniewie urodził się w 1950 roku Józef Sarnowski, późniejszy członek zarządu województwa pomorskiego. Studiował na Akademii Rolniczo-Technicznej w Olsztynie. Pracę zaczynał w państwowych gospodarstwach rolnych. Kierował Pomorskim Ośrodkiem Doradztwa Rolniczego w Gdańsku, a w latach 2014–2018 był wiceprzewodniczącym sejmiku województwa. Był też mistrzem Polski szkół rolniczych w tenisie stołowym. [180](https://bibliotekacyfrowa.eu/Content/82734/PDF/90612.pdf#page=4)
+
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
 
 Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi lokalne: z Biernatki przez Przygórze, do Nadziejewa i Janowca oraz z Łoży do Ostrowa. Pięć lat później została na liście jedna, z Łoży przez Raciniewo do Nadziejewa. Dlaczego skreślono pozostałe, wykaz nie wyjaśnia. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [132](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
+W 1967 roku mieszkańcy przebudowali w czynie społecznym świetlicę w Raciniewie. Powstała w niej sala telewizyjna, a na dworze płyta do tańca. „Głos Słupski” napisał o tym jesienią 1968 roku, kiedy chwalił całą gromadę Wyczechy za wspólne prace. [179](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
+
 Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Stół na dożynkach i lotka sołtysa
+
+W lipcu 1985 roku „Głos Pomorza” pisał o sołtysce z Raciniewa jako o śpiewaczce. Należała do „Pomorzanek” i była jedną z najstarszych w zespole. Zaczęło się od kilku gospodyń z Czarnego, które śpiewały wieczorami w domach. Dołączyły do nich kobiety z Raciniewa, Nadziejewa, Wyczech i Domisławia. Tak powstał siedemnastoosobowy chór. Same wyszyły spódnice, bluzki i serdaki. Do tego czasu wystąpiły 30 razy. [190](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
 5 września 1986 roku „Głos Pomorza” opisał dożynki w Bińczu. Mimo kiepskiej pogody przyszło kilkaset osób. Na placu ustawiono stoły dla kół gospodyń. Wśród sześciu wymienionych stoisk było stoisko Raciniewa. Reporter oglądał hafty, swetry, owoce i warzywa, a goście mogli spróbować ciast. Nie wiadomo, co stało na każdym ze stołów. Za to pośród sołtysów oceniających plony i wieńce reporter wymienił sołtyskę z Raciniewa. Według gazety była wówczas jedyną kobietą pełniącą tę funkcję w gminie. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 Latem 1988 roku Raciniewo wystawiło w Bińczu drużynę do turnieju dziewięciu wsi. Sołtysi rzucali lotką, a wśród konkurencji były też przeciąganie liny i piłowanie drewna. Turniej wygrało Krzemieniewo. W osobnej rywalizacji strażaków zwyciężyły Wyczechy. [96](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 W lipcu tego roku w dzienniku wojewódzkim ukazał się wykaz dróg. Do Raciniewa prowadziły między innymi droga 39 06 126 Z z Łoży i 39 06 127 Z z Wyczech. Dwie kolejne pozycje to dojazd od drogi 39 476 oraz odcinek w stronę Przygórza. To dawne oznaczenia. [95](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+W lipcu 2001 roku Raciniewo i Biernatka wystawiły wspólną drużynę na turniej wsi w Krzemieniewie. Wygrała ona rzut wałkiem. W rzucie butem wędkarskim była druga, a w wieloboju dziecięcym trzecia. Cały turniej wygrało Nadziejewo. [181](https://bibliotekacyfrowa.eu/Content/67600/74104.pdf#page=6)
+
+We wrześniu 2003 roku na gminnych dożynkach w Bińczu wieniec z Raciniewa zajął drugie miejsce, za wieńcem gospodarzy. Wieś dostała 250 złotych nagrody. Sołtys Raciniewa był jednym z dwojga starostów dożynek. [182](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
 ### Wakacje i ferie w świetlicy
 
@@ -747,9 +761,25 @@ W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprz
 
 24 maja ogłoszono przetarg wyznaczony na 12 czerwca. Cena wywoławcza za całość wynosiła 1 021 300 zł. W wydaniu z 29 czerwca wyznaczono termin 18 lipca i kwotę 729 500 zł. Co ciekawe, za każdym razem ogłaszano „trzeci” przetarg. Na podstawie tych ogłoszeń można porównać ceny i numery gruntów. Losy sprzedaży pozostają otwarte. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
+### Z Duisburga na rowerach
+
+W lutym 2003 roku rolnicy z powiatu blokowali w Rychnowach drogę krajową nr 22. Co kilkadziesiąt minut przepuszczali samochody. Protestowali przeciw polityce rolnej i niskim cenom świń. Stanisław Biełus z Raciniewa mówił, że boją się też Unii Europejskiej. „Tam się oszukuje przyrodę”, powiedział reporterowi. [183](https://bibliotekacyfrowa.eu/Content/74537/81465.pdf#page=3)
+
+Dwa miesiące później ten sam rolnik tłumaczył, dlaczego część swojej ziemi zamieni w las. Gleby piątej i szóstej klasy nie dawały mu zysku. W mokrym roku coś na nich urosło, w suchym plon nie pokrywał nawet kosztów uprawy. W całym powiecie lasy sadziło wtedy na swoich gruntach 21 rolników. [184](https://bibliotekacyfrowa.eu/Content/74546/81473.pdf#page=10)
+
+We wrześniu 2006 roku w gazecie ukazało się zdjęcie podgrzybka z lasu koło Raciniewa. Kapelusz miał ponad 30 centymetrów średnicy. Znalazł go Mariusz Pogarzeff, mistrz gminy Czarne w tenisie stołowym. [185](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=2)
+
+Latem 2007 roku Kazimierz Ruhnke i jego syn Wojciech przyjechali do Raciniewa na rowerach z Niemiec. Kazimierz wyjechał tam do pracy ponad dziesięć lat wcześniej i co roku wracał w rodzinne strony. Tym razem jechali z Duisburga 1131 kilometrów. Zajęło im to dziesięć dni. Trasa prowadziła przez góry Harz i Berlin, a nocowali w namiocie. Najdłuższy odcinek dnia miał 160 kilometrów. Zdjęcie zrobili pod tablicą z nazwą wsi. [186](https://bibliotekacyfrowa.eu/Content/82254/89378.pdf#page=4)
+
+Przez Raciniewo prowadziła w 2008 roku trasa rowerowa z Człuchowa do Czarnego. Liczyła 35 kilometrów i biegła też przez Olszanowo, Łożę i Domisław. Wśród miejsc wartych obejrzenia gazeta wymieniła kościół w Raciniewie. [192](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
+
+W grudniu 2008 roku burmistrz mówił o farmie wiatrowej w okolicach Kijna, Sierpowa, Domisławia, Biernatki i Raciniewa. Miało w niej stanąć nawet pięćdziesiąt wiatraków na gruntach rolników. Gmina liczyła na podatki i nowe drogi dojazdowe. [187](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4)
+
 ### Czego brakowało w 2010 roku
 
 W lipcu 2010 roku gmina przyjęła plan odnowy Raciniewa. Na koniec poprzedniego roku mieszkało tu 111 osób. Obręb miał 1043,61 hektara, z czego trzy czwarte zajmowały użytki rolne. We wsi nie było wtedy sklepu, kanalizacji, placu zabaw ani boiska. Brakowało też szybkiego internetu. [139](https://bip.czarne.pl/dokumenty/1688)
+
+Kanalizację już wtedy planowano. Projekt gminy obejmował Raciniewo i sześć innych wsi, od Bińcza po Krzemieniewo. Zapisano w nim 27,69 kilometra sieci do oczyszczalni w Wyczechach. Prace miały trwać od lutego 2010 do września 2011 roku i kosztować prawie 6,9 miliona złotych. [191](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9)
 
 Najważniejszą sprawą była świetlica. Według planu wymagała kapitalnego remontu, nie miała ogrzewania ani wyposażenia. Miało tu siedzibę koło gospodyń. W tajnym głosowaniu wzięło udział dziesięć osób, a dziewięć opowiedziało się za rozbudową budynku. Chciano dobudować toalety, przerobić kuchnię i założyć ogrzewanie. Koszt oceniono na 155 tysięcy złotych. [139](https://bip.czarne.pl/dokumenty/1688)
 
@@ -764,6 +794,8 @@ We wrześniu 2016 roku starostwo przyjęło zgłoszenie rozbiórki zbiornika prz
 ### Widok z góry
 
 Na zdjęciu Andrzeja Remusa dobrze widać zakręt drogi, mur i schody. Przy kościele zachowały się ślady dawnego cmentarza. Współczesny cmentarz znajduje się na sąsiedniej działce. W oddali, ponad koronami drzew, zaczynają się otwarte pola. [58](https://commons.wikimedia.org/wiki/File:Raciniewo_3.jpg) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
+
+Jesienią 2008 roku na Raciniewo patrzyła z góry załoga balonu. Przywiózł go do Czarnego Mariusz Mozol, który od dziecka chciał zobaczyć okolicę z powietrza. Balon przeleciał też nad Łożą, Zalesiem i Rzeczenicą. Wystartowano rano, we mgle. Godzina takiego lotu kosztowała około tysiąca złotych. [189](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
 
 ![Wzgórze kościelne i droga przez wieś](assets/wzgorze.webp)
 
@@ -937,6 +969,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **V 1948** — Nadleśnictwo Stara Huta przeniesione do Czarnego. [125](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up)
 
+**1950** — W Raciniewie rodzi się Józef Sarnowski, późniejszy członek zarządu województwa pomorskiego. [180](https://bibliotekacyfrowa.eu/Content/82734/PDF/90612.pdf#page=4)
+
 **1954** — Majątek PGR Stara Huta ma telefon w sieci Bińcza. [150](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
 **5 X 1954** — Raciniewo w nowej gromadzie Wyczechy. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
@@ -951,6 +985,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 XII 1966** — Trzy drogi lokalne przez wieś w urzędowym spisie. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
+**1967** — Mieszkańcy przebudowują świetlicę. Jest sala telewizyjna i płyta do tańca na dworze. [179](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
+
 **1970–1971** — Wieś liczy 266 osób. Rok później PGR użytkuje 589 hektarów. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 **31 XII 1971** — Gromada Czarne zamiast gromad Sierpowo i Wyczechy. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
@@ -958,6 +994,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 I 1973** — Gmina Czarne z sołectwem Raciniewo. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **15 VI 1979** — Inwentaryzacja parku: po pałacu zostały ślady fundamentów. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
+
+**30 VII 1985** — Gazeta opisuje zespół „Pomorzanki”. Śpiewają w nim gospodynie z Raciniewa, wśród nich sołtyska. [190](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
 **5 IX 1986** — Relacja z dożynek w Bińczu. Raciniewo ma własne stoisko. [94](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
@@ -967,9 +1005,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **V–VII 2000** — Sześć działek w ogłoszeniach pod nazwą Łoża. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
+**VII 2007** — Ojciec i syn przyjeżdżają do Raciniewa na rowerach z Duisburga, 1131 kilometrów w dziesięć dni. [186](https://bibliotekacyfrowa.eu/Content/82254/89378.pdf#page=4)
+
+**XI 2008** — Nad Raciniewem przelatuje balon. [189](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
+
 **20 VII 2010** — Plan odnowy wsi. Najpilniejsza jest świetlica. [139](https://bip.czarne.pl/dokumenty/1688)
 
 **21 XII 2010** — Rada powiększa cmentarz o dziesięć arów. [140](https://bip.czarne.pl/dokumenty/1725)
+
+**I 2010** — Gazeta pisze o napisie „1514” na częściach ołtarza w Raciniewie. [188](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
 
 **przed II 2016** — Rozbudowa świetlicy. [146](https://bip.czarne.pl/dokumenty/2813)
 
@@ -1791,6 +1835,51 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 178. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
    1903, s. 314. Kościoły w Ruthenbergu i Rittersbergu. — Odczyt ze skanu · XII 2026
+
+179. [„Głos Słupski”, Gromada z inicjatywą](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3) · PL  
+   26 IX 1968, nr 232 (4962), s. 3. Czyny społeczne w gromadzie Wyczechy, w tym świetlica w Raciniewie. — Odczyt ze skanu · XII 2026
+
+180. [„Magazyn Pomorskie”, sylwetka Józefa Sarnowskiego](https://bibliotekacyfrowa.eu/Content/82734/PDF/90612.pdf#page=4) · PL  
+   XII 2018 – I 2019, nr 4, s. 4–5. Członkowie zarządu województwa pomorskiego. Pismo samorządu województwa. — Odczyt ze skanu · XII 2026
+
+181. [„Dziennik Człuchowski”, Za rok Nadziejewo](https://bibliotekacyfrowa.eu/Content/67600/74104.pdf#page=6) · PL  
+   20 VII 2001, nr 29, s. 6. III Turniej Wsi w Krzemieniewie, wyniki konkurencji, wspólna drużyna Raciniewa i Biernatki. — Odczyt ze skanu · XII 2026
+
+182. [„Dziennik Człuchowski”, Miks turniejowo-dożynkowy](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6) · PL  
+   19 IX 2003, nr 38, s. 6. Dożynki gminne połączone z turniejem sołectw w Bińczu. — Odczyt ze skanu · XII 2026
+
+183. [„Dziennik Człuchowski”, Przeciwko polityce rolnej](https://bibliotekacyfrowa.eu/Content/74537/81465.pdf#page=3) · PL  
+   21 II 2003, nr 8, s. 3. Protest rolników w Rychnowach, wypowiedź rolnika z Raciniewa. — Odczyt ze skanu · XII 2026
+
+184. [„Dziennik Człuchowski”, Spóźnione zalesianie](https://bibliotekacyfrowa.eu/Content/74546/81473.pdf#page=10) · PL  
+   18 IV 2003, nr 16, s. 10. Zalesianie słabych gruntów w powiecie człuchowskim, wypowiedź rolnika z Raciniewa. — Odczyt ze skanu · XII 2026
+
+185. [„Dziennik Człuchowski”, Podgrzybek tenisisty](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=2) · PL  
+   22 IX 2006, nr 38, s. 2. Zdjęcie dużego podgrzybka z lasu koło Raciniewa. — Odczyt ze skanu · XII 2026
+
+186. [„Dziennik Człuchowski”, Do rodzinnej wsi wrócili na rowerach](https://bibliotekacyfrowa.eu/Content/82254/89378.pdf#page=4) · PL  
+   27 VII 2007, [nr 30], s. 4. Kazimierz i Wojciech Ruhnke przejechali z Duisburga do Raciniewa 1131 km. — Odczyt ze skanu · XII 2026
+
+187. [„Dziennik Człuchowski”, Przyjdzie z wiatrem](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4) · PL  
+   24 XII 2008, [nr 52], s. 4. Plany budowy elektrowni wiatrowych w gminach powiatu. — Odczyt ze skanu · XII 2026
+
+188. [„Dziennik Człuchowski”, Nasze parafie. Pod wezwaniem św. Rodziny](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6) · PL  
+   29 I 2010, [nr 4], s. 6. Opis parafii w Bińczu i kościoła w Raciniewie, w tym ołtarza z napisem „1514”. — Odczyt ze skanu · XII 2026
+
+189. [„Dziennik Człuchowski”, Uparł się i poleciał za swoim marzeniem](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12) · PL  
+   21 XI 2008, [nr 47], s. 12. Lot balonem nad Raciniewem, Łożą, Zalesiem i Rzeczenicą. — Odczyt ze skanu · XII 2026
+
+190. [„Głos Pomorza”, Wieczorami, po obrządku choćby chwilę pośpiewać...](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8) · PL  
+   30 VII 1985, nr 175 (10301), s. 8. Reportaż Ewy Czinke o zespole „Pomorzanki” z Czarnego, ze zdjęciem. — Odczyt ze skanu · XII 2026
+
+191. [„Dziennik Człuchowski”, Gmina Czarne realizuje projekt](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9) · PL  
+   26 III 2010, [nr 12], s. 9. Płatne ogłoszenie gminy o kanalizacji w aglomeracji Wyczechy: zakres, koszt i terminy. — Odczyt ze skanu · XII 2026
+
+192. [„Dziennik Człuchowski”, Tylko dwa koła i... całe mnóstwo przyjemności](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8) · PL  
+   18 IV 2008, [nr 16], s. 8. Trasy rowerowe w powiecie człuchowskim, z mapą. — Odczyt ze skanu · XII 2026
+
+193. [„Konitzer Tageblatt”, Pięćdziesiąt skopów na sprzedaż](https://bibliotekacyfrowa.eu/Content/84147/90115.pdf#page=4) · DE  
+   5 VII 1887, nr 153, s. 4. Ogłoszenie z Raciniewa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
