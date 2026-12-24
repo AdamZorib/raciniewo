@@ -649,7 +649,9 @@ W październiku 1939 roku do pracy na tutejszych polach skierowano dwudziestu po
 
 W inwentarzu Archiwum Państwowego w Szczecinie zachował się osobny ślad wojennych losów gruntów. Teczka z lat 1939–1941 nosi tytuł *Ankaufssache Ruthenberg, Weile-Balkan Kreis Schlochau*. W katalogu ma sygnaturę 65/73/0/23.2/6047. Opis sprawy kupna nie przesądza o jej wyniku. Nie pozwala też ustalić, w których gospodarstwach pracowali jeńcy. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-W lutym 1945 roku w okolicy trwały ciężkie walki. Według historii gminy 25 lutego wieś zajęli żołnierze radzieckiej 19. Armii 2. Frontu Białoruskiego. To jedyna podstawa tej daty, w drukach z epoki jej nie znaleźliśmy. Nie udało się dotąd ustalić indywidualnych losów jeńców skierowanych tu w 1939 roku. [4](https://czarne.pl/solectwo-raciniewo.html)
+W lutym 1945 roku w okolicy trwały ciężkie walki. Według historii gminy 25 lutego wieś zajęli żołnierze radzieckiej 19. Armii 2. Frontu Białoruskiego. W drukach z epoki tej daty nie znaleźliśmy. Nie udało się dotąd ustalić indywidualnych losów jeńców skierowanych tu w 1939 roku. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+Ten sam dzień podaje kalendarz, który w lutym 1970 roku wydrukował „Głos Słupski”. Ułożono go na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. [198](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Autorzy historii gminy mogli znać te same książki. Nie są to więc na pewno dwa niezależne świadectwa.
 
 ## 1945–2026 · Co zostało po pałacu
 
@@ -742,6 +744,8 @@ Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi loka
 W 1967 roku mieszkańcy przebudowali w czynie społecznym świetlicę w Raciniewie. Powstała w niej sala telewizyjna, a na dworze płyta do tańca. „Głos Słupski” napisał o tym jesienią 1968 roku, kiedy chwalił całą gromadę Wyczechy za wspólne prace. [179](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+
+W niedzielę 8 kwietnia 1973 roku młodzież z Raciniewa brała udział w wiosennych porządkach. W powiecie pracowało wtedy ponad trzydzieści kół młodzieży wiejskiej i klubów sportowych. [199](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522)
 
 ### Stół na dożynkach i lotka sołtysa
 
@@ -966,6 +970,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **X 1939** — Dwudziestu polskich jeńców trafia do pracy w rolnictwie. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 **25 II 1945** — Wojska radzieckie zajmują Raciniewo. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+**25 II 1945** — Zajęcie wsi według historii gminy i kalendarza z „Głosu Słupskiego”. [198](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **28 X 1946** — Poświęcenie katolickiego kościoła Matki Bożej Częstochowskiej. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
@@ -1225,7 +1231,7 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 9. Mleczarnia parowa. Gdzie dokładnie stała, do kogo należała przed Müllerem, gdzie była jego „druga mleczarnia” i co stało się z zakładem po styczniu 1925 roku? [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up) [110](https://archive.org/details/molkereizeitung341unse/page/n510/mode/1up) [113](https://archive.org/details/molkereizeitung391unse/page/n34/mode/1up)
 
-10. Jeńcy ze Stalagu II B w październiku 1939 roku i zajęcie wsi 25 lutego 1945 roku. Jedyną podstawą jest strona gminy. Potrzebne są akta obozu i dzienniki bojowe. [4](https://czarne.pl/solectwo-raciniewo.html)
+10. Jeńcy ze Stalagu II B w październiku 1939 roku i zajęcie wsi 25 lutego 1945 roku. O jeńcach pisze tylko strona gminy. Datę powtarza też kalendarz z gazety z 1970 roku [198](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236), ale nie wiadomo, skąd ją wziął. Potrzebne są akta obozu i dzienniki bojowe. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 11. Kiedy i jak zniszczono pałac? Inwentaryzacja z 1979 roku mówi o zniszczeniu po wojnie i rozbiórce, program z 2015 roku o pożarze w 1945 roku. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
@@ -1327,7 +1333,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    T. X, s. 16, prawa kolumna, Raciniewo (1). Pod numerem 2 opisano wieś w gminie Unisław. Hasło podpisane „WK”. Formę z 1437 r. podano w nawiasie. — Odczytano z dokumentu tekstowego · XII 2026
 
 4. [Urząd Miasta i Gminy Czarne, Sołectwo Raciniewo](https://czarne.pl/solectwo-raciniewo.html) · PL  
-   Na podstawie książki T. Gasztolda, W. i M. Zybajłów, Miasto i gmina Czarne. Zarys dziejów, 2001. Rolnictwo, szkoła i wojna. Jedyna podstawa wiadomości o jeńcach z października 1939 r. i o 25 lutego 1945 r. — Sprawdzono ze źródłem · XII 2026
+   Na podstawie książki T. Gasztolda, W. i M. Zybajłów, Miasto i gmina Czarne. Zarys dziejów, 2001. Rolnictwo, szkoła i wojna. Jedyna podstawa wiadomości o jeńcach z października 1939 r. Podaje też 25 lutego 1945 r. — Sprawdzono ze źródłem · XII 2026
 
 5. [Ignacy T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) · PL  
    Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 230 i 239. Dwa wpisy Rautenberg w rejestrze z 1570 r. Tekst łaciński. Jagiellońska Biblioteka Cyfrowa. Przypis wydawcy „Ruthenberg” stoi tylko na s. 239, na s. 230 utożsamienie wynika z indeksu. — Sprawdzono na obrazie strony · XII 2026
@@ -1907,6 +1913,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 197. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
+
+198. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Raciniewo pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+199. [„Głos Słupski”, o niedzieli czynów młodzieży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522) · PL  
+   11 IV 1973, nr 101, s. 4. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
