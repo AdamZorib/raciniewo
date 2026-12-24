@@ -129,7 +129,13 @@ Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że p
 
 Znamy też zmianę pastora z 1847 roku. Stary pastor Agricola przeszedł na emeryturę. W styczniu dziennik urzędowy podał, że zastąpi go Julius Rudolph Alexander Kleckl, dotąd rektor szkoły w Hammersteinie. Miał objąć Elsenau, Rittersberg, Ruthenberg, Pogdanzig i Gotzkau. Pół roku później ten sam dziennik ogłosił jednak innego następcę. Był nim kandydat George Friedrich Wilhelm Born, powołany przez patronat. Dlaczego Kleckl nie został, nie wiemy. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
 
+Born służył tu aż do emerytury w grudniu 1875 roku. Po nim pastorem był do 1882 roku Hermann Theodor Krumheuer, a od 1884 roku Ernst Oskar Dieckmann, zmarły w październiku 1911 roku. Rok później przyszedł Friedrich Ferdinand Otto Krickau. Siedzibą parafii było Olszanowo. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
+
 Harnoch opisał też sam budynek. Kościół w Ruthenbergu, zbudowany w 1680 roku, jest u niego równie mały jak ten w Olszanowie, „tylko jeszcze skromniejszy i ciemniejszy”. Wieża miała dwa dzwony. Wszystkie kościoły parafii pozostawały pod patronatem dworów, a nabożeństwa odprawiano na zmianę co dwa tygodnie. Cała parafia składała się z pięciu gmin: Olszanowa, Raciniewa, Gockowa, Grodziska i Bińcza. Autor nazwał je małymi, biednymi i odległymi od siebie. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+Dwa dzwony, o których pisał, były najpewniej nowe. W 1888 roku odlał je w Gdańsku Jean Collier. Większy ważył 114 kilogramów. W 1917 roku oddano go na potrzeby wojny. Mniejszy pękł, ale jeszcze w 1942 roku był na wieży. [205](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
+
+Na Zielone Świątki 1924 roku odlano w Bochum dwa dzwony ze stali. Większy ważył 590 kilogramów, mniejszy 341. Kosztowały 1595 marek i złożyli się na nie parafianie. Kościelny dzwonił ręcznie, wieczorem przed niedzielą i świętem. W dniu nabożeństwa jeden dzwon odzywał się, gdy przyjeżdżał pastor. Oba biły dopiero na początek. [205](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
 ![Pięć gmin jednej parafii, 1890](assets/harnoch.webp)
 
@@ -681,6 +687,8 @@ Poszukiwania rodziny można zacząć od zespołu **27/804/0**. W dziale gospodar
 
 **28 października 1946 roku** dawną świątynię ewangelicką poświęcono jako kościół katolicki pod wezwaniem Matki Bożej Częstochowskiej. Dziś należy do parafii Świętej Rodziny w Bińczu. Parafię w Bińczu erygowano 25 stycznia 1974 roku. W 1959 roku kościół należał do parafii w Czarnem. Czy należał do niej od początku, nie wiemy. W lutym 1959 roku kościół wpisano do rejestru zabytków. Ogłoszenie w dzienniku urzędowym podaje orzeczenie nr 173 z 23 lutego. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) Na karcie ewidencyjnej z 1993 roku wpisano najpierw numer A-114 i dzień 24 lutego, potem skreślono je i dopisano ołówkiem A-104 z 25 lutego. Dziś obowiązuje numer A-104. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej)
 
+Rok przed poświęceniem kościół stał opuszczony. Tak zapisał go starosta człuchowski w wykazie z 31 października 1945 roku. Wymienił też dwa dzwony i cmentarz. W 1959 roku konserwator zanotował zmurszałą podwalinę, czyli dolną belkę ściany, i niewielkie zniszczenia. Cztery lata później stan był dobry. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
+
 Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
 
 ### Co zamówić w czytelni w Słupsku
@@ -966,6 +974,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1915–1919** — Na listach strat 29 wpisów z Ruthenbergiem, w tym czterech zmarłych. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **18 I 1921** — Müller z Raciniewa zastępcą przewodniczącego związku mleczarzy założonego w Pile. [111](https://archive.org/details/molkereizeitung351unse/page/n153/mode/1up)
+
+**VI 1924** — Parafianie kupują dwa stalowe dzwony z Bochum. [205](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
 **16 VI 1925** — Spis ludności opublikowany w układzie gmin z 1930 roku. [42](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -1950,6 +1960,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 204. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+205. [F. Mertinat, Die Glocken der evangelischen Kirchen in der Grenzmark](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) · DE  
+   „Grenzmärkische Heimatblätter” 18 (1942), s. 162, hasło Ruthenberg. Wagi, lata i napisy dzwonów, koszt i zwyczaj dzwonienia. — Odczyt ze skanu · XII 2026
+
+206. [Łukasz Sikorra, Raciniewo, kościół (dawniej ewangelicki)](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html) · PL  
+   Atlas dziedzictwa, poewangelicku.pl. Pastorzy z Olszanowa według księgi pastorów, wykaz starosty z 31 X 1945 r. i zapiski z karty zabytku z lat 1959–1963. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

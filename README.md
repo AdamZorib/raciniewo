@@ -10,7 +10,7 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Rac
 
 ## Zawartość wydania
 
-- Sześć części kroniki, 64 pozycje w czytelni, 204 wpisów bibliografii (stan z 22 grudnia 2026 roku, po dodaniu mleczarni, pogrzebów Przywickich i wzmianki o Blücherze). Źródła 1–91 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Osiem nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
+- Sześć części kroniki, 64 pozycje w czytelni, 206 wpisów bibliografii (stan z 22 grudnia 2026 roku, po dodaniu mleczarni, pogrzebów Przywickich i wzmianki o Blücherze). Źródła 1–91 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Osiem nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
 - Opowieść liczy 16 rozdziałów, prolog i epilog, około 6000 słów. Przy tempie 200 słów na minutę daje to około 30 minut cichej lektury. Wersja tekstowa, bez nagrania.
 - Dwie mapy. Przy schemacie okolicy jest fragment dawnego arkusza z czterema punktami. W czytelni można powiększyć go bez oznaczeń. Działa wyszukiwanie w kronice pod Ctrl+K lub Cmd+K, osobno w źródłach po numerze, fragmencie opisu albo roku.
 - W źródłach 1, 26, 42 i 85 odczytano pełne karty. Źródła 50, 52, 53, 93 oraz 103–105 potwierdzają zakres i sygnatury akt. Nie udostępniają treści wymienionych teczek. Wspomnienie Eriki Janke z pozycji 48 zachowano i rozszerzono jego kontekst.
