@@ -1247,6 +1247,8 @@ Niektóre pytania udało się rozstrzygnąć częściowo. Obok pozostałych poda
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#raciniewo)
+
 ### Raciniewo (Ruthenberg)
 
 Tutejszy kościół ryglowy pochodzi z 1680 roku. Naprzeciw kościelnego wzgórza stała brama, od której szpaler świerków prowadził do pałacu. [9](https://zabytek.pl/pl/obiekty/raciniewo-kosciol-fil-pw-matki-bozej-czestochowskiej) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
