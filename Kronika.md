@@ -296,6 +296,8 @@ Pozycja 3369. „Fil. v. Elsenau” to filia Olszanowa, liczba 60 oznacza mieszk
 
 Około 1870 roku Raciniewo dzierżawił W. Reschenberg. Jego nazwisko stoi na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku, przy kwocie 200 talarów. Czy zapłacił, nie wiemy. [158](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
+Wieś z tych lat pokazuje mapa sztabowa, do której teren mierzono w 1874 roku. Po jednej stronie krótkiej ulicy stoi dwór z podwórzem, po drugiej zagrody. Las, który około 1800 roku zaczynał się zaraz za wsią, w dużej części już zniknął. Przy najwyższym wzgórzu wydrukowano wysokość 203 metry. Kościoła mapa nie zaznacza, choć stał od 1680 roku. [204](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#raciniewo).
+
 W październiku 1872 roku na łamach *Danziger Zeitung* ukazało się ogłoszenie podpisane w Bińczu przez panią von Zitzewitz z domu von Brunn. Zamierzała wydzierżawić Ruthenberg i Neuberg, najpewniej dzisiejsze Przygórze, na dwanaście lat, od 25 marca następnego roku. Chętni mogli przejąć oba majątki razem albo każdy z osobna. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
 
 Przy Raciniewie wyliczyła około dwóch tysięcy mórg ziemi, 66 mórg łąk i dobre zabudowania gospodarcze. Zostawiła przyszłemu dzierżawcy jeszcze jedną możliwość. Jeśli zechce, właścicielka wybuduje gorzelnię. Z samej oferty nie wiadomo, czy któryś z dzierżawców o nią poprosił. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
@@ -918,6 +920,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1874–1878** — Nowy okręg urzędowy i zmiany granic gruntów. [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4) [23](https://pbc.gda.pl/Content/74386/Nr_39.pdf#page=3)
 
 **1 X 1874** — Wieś i dwór przydzielone do nowego urzędu stanu cywilnego w Łoży. [197](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**1874** — Wieś na mapie sztabowej. Las za wsią jest już w dużej części wycięty. [204](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **14 VII 1875** — Pani von Zitzewitz wystawia na sprzedaż Ruthenberg i Neuberg. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576)
 
@@ -1943,6 +1947,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 203. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+204. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
