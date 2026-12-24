@@ -629,7 +629,7 @@ Fragment mapy w skali 1∶25 000, wydanie uzupełnione w 1935 roku. U góry Loos
 
 ### Nocleg dla wędrowców
 
-Kalendarz powiatu wałeckiego na 1930 rok drukuje listę schronisk młodzieżowych w prowincji. W powiecie człuchowskim było ich sześć: w Białym Borze, [Lędyczku](https://adamzorib.github.io/ledyczek/), Przechlewie, Człuchowie, Trzmielewie (Stremlau) i **Raciniewie**. W którym budynku nocowała młodzież i jak długo schronisko działało, na razie nie wiemy. [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
+Kalendarz powiatu wałeckiego na 1930 rok drukuje listę schronisk młodzieżowych w prowincji. W powiecie człuchowskim było ich sześć: w Białym Borze, [Lędyczku](https://adamzorib.github.io/ledyczek/), [Przechlewie](https://adamzorib.github.io/przechlewo/), Człuchowie, Trzmielewie (Stremlau) i **Raciniewie**. W którym budynku nocowała młodzież i jak długo schronisko działało, na razie nie wiemy. [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
 
 ### Dwie młode kobiety z Przygórza
 
@@ -791,7 +791,7 @@ W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprz
 
 ### Z Duisburga na rowerach
 
-W lutym 2003 roku rolnicy z powiatu blokowali w Rychnowach drogę krajową nr 22. Co kilkadziesiąt minut przepuszczali samochody. Protestowali przeciw polityce rolnej i niskim cenom świń. Stanisław Biełus z Raciniewa mówił, że boją się też Unii Europejskiej. „Tam się oszukuje przyrodę”, powiedział reporterowi. [183](https://bibliotekacyfrowa.eu/Content/74537/81465.pdf#page=3)
+W lutym 2003 roku rolnicy z powiatu blokowali w [Rychnowach](https://adamzorib.github.io/rychnowy/) drogę krajową nr 22. Co kilkadziesiąt minut przepuszczali samochody. Protestowali przeciw polityce rolnej i niskim cenom świń. Stanisław Biełus z Raciniewa mówił, że boją się też Unii Europejskiej. „Tam się oszukuje przyrodę”, powiedział reporterowi. [183](https://bibliotekacyfrowa.eu/Content/74537/81465.pdf#page=3)
 
 Dwa miesiące później ten sam rolnik tłumaczył, dlaczego część swojej ziemi zamieni w las. Gleby piątej i szóstej klasy nie dawały mu zysku. W mokrym roku coś na nich urosło, w suchym plon nie pokrywał nawet kosztów uprawy. W całym powiecie lasy sadziło wtedy na swoich gruntach 21 rolników. [184](https://bibliotekacyfrowa.eu/Content/74546/81473.pdf#page=10)
 
