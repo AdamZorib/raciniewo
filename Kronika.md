@@ -905,6 +905,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1874–1878** — Nowy okręg urzędowy i zmiany granic gruntów. [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [21](https://pbc.gda.pl/Content/74814/Nr_31.pdf#page=4) [23](https://pbc.gda.pl/Content/74386/Nr_39.pdf#page=3)
 
+**1 X 1874** — Wieś i dwór przydzielone do nowego urzędu stanu cywilnego w Łoży. [197](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
 **14 VII 1875** — Pani von Zitzewitz wystawia na sprzedaż Ruthenberg i Neuberg. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576)
 
 **10 X 1877** — Droga do Domisławia na liście niestrzeżonych przejazdów kolejowych. [120](https://archive.org/details/pbc.gda.pl.Nr_41_75184/page/n4/mode/1up)
@@ -1192,6 +1194,8 @@ W wykazie gmin wydanym w 1930 roku dla ewangelików podano **Elsenau** (Olszanow
 W spisach z 1858 i 1910 roku jako parafia ewangelicka figuruje sam **Ruthenberg**, a w 1910 roku jako katolicka **Hansfelde** (Nadziejewo). Wzmianek warto więc szukać pod wszystkimi tymi nazwami. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 W księgach cywilnych szukaj pod **Standesamt Loosen, Kreis Schlochau**. To dzisiejsza Łoża. W Skanotece dla tego urzędu są cztery jednostki: zgony z 1876 roku, małżeństwa i zgony z 1939 roku oraz urodzenia z lat 1903–1905. Nie wszystkie zachowane roczniki są widoczne online. [63](https://agoff.de/?p=94682) [64](https://metryki.genealodzy.pl/id5347) [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
+
+Akta zaczynają się 1 października 1874 roku. Wtedy ruszył urząd stanu cywilnego. Wieś i dwór w Raciniewie przydzielono do Łoży od pierwszego dnia. Księgi prowadził jednak Rieck, właściciel dóbr w Wyczechach. [197](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) O wcześniejszych latach mówią tylko księgi kościelne.
 
 Sprawdź też wykaz Westpreussen.de. Przy oddziale archiwum w Słupsku wymienia on urodzenia z lat 1903–1905. Zapisuj razem z nazwiskiem nazwę osady, rok, numer aktu i urząd. Samo określenie Ruthenberg może odnosić się zarówno do gminy, jak i do dóbr. [62](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1900,6 +1904,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 196. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. — Odczyt ze skanu · XII 2026
+
+197. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
