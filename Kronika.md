@@ -739,6 +739,10 @@ W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni
 
 Te same 743 hektary podaje rocznik statystyczny powiatu, tyle że dla 1970 roku. Mówi też, jaka to była ziemia. Najsłabszą, klasy V i VI, miało 426 hektarów, więcej niż połowa. Lepszej, klasy III, było w całej wsi siedem hektarów. Dwa z nich uprawiali rolnicy. [196](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W sąsiednich Wyczechach takiej ziemi było 357 hektarów.
 
+Podwórze gospodarstwa widać na mapie ze stanem na 1986 rok. Obok dawnego parku stały dwie wielkie hale. Dziś jest tam zielone pole. [202](https://www.geoportal.gov.pl/pl/dane/mapy/) [Zobacz oba widoki obok siebie](https://adamzorib.github.io/czarne/rok-1986.html#raciniewo).
+
+Wodę PGR miał ze studni wywierconej w 1959 roku. Jest głęboka na 102 metry, a woda stoi w niej 28 metrów pod ziemią. Te same liczby, 28 i 102, wydrukowano przy studni na mapie z 1986 roku. [203](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
+
 W Raciniewie urodził się w 1950 roku Józef Sarnowski, późniejszy członek zarządu województwa pomorskiego. Studiował na Akademii Rolniczo-Technicznej w Olsztynie. Pracę zaczynał w państwowych gospodarstwach rolnych. Kierował Pomorskim Ośrodkiem Doradztwa Rolniczego w Gdańsku, a w latach 2014–2018 był wiceprzewodniczącym sejmiku województwa. Był też mistrzem Polski szkół rolniczych w tenisie stołowym. [180](https://bibliotekacyfrowa.eu/Content/82734/PDF/90612.pdf#page=4)
 
 W dziewiętnastowiecznej tabeli Jacobsona także widzieliśmy dwie wielkości wpisane jedna pod drugą. Dzieli je od powojennego rachunku stulecie zmian własności i granic. Żeby prześledzić drogę konkretnego pola od folwarku do gospodarstwa państwowego lub prywatnego, potrzebne byłyby numery działek z kolejnych planów gruntowych. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [20](https://www.territorial.de/pommern/schlocha/loosen.htm) [4](https://czarne.pl/solectwo-raciniewo.html)
@@ -1000,6 +1004,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **II 1959** — Wpis kościoła do rejestru zabytków. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html)
 
 **26 V 1959** — Dziennik urzędowy pisze o kościele „wzniesionym w ciągu jednej nocy”. [130](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up)
+
+**1959** — Studnia PGR, głęboka na 102 metry. [203](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 **1 I 1960** — Metryki z gromady Wyczechy, w tym z Raciniewa, prowadzi urząd w Czarnem. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
@@ -1931,6 +1937,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 201. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+202. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Bińcze](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+203. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
