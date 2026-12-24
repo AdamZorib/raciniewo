@@ -278,7 +278,7 @@ Jeden wiersz, oznaczony numerem 272, opisuje zarazem dobra rycerskie i wieś. Pr
 
 Górna część pochodzi ze strony 142, dolna ze 143. Aby śledzić ten sam wiersz, trzeba przenieść wzrok z prawego końca jednej strony na lewy skraj drugiej. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
-W tych domach mieszkało 214 osób. Dla 204 ewangelików parafią było Olszanowo, dla dziesięciorga katolików Czarne. W rubryce związku szkolnego zapisano Łożę. Do jej dokumentacji warto zajrzeć, szukając informacji o nauce tutejszych dzieci w połowie XIX wieku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
+W tych domach mieszkało 214 osób. Dla 204 ewangelików parafią było Olszanowo, dla dziesięciorga katolików Czarne. W rubryce związku szkolnego zapisano Łożę. Do jej dokumentacji warto zajrzeć, szukając informacji o nauce tutejszych dzieci w połowie XIX wieku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) W grudniu 1867 roku spis naliczył 215 osób, a cztery lata później 218. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 Do dóbr należał też folwark Grünhof, zapisany osobno pod numerem 103. Stał tam jeden budynek, a mieszkały w nim 23 osoby, wszystkie wyznania ewangelickiego. Czy wliczono je do 214, książka nie mówi. Łatwo tu o pomyłkę, bo własny Grünhof, pod numerem 102, miała także Łoża. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
@@ -1085,7 +1085,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1823 | 60 | Słownik Mützella i Kruga, najpewniej sam majątek. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) |
 | 1847 | 154 | Leksykon Huhna, rok wydania tomu. Majątek z kościołem, 18 domów. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up) |
 | 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) |
-| 1868 | 214 | Wieś i majątek, według podręcznika wydanego w tym roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
+| przed 1867 | 214 | Wieś i majątek. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
+| 1867 | 215 | Wieś 46, majątek 169. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 218 | 21 domów. Wieś 46, majątek 172, w tym 48 w folwarku Grünhof. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 262 | Gmina wiejska 16, obszar dworski 246. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) |
 | 1895 | 389 | Gmina wiejska 34, obszar dworski 355. W tym 230 osób w dzisiejszej Biernatce. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 583 | Gmina wiejska 366, obszar dworski 217. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
@@ -1283,7 +1285,7 @@ W 1910 roku w dwóch jednostkach o nazwie Ruthenberg ujęto także mieszkańców
 
 ### Łoża (Loosen)
 
-Tutaj mieścił się urząd stanu cywilnego dla Raciniewa. W 1868 roku Łoża widniała też jako siedziba związku szkolnego, a w 1914 roku jako centrala telefoniczna. Więcej w Kronice Łoży. [63](https://agoff.de/?p=94682) [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [91](https://adamzorib.github.io/loza/)
+Tutaj mieścił się urząd stanu cywilnego dla Raciniewa. W książce z 1868 roku Łoża widnieje też jako siedziba związku szkolnego, a w 1914 roku jako centrala telefoniczna. Więcej w Kronice Łoży. [63](https://agoff.de/?p=94682) [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [91](https://adamzorib.github.io/loza/)
 
 ### Bińcze (Bärenwalde)
 
@@ -1968,6 +1970,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 206. [Łukasz Sikorra, Raciniewo, kościół (dawniej ewangelicki)](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html) · PL  
    Atlas dziedzictwa, poewangelicku.pl. Pastorzy z Olszanowa według księgi pastorów, wykaz starosty z 31 X 1945 r. i zapiski z karty zabytku z lat 1959–1963. — Odczyt ze skanu · XII 2026
+
+207. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 486–487, nr 77, i s. 490–491, nr 166 „Ruthenberg”: wieś 46 osób, majątek 172, razem 21 domów; w 1867 roku 46 i 169 osób. Wieś stoi na obrazie 500. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
