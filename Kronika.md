@@ -10,6 +10,8 @@ Herman i Nitze von Butzkendorff mieli kłopot. Od ojca odziedziczyli ziemię w R
 
 Wielki mistrz zakonu krzyżackiego Konrad von Jungingen przychylił się do prośby braci. Kazał zapisać, co im się należało, a przy okazji opowiedział, jak ziemia trafiła do rodziny. Ich ojciec, w dokumencie *Lorencz Butzken*, otrzymał ją jeszcze od Winricha von Kniprode. Nadanie obejmowało 42 włóki w granicach komturstwa człuchowskiego, czyli okręgu zarządzanego z zamku w Człuchowie. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
 
+Człuchów rządził tą ziemią od niedawna. Jeszcze w końcu XIII wieku główny gród okolicy stał w Szczytnie, a kasztelan zarządzał nim w imieniu pomorskiego księcia. Zakon odkupił prawa do kasztelanii w 1312 roku i przeniósł jej siedzibę do Człuchowa. [200](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ![Bracia proszą o drugi dokument](assets/przywilej.webp)
 
 Początek przywileju nr 155 w wydaniu Paula Panskego. Nad tekstem wydawca umieścił słowo „Undatiert” — bez daty. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -1921,6 +1923,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 199. [„Głos Słupski”, o niedzieli czynów młodzieży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522) · PL  
    11 IV 1973, nr 101, s. 4. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+200. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
