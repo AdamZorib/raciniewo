@@ -129,7 +129,7 @@ Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że p
 
 Znamy też zmianę pastora z 1847 roku. Stary pastor Agricola przeszedł na emeryturę. W styczniu dziennik urzędowy podał, że zastąpi go Julius Rudolph Alexander Kleckl, dotąd rektor szkoły w Hammersteinie. Miał objąć Elsenau, Rittersberg, Ruthenberg, Pogdanzig i Gotzkau. Pół roku później ten sam dziennik ogłosił jednak innego następcę. Był nim kandydat George Friedrich Wilhelm Born, powołany przez patronat. Dlaczego Kleckl nie został, nie wiemy. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
 
-Born służył tu aż do emerytury w grudniu 1875 roku. Po nim pastorem był do 1882 roku Hermann Theodor Krumheuer, a od 1884 roku Ernst Oskar Dieckmann, zmarły w październiku 1911 roku. Rok później przyszedł Friedrich Ferdinand Otto Krickau. Siedzibą parafii było Olszanowo. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
+Born służył tu aż do emerytury w grudniu 1875 roku. Po nim pastorem był do 1882 roku Hermann Theodor Krumheuer, a od 1884 roku Ernst Oskar Dieckmann, zmarły w październiku 1911 roku. Rok później przyszedł Friedrich Ferdinand Otto Krickau. Siedzibą parafii było Olszanowo. Almanach z 1913 roku podaje, że do kościoła w Raciniewie, razem z Wyczechami i Łożą, należało 790 ewangelików. Z samego Raciniewa było ich 270. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
 
 Harnoch opisał też sam budynek. Kościół w Ruthenbergu, zbudowany w 1680 roku, jest u niego równie mały jak ten w Olszanowie, „tylko jeszcze skromniejszy i ciemniejszy”. Wieża miała dwa dzwony. Wszystkie kościoły parafii pozostawały pod patronatem dworów, a nabożeństwa odprawiano na zmianę co dwa tygodnie. Cała parafia składała się z pięciu gmin: Olszanowa, Raciniewa, Gockowa, Grodziska i Bińcza. Autor nazwał je małymi, biednymi i odległymi od siebie. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -689,7 +689,7 @@ Poszukiwania rodziny można zacząć od zespołu **27/804/0**. W dziale gospodar
 
 Rok przed poświęceniem kościół stał opuszczony. Tak zapisał go starosta człuchowski w wykazie z 31 października 1945 roku. Wymienił też dwa dzwony i cmentarz. W 1959 roku konserwator zanotował zmurszałą podwalinę, czyli dolną belkę ściany, i niewielkie zniszczenia. Cztery lata później stan był dobry. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
 
-Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
+Cmentarz przy kościele ma własną kartę ewidencyjną z 30 września 1992 roku. Zajmuje 0,62 ha. Rosły na nim wtedy dwie stare lipy, o obwodach 440 i 390 centymetrów, dziesięć klonów i dwa dęby. Z dawnych grobów zostało pięć mogił z drugiej połowy XIX wieku. Kartę cmentarza na Przygórzu sporządzono rok później; ten ma 0,10 ha. [88](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki,-ob-693374)
 
 ### Co zamówić w czytelni w Słupsku
 
