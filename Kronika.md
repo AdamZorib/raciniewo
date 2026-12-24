@@ -693,6 +693,8 @@ Wiersz 58 wykazu ze „Szczecińskiego Dziennika Wojewódzkiego”. W środkowej
 
 Cztery miesiące później nazwę powtórzył *Monitor Polski*. W numerze z 22 sierpnia 1947 roku, w rozporządzeniu z 1 lipca, obok siebie stoją Raciniewo, końcówka dopełniacza „-wa”, przymiotnik „raciniewski”, powiat człuchowski i dawne Ruthenberg. W wojewódzkim wykazie z kwietnia są też sąsiedzi: Przygórze za Neubergen i Trzcinne za Bärenhütte. Tę drugą nazwę rok później zastąpiła Stara Huta. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11) [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
+Wcześniej Polacy tylko spolszczali niemiecką pisownię. W skorowidzu do polskiej mapy wojskowej z 1920 roku wieś nazywa się Rutemberg. [195](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Po wojnie do tej formy nie wrócono.
+
 ![Ruthenberg otrzymuje urzędową polską nazwę](assets/nazwa.webp)
 
 Nagłówek i wiersz z prawej kolumny wykazu. Nazwa powiatu pozwala odróżnić tę wieś od Raciniewa w ziemi chełmińskiej. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=11)
@@ -728,6 +730,8 @@ Uchwała z 9 grudnia 1972 roku. Raciniewo stoi między Nadziejewem a Sierpowem. 
 ### Pięćset osiemdziesiąt dziewięć hektarów PGR
 
 W 1970 roku wieś liczyła 266 mieszkańców. Rok później rolnicy indywidualni gospodarowali na 154 hektarach, a Państwowe Gospodarstwo Rolne na 589 hektarach. Z 743 hektarów ujętych w tych dwóch kategoriach prawie cztery piąte użytkował PGR. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+Te same 743 hektary podaje rocznik statystyczny powiatu, tyle że dla 1970 roku. Mówi też, jaka to była ziemia. Najsłabszą, klasy V i VI, miało 426 hektarów, więcej niż połowa. Lepszej, klasy III, było w całej wsi siedem hektarów. Dwa z nich uprawiali rolnicy. [196](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W sąsiednich Wyczechach takiej ziemi było 357 hektarów.
 
 W Raciniewie urodził się w 1950 roku Józef Sarnowski, późniejszy członek zarządu województwa pomorskiego. Studiował na Akademii Rolniczo-Technicznej w Olsztynie. Pracę zaczynał w państwowych gospodarstwach rolnych. Kierował Pomorskim Ośrodkiem Doradztwa Rolniczego w Gdańsku, a w latach 2014–2018 był wiceprzewodniczącym sejmiku województwa. Był też mistrzem Polski szkół rolniczych w tenisie stołowym. [180](https://bibliotekacyfrowa.eu/Content/82734/PDF/90612.pdf#page=4)
 
@@ -992,6 +996,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1967** — Mieszkańcy przebudowują świetlicę. Jest sala telewizyjna i płyta do tańca na dworze. [179](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
 
 **1970–1971** — Wieś liczy 266 osób. Rok później PGR użytkuje 589 hektarów. [4](https://czarne.pl/solectwo-raciniewo.html)
+
+**1970** — Raciniewo ma 743 hektary ziemi ornej. Ponad połowa to klasy V i VI. [196](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **31 XII 1971** — Gromada Czarne zamiast gromad Sierpowo i Wyczechy. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -1888,6 +1894,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 194. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
    Berlin 1898, powiat Schlochau. Gmina nr 70 na s. 158–159, obszar dworski nr 131 na s. 162–163 i przypis z nazwami osad. — Odczyt ze skanu · XII 2026
+
+195. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 158. Ruthenberg: „Rutemberg, Ruthenberg”. — Odczyt ze skanu · XII 2026
+
+196. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
