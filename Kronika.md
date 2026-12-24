@@ -216,6 +216,8 @@ W kolumnie „Feuerstellen” widnieje liczba 15. To jednostki używane do opisu
 
 Na innej stronie tej samej książki Goldbeck opisał zależność miejscowego kościoła od Olszanowa. Pod jednym kościołem parafialnym wymienił dwie filie, Rutenberg i Rittersberg, dzisiejsze Grodzisko. Jeśli w jednej księdze metrykalnej kończy się ślad rodziny, warto zajrzeć także do zapisów całej parafii. [16](https://archive.org/details/10000859bsb/page/n92/mode/1up) [17](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=625)
 
+Wieś z tamtych lat pokazuje mapa Schroettera, zmierzona w terenie między 1796 a 1802 rokiem. Raciniewo to jedna krótka ulica z dworem od północnego zachodu i kościołem od wschodu. Zaraz za wsią zaczynał się las. Na jego skraju, w miejscu podpisanym *Kleehoff*, mieszkał najpewniej podleśniczy. Osobno zaznaczono folwark *Grünhoff*. [201](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Zobacz mapę nałożoną na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#raciniewo).
+
 ![Parafia w Olszanowie i jej filie](assets/filia.webp)
 
 Fragment głównej części topografii Goldbecka. Osobną numerację stron ma dołączony do niej wykaz miejscowości. [16](https://archive.org/details/10000859bsb/page/n92/mode/1up)
@@ -1926,6 +1928,9 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 200. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+201. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
