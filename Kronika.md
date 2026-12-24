@@ -651,7 +651,7 @@ Spis telefoniczny z 1942 roku. Nazwiska ułożono alfabetycznie, dlatego kolejne
 
 ### Październik 1939 roku
 
-W październiku 1939 roku do pracy na tutejszych polach skierowano dwudziestu polskich jeńców z obozu Stalag II B Hammerstein w Czarnem. W kolejnych latach w Raciniewie pracowali przymusowo ludzie różnych narodowości. Gminny opis podaje liczebność pierwszego komanda, lecz nie wymienia jego członków z nazwiska. Innego źródła tej wiadomości nie znaleźliśmy. [4](https://czarne.pl/solectwo-raciniewo.html)
+W październiku 1939 roku do pracy na tutejszych polach skierowano dwudziestu polskich jeńców z obozu Stalag II B Hammerstein w Czarnem. W kolejnych latach w Raciniewie pracowali przymusowo ludzie różnych narodowości. Gminny opis podaje liczebność pierwszego komanda, lecz nie wymienia jego członków z nazwiska. Innego źródła tej wiadomości nie znaleźliśmy. [4](https://czarne.pl/solectwo-raciniewo.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
 W inwentarzu Archiwum Państwowego w Szczecinie zachował się osobny ślad wojennych losów gruntów. Teczka z lat 1939–1941 nosi tytuł *Ankaufssache Ruthenberg, Weile-Balkan Kreis Schlochau*. W katalogu ma sygnaturę 65/73/0/23.2/6047. Opis sprawy kupna nie przesądza o jej wyniku. Nie pozwala też ustalić, w których gospodarstwach pracowali jeńcy. [50](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
