@@ -1051,11 +1051,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XI 2008** — Nad Raciniewem przelatuje balon. [189](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
 
+**I 2010** — Gazeta pisze o napisie „1514” na częściach ołtarza w Raciniewie. [188](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
+
 **20 VII 2010** — Plan odnowy wsi. Najpilniejsza jest świetlica. [139](https://bip.czarne.pl/dokumenty/1688)
 
 **21 XII 2010** — Rada powiększa cmentarz o dziesięć arów. [140](https://bip.czarne.pl/dokumenty/1725)
-
-**I 2010** — Gazeta pisze o napisie „1514” na częściach ołtarza w Raciniewie. [188](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
 
 **przed II 2016** — Rozbudowa świetlicy. [146](https://bip.czarne.pl/dokumenty/2813)
 
