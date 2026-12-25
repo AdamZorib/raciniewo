@@ -629,7 +629,7 @@ Fragment mapy w skali 1∶25 000, wydanie uzupełnione w 1935 roku. U góry Loos
 
 ### Nocleg dla wędrowców
 
-Kalendarz powiatu wałeckiego na 1930 rok drukuje listę schronisk młodzieżowych w prowincji. W powiecie człuchowskim było ich sześć: w Białym Borze, [Lędyczku](https://adamzorib.github.io/ledyczek/), [Przechlewie](https://adamzorib.github.io/przechlewo/), Człuchowie, Trzmielewie (Stremlau) i **Raciniewie**. W którym budynku nocowała młodzież i jak długo schronisko działało, na razie nie wiemy. [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
+Kalendarz powiatu wałeckiego na 1930 rok drukuje listę schronisk młodzieżowych w prowincji. W powiecie człuchowskim było ich sześć: w [Białym Borze](https://adamzorib.github.io/bialy-bor/), [Lędyczku](https://adamzorib.github.io/ledyczek/), [Przechlewie](https://adamzorib.github.io/przechlewo/), Człuchowie, Trzmielewie (Stremlau) i **Raciniewie**. W którym budynku nocowała młodzież i jak długo schronisko działało, na razie nie wiemy. [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n59/mode/1up)
 
 ### Dwie młode kobiety z Przygórza
 
