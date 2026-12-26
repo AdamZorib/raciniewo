@@ -254,9 +254,21 @@ Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przes
 
 Na początku 1807 roku walczono też w samym Raciniewie. Pruski oddział Schilla wysyłał z Pomorza małe patrole przeciw polskim powstańcom, sojusznikom Napoleona. Podoficer Griese dowiedział się, że za Czarnem stoi ich pięćdziesięciu, a dwaj oficerowie są w Raciniewie. Przyjechał tu około północy z sześcioma ludźmi. Czterech wartowników przed dworem wziął do niewoli i z dwoma jeźdźcami wszedł do otwartego domu. Z pokoju padły strzały z pistoletów. Prusacy zabili szablami jednego oficera i jego teścia, drugi oficer uciekł. Griese nie pozwolił splądrować dworu i w gęstej śnieżycy wymknął się pościgowi. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) [161](https://www.digitale-sammlungen.de/de/view/bsb11574562?page=181)
 
-Nazwisk zabitych nie znamy. Czy teść oficera był właścicielem Raciniewa, źródło nie mówi. Dokładnej daty też nie ma. 7 lutego 1807 roku Griese przyjechał ze swoimi huzarami do Białogardu, więc było to później, najpewniej jeszcze w lutym. Opisał to pruski oficer Eduard von Höpfner ponad czterdzieści lat później, z pruskiego punktu widzenia. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
+Nazwisk zabitych źródło nie podaje. Nie mówi też, czy teść oficera był właścicielem Raciniewa. Dokładnej daty też nie ma. 7 lutego 1807 roku Griese przyjechał ze swoimi huzarami do Białogardu, więc było to później, najpewniej jeszcze w lutym. Opisał to pruski oficer Eduard von Höpfner ponad czterdzieści lat później, z pruskiego punktu widzenia. [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
 
 Polskie pospolite ruszenie rzeczywiście stało wtedy w pobliżu. Od 29 stycznia do 3 lutego 1807 roku w Czarnem był z nim generał Jan Łubieński. O tamtych dniach opowiada [rozdział o Czarnem w zimie 1807 roku](https://adamzorib.github.io/czarne/miasto/#piki1807).
+
+### Szewc pokazuje drogę, 1807
+
+O tym samym napadzie opowiedział też Griese. Jego wspomnienie wydrukowała gazeta z Chemnitz, miasta w Saksonii, w maju 1885 roku, 78 lat po wydarzeniu. Miało pochodzić z pamiętnika starego mieszkańca miasta. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6)
+
+Według tej opowieści Schill wydał rozkaz w Gryficach 14 lutego 1807 roku. Griese ruszył z Białogardu z sześcioma huzarami i trzeciego dnia, późnym wieczorem, był w pobliżu Raciniewa. Napad był więc najwcześniej w nocy z 16 na 17 lutego. W sąsiedniej wsi, której nazwy zapomniał, wszedł z pistoletem do domu szewca i zagroził, że zastrzeli pierwszego, kto się odezwie. Cała rodzina zaczęła płakać. Rzucił kobiecie talara, a jej męża zabrał na przewodnika. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6)
+
+W Raciniewie stało tego dnia ponad osiemdziesięciu powstańców, konnych i pieszych. W kilku domach jeszcze tańczono. Prusacy owinęli koniom kopyta i po północy przejechali środkiem wsi. Dwór stał osobno, około trzystu kroków dalej. Szewc zapukał i powiedział, że niesie pilne listy. Służący Peter znał go i otworzył. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6)
+
+Gazeta nazywa dowódców powstańców. Był to Ognofsky i jego dwaj zięciowie, bracia Pleschewscy. Zginęli Ognofsky i młodszy z braci. Starszy uciekł ukrytymi schodami. Zgadza się to z opisem Höpfnera, u którego ginie oficer i jego teść, a drugi oficer ucieka. Nazwiska są jednak zapewne przekręcone. Różnią się też szczegóły. Höpfner pisze o czterech wartownikach wziętych do niewoli. U niego drogę pokazał mieszkaniec Czarnego, a nie szewc ze wsi. W gazecie jest czternastu śpiących strażników i większość z nich ginie. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6) [160](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
+
+Opowieść jest barwna, spisana późno i wroga powstańcom. Gazeta nazywa ich bandami i zarzuca im rabunki. Trzeba jej więc wierzyć ostrożnie. O szewcu Griese dodał, że wyprowadził patrol inną drogą, przez dwa tygodnie pomagał mu się ukrywać w lasach pod Połczynem i dostał od Schilla sowitą nagrodę. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6)
 
 ### Pobór do wojska, 1813
 
@@ -494,7 +506,9 @@ Wykaz rolników powiatu człuchowskiego. Litera R w nawiasie oznacza dobra rycer
 
 „Die Presse”, numer z 11 marca 1911 roku. Postępowanie upadłościowe dotyczyło spółdzielni w Lichtenhagen. W nagłówku korespondencji podano mylącą datę majową. [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
 
-W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. Koch'sche Hauptverwaltung Ruthenberg*, czyli główny zarząd dóbr von Kocha, a numer 7 tutejsza mleczarnia. Majątek zmienił więc właściciela najpóźniej w tym roku. Opracowanie o cmentarzu podaje za księgami adresowymi więcej szczegółów: Leonharda Spohna w 1909 roku, mieszkającego w Bińczu konsula generalnego Rudolfa von Kocha w 1912 i 1922 roku oraz inspektora Emila Stinshoffa. Tych ksiąg nie oglądaliśmy. Samego Rudolpha Kocha, radcę handlowego z Berlina i właściciela dóbr Bärenwalde, pruski dziennik urzędowy ogłosił szlachcicem 30 października 1908 roku. [114](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) Inwentaryzacja parku z 1979 roku podaje jeszcze inny ciąg, bez wskazania źródeł: 1888 Kraft, 1892 Mielke, 1898 Spohn, 1917 von Koch. W co najmniej dwóch punktach kłóci się on z drukami z epoki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
+Osobną własnością była cegielnia. W 1898 roku należała do Alberta Schewego. Zasiadał on też w zarządzie nowej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/). [209](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) W październiku 1907 roku gazeta z Berlina pisała, że Schewe sprzedał majątek z cegielnią dwóm ludziom, Waubkemu z Bydgoszczy i Plathowi z Sopotu. Ci dzielili ziemię i większą część odsprzedali już Niemcom. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) Gazeta podkreśliła narodowość kupujących, bo w Prusach Zachodnich trwał wtedy spór o to, czy ziemia trafi w ręce Niemców, czy Polaków.
+
+W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. Koch'sche Hauptverwaltung Ruthenberg*, czyli główny zarząd dóbr von Kocha, a numer 7 tutejsza mleczarnia. Majątek zmienił więc właściciela najpóźniej w tym roku. Opracowanie o cmentarzu podaje za księgami adresowymi więcej szczegółów: Leonharda Spohna w 1909 roku, mieszkającego w Bińczu konsula generalnego Rudolfa von Kocha w 1912 i 1922 roku oraz inspektora Emila Stinshoffa. Tych ksiąg nie oglądaliśmy. Samego Rudolpha Kocha, radcę handlowego z Berlina i właściciela dóbr Bärenwalde, pruski dziennik urzędowy ogłosił szlachcicem 30 października 1908 roku. [114](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) Inwentaryzacja parku z 1979 roku podaje jeszcze inny ciąg, bez wskazania źródeł: 1888 Kraft, 1892 Mielke, 1898 Spohn, 1917 von Koch. W co najmniej dwóch punktach kłóci się on z drukami z epoki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
 ![Sześć numerów centrali w Łoży, 1914](assets/telefon14.webp)
 
@@ -638,6 +652,20 @@ Około trzech kilometrów od Raciniewa leżał majątek Neubergen, późniejsze 
 Kamienny krzyż upamiętniał Linę Schröder, zmarłą 17 stycznia 1928 roku, sześć dni po osiemnastych urodzinach, oraz Martę Schröder, która zmarła 15 lipca 1933 roku w wieku siedemnastu lat. Stał tam również krzyż drewniany. Nie znamy pokrewieństwa tych kobiet. Dokładne miejsce pochówków wymaga potwierdzenia w terenie. [47](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo-przygorze-cmentarz-2.html)
 
 W 1942 roku pod numerem 21 w centrali Domisław figuruje „Schröder, August, Neuberge”. To samo nazwisko i to samo miejsce. Czy był krewnym Liny i Marty, nie wiemy. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+
+### Julius Wordelmann z Raciniewa
+
+W sierpniu 1938 roku niemiecka gazeta urzędowa wydrukowała listę ludzi, którym państwo Hitlera odebrało obywatelstwo. Pod numerem 36 stoi Julius Wordelmann, urodzony 16 września 1885 roku w Ruthenbergu w powiecie człuchowskim, czyli w Raciniewie. [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44UEJDRMK7YOQHDCK7WD66GVW26S6TLJ?issuepage=1)
+
+![Numer 36 na liście](assets/wordelmann1938.webp)
+
+Wiersz z urzędowej gazety z 23 sierpnia 1938 roku: Julius Wordelmann, urodzony w Ruthenbergu. [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44UEJDRMK7YOQHDCK7WD66GVW26S6TLJ?issuepage=1)
+
+Wordelmann pracował w Berlinie w gastronomii i około 1920 roku wstąpił do partii komunistycznej. [213](https://www.stolpersteine-berlin.de/de/berliner-strasse/71/julius-wordelmann) [214](https://de.wikipedia.org/wiki/Julius_Wordelmann) Najpewniej o nim pisał w styczniu 1923 roku socjaldemokratyczny „Vorwärts”. Związek pracowników hoteli, restauracji i kawiarni tłumaczył tam, że wykluczył swojego dawnego urzędnika Wordelmanna, bo nazwał kierownictwo zdrajcami. To głos jego przeciwników. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LKKMAXOSU4GZHXICNE7N2NPNIYAC4GBI?issuepage=4) Później prowadził stołówkę w berlińskiej siedzibie partii. [214](https://de.wikipedia.org/wiki/Julius_Wordelmann)
+
+Po dojściu Hitlera do władzy ukrywał się. W 1934 roku go aresztowano i skazano na półtora roku więzienia za „przygotowywanie zdrady stanu”. Potem wyjechał do Czechosłowacji. Tam w 1939 roku zatrzymało go gestapo i trzymało dziesięć miesięcy. Od 1940 roku był portierem w berlińskim hotelu. W 1943 roku wszedł do grupy oporu Antona Saefkowa. Przekazywał jej pieniądze i kartki żywnościowe, pomagał roznosić ulotki. [213](https://www.stolpersteine-berlin.de/de/berliner-strasse/71/julius-wordelmann)
+
+Aresztowano go ponownie 12 sierpnia 1944 roku. 18 stycznia 1945 roku Trybunał Ludowy, polityczny sąd państwa Hitlera, skazał go na śmierć pod zarzutem zdrady stanu. [214](https://de.wikipedia.org/wiki/Julius_Wordelmann) 26 lutego wyrok wykonano w więzieniu Brandenburg-Görden. Od 2008 roku przed domem przy Berliner Straße 71 w Berlinie leży kamień z jego nazwiskiem. [213](https://www.stolpersteine-berlin.de/de/berliner-strasse/71/julius-wordelmann) Kim byli jego rodzice i kiedy wyjechał z Raciniewa, nie wiemy.
 
 ### List Eriki
 
@@ -939,6 +967,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **10 X 1884** — Pani von Zitzewitz czwarty raz ogłasza sprzedaż majątku. [164](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
 
+**16 IX 1885** — W Raciniewie rodzi się Julius Wordelmann. [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44UEJDRMK7YOQHDCK7WD66GVW26S6TLJ?issuepage=1)
+
 **1 XII 1885** — Spis osobno wykazuje 16 i 246 mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **22 VIII 1887** — Botanik odnotowuje rozchodnik na drodze do huty. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
@@ -960,6 +990,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 XII 1905** — Spis obejmuje 583 osoby, także mieszkańców cegielni. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
 
 **1906** — W księdze adresowej właścicielem dóbr jest Spohn. [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+
+**X 1907** — Albert Schewe sprzedaje majątek z cegielnią. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4)
 
 **1 XII 1910** — W obu jednostkach żyje 568 mieszkańców. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -989,11 +1021,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1936** — Erika Kutz wychodzi za mąż i przenosi się do Buchholz. [48](https://schneidemuehl.net/wp-content/uploads/2024/08/HB_03_1992.pdf#page=7)
 
+**23 VIII 1938** — Lista pozbawionych obywatelstwa, na niej Julius Wordelmann. [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44UEJDRMK7YOQHDCK7WD66GVW26S6TLJ?issuepage=1)
+
 **X 1939** — Dwudziestu polskich jeńców trafia do pracy w rolnictwie. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 **25 II 1945** — Wojska radzieckie zajmują Raciniewo. [4](https://czarne.pl/solectwo-raciniewo.html)
 
 **25 II 1945** — Zajęcie wsi według historii gminy i kalendarza z „Głosu Słupskiego”. [198](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**26 II 1945** — W Brandenburgu stracono Juliusa Wordelmanna. [213](https://www.stolpersteine-berlin.de/de/berliner-strasse/71/julius-wordelmann)
 
 **28 X 1946** — Poświęcenie katolickiego kościoła Matki Bożej Częstochowskiej. [54](https://www.diecezjakoszalin.pl/parafia/szczegoly/42/bincze-swietej-rodziny)
 
@@ -1973,6 +2009,27 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 207. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 486–487, nr 77, i s. 490–491, nr 166 „Ruthenberg”: wieś 46 osób, majątek 172, razem 21 domów; w 1867 roku 46 i 169 osób. Wieś stoi na obrazie 500. — Odczyt ze skanu · XII 2026
+
+208. [Chemnitzer Anzeiger, 16 V 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5NSX3ZM63EOIOPGT7MGEU7FRNDBOGNCV?issuepage=6) · DE  
+   S. 5–6, dodatek „Unterhaltungs-Blatt”: „Ein Soldatenstückchen aus der Zeit der schweren Noth. Nach dem Tagebuche eines alten Chemnitzers erzählt”. Wspomnienie wachmistrza Griesego o wyprawie do Ruthenbergu w lutym 1807 roku. Obie strony obejrzane w skanie. — Odczyt ze skanu · XII 2026
+
+209. [Deutscher Reichsanzeiger, 13 XII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) · DE  
+   S. 32, rejestr spółdzielni sądu w Hammersteinie, nr 3, wpis z 3 XII 1898: „Loosener Spar- und Darlehnskassenverein” z siedzibą w Łoży. W zarządzie „Ziegeleibesitzer Albert Schewe zu Ruthenberg”. — Odczyt ze skanu · XII 2026
+
+210. [Deutsche Tageszeitung, 19 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) · DE  
+   S. 4, wiadomość o sprzedaży majątku z cegielnią „Ziegeleigut Ruthenberg” przez Alberta Schewego. — Odczyt ze skanu · XII 2026
+
+211. [Vorwärts, 3 I 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LKKMAXOSU4GZHXICNE7N2NPNIYAC4GBI?issuepage=4) · DE  
+   S. 4, „Haltet den Dieb!”, o wykluczeniu Wordelmanna ze związku pracowników hoteli, restauracji i kawiarni. Głos jego przeciwników. Imienia nie podano. — Odczyt ze skanu · XII 2026
+
+212. [Deutscher Reichsanzeiger, 23 VIII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44UEJDRMK7YOQHDCK7WD66GVW26S6TLJ?issuepage=1) · DE  
+   S. 1, obwieszczenie o pozbawieniu obywatelstwa, poz. 36: „Wordelmann, Julius, August Friedrich, geb. am 16. 9. 1885 in Ruthenberg, Kr. Schlochau”. — Odczyt ze skanu · XII 2026
+
+213. [Stolpersteine in Berlin: Julius Wordelmann](https://www.stolpersteine-berlin.de/de/berliner-strasse/71/julius-wordelmann) · DE  
+   Życiorys przy kamieniu pamięci na Berliner Straße 71, opracowany przez związek ofiar nazizmu VVN-BdA. Miejsce urodzenia: Ruthenberg, dziś Raciniewo. — Opracowanie wtórne · odczyt XII 2026
+
+214. [Wikipedia: Julius Wordelmann](https://de.wikipedia.org/wiki/Julius_Wordelmann) · DE  
+   Niemieckie hasło z bibliografią. Praca w siedzibie partii komunistycznej, wyjazd do Pragi w 1936 roku, wyrok i śmierć. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
