@@ -563,7 +563,7 @@ Według tych list zginęli lub zmarli czterej ludzie urodzeni w Raciniewie: [12
 
 U góry lista z 4 września 1915 roku: „vermißt”, zaginiony. Niżej lista z 3 listopada 1916 roku: „† an seinen Wunden”, zmarł z ran. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Otto Wenzel najpierw był zaginiony. Dopiero po czternastu miesiącach ta sama jednostka podała, że zmarł z ran. Johann Rahmel z 33. pułku fizylierów jest wśród zaginionych na liście ze stycznia 1915 roku. Drugiego wpisu pod Ruthenbergiem nie ma. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
+Otto Wenzel najpierw był zaginiony. Dopiero po czternastu miesiącach ta sama jednostka podała, że zmarł z ran. Johann Rahmel z 33. pułku fizylierów jest wśród zaginionych na liście ze stycznia 1915 roku. W lutym był już na liście rannych, z tą samą wsią i tym samym pułkiem. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Ernst Gollnick, urodzony 6 czerwca 1898 roku, trafił na listy rannych cztery razy między czerwcem 1917 a lipcem 1918 roku. Za pierwszym razem rana była ciężka. Johann Dumke występuje trzykrotnie: jako szeregowiec landwery i jako gefrajter w 1915 roku, a w czerwcu 1918 roku jako sierżant. To najpewniej jeden człowiek, choć w drugim wpisie wydrukowano „Dümke”. [122](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -1717,7 +1717,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    S. 1295, trzecia kolumna: „Schröder, August, Neuberge”, numer 21. — Sprawdzono na obrazie strony · XII 2026
 
 122. [Deutsche Verlustlisten 1914–1919, wpisy z miejscowością Ruthenberg](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
-   Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. 29 wpisów, z czego 16 obejrzeliśmy na skanach, w tym wszystkie cztery o zmarłych: s. 5402, 16015, 20180 i 28674. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
+   Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. 29 wpisów, z czego 16 obejrzeliśmy na skanach, w tym wszystkie cztery o zmarłych: s. 5402, 16015, 20180 i 28674. Drugi wpis Johanna Rahmela znamy tylko z indeksu. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
 
 123. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Ruthenberg brak znaku transformatora. — Sprawdzono na obrazie strony · XII 2026
@@ -1825,7 +1825,7 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
    Orzeczenie nr 12 Ministra Leśnictwa z 11 V 1949 r. o przejściu przedsiębiorstw na własność państwa, s. 12, lp. 262: tartak wodny, Stara Huta, powiat Człuchów. — Odczyt ze skanu · XII 2026
 
 158. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
-   S. 37–57. Poz. 261: W. Reschenberg, dzierżawca dóbr, Ruthenberg, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 261: W. Reschenberg, dzierżawca dóbr, Ruthenberg, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 159. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 474a i b: „Ruthenberg”, wdowa M. v. Przywidzki. Majątek 14 włók i 109 osób, wieś 12 włók i 71 osób. S. 35: rodzina właścicielki. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
