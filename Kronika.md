@@ -1139,7 +1139,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1823 | 60 | Słownik Mützella i Kruga, najpewniej sam majątek. [119](https://archive.org/details/10000948bsb/page/n200/mode/1up) |
 | 1847 | 154 | Leksykon Huhna, rok wydania tomu. Majątek z kościołem, 18 domów. [124](https://archive.org/details/11121975bsb/page/n651/mode/1up) |
 | 1858 | 222 | Dobra rycerskie według podręcznika adresowego. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up) |
-| przed 1867 | 214 | Wieś i majątek. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
+| 1864 | 214 | Wieś i majątek. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) |
 | 1867 | 215 | Wieś 46, majątek 169. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1871 | 218 | 21 domów. Wieś 46, majątek 172, w tym 48 w folwarku Grünhof. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 262 | Gmina wiejska 16, obszar dworski 246. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43) |
