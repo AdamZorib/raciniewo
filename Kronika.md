@@ -129,7 +129,7 @@ Agathon Harnoch w kronice kościołów ewangelickich z 1890 roku zapisał, że p
 
 Znamy też zmianę pastora z 1847 roku. Stary pastor Agricola przeszedł na emeryturę. W styczniu dziennik urzędowy podał, że zastąpi go Julius Rudolph Alexander Kleckl, dotąd rektor szkoły w Hammersteinie. Miał objąć Elsenau, Rittersberg, Ruthenberg, Pogdanzig i Gotzkau. Pół roku później ten sam dziennik ogłosił jednak innego następcę. Był nim kandydat George Friedrich Wilhelm Born, powołany przez patronat. Dlaczego Kleckl nie został, nie wiemy. [147](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
 
-Born służył tu aż do emerytury w grudniu 1875 roku. Po nim pastorem był do 1882 roku Hermann Theodor Krumheuer, a od 1884 roku Ernst Oskar Dieckmann, zmarły w październiku 1911 roku. Rok później przyszedł Friedrich Ferdinand Otto Krickau. Siedzibą parafii było Olszanowo. Almanach z 1913 roku podaje, że do kościoła w Raciniewie, razem z Wyczechami i Łożą, należało 790 ewangelików. Z samego Raciniewa było ich 270. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
+Born służył tu aż do emerytury w grudniu 1875 roku. Po nim pastorem był do 1882 roku Hermann Theodor Krumheuer, a od 1884 roku Ernst Oskar Dieckmann, zmarły w październiku 1911 roku. W marcu 1912 roku nowego pastora szukano przez berlińską gazetę. Parafia liczyła około 2450 osób. Podstawowa pensja wynosiła 2400 marek, do tego było mieszkanie za darmo. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INONLWKXL2F66RMA36A3DO3RT53NAXIQ?issuepage=12) Jeszcze w tym samym roku przyszedł Friedrich Ferdinand Otto Krickau. Siedzibą parafii było Olszanowo. Almanach z 1913 roku podaje, że do kościoła w Raciniewie, razem z Wyczechami i Łożą, należało 790 ewangelików. Z samego Raciniewa było ich 270. [206](https://poewangelicku.pl/przewodnik/dziedzictwo/raciniewo.html)
 
 Harnoch opisał też sam budynek. Kościół w Ruthenbergu, zbudowany w 1680 roku, jest u niego równie mały jak ten w Olszanowie, „tylko jeszcze skromniejszy i ciemniejszy”. Wieża miała dwa dzwony. Wszystkie kościoły parafii pozostawały pod patronatem dworów, a nabożeństwa odprawiano na zmianę co dwa tygodnie. Cała parafia składała się z pięciu gmin: Olszanowa, Raciniewa, Gockowa, [Grodziska](https://adamzorib.github.io/grodzisko/) i [Bińcza](https://adamzorib.github.io/bincze/). Autor nazwał je małymi, biednymi i odległymi od siebie. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -292,7 +292,7 @@ Jeden wiersz, oznaczony numerem 272, opisuje zarazem dobra rycerskie i wieś. Pr
 
 Górna część pochodzi ze strony 142, dolna ze 143. Aby śledzić ten sam wiersz, trzeba przenieść wzrok z prawego końca jednej strony na lewy skraj drugiej. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
-W tych domach mieszkało 214 osób. Dla 204 ewangelików parafią było Olszanowo, dla dziesięciorga katolików Czarne. W rubryce związku szkolnego zapisano Łożę. Do jej dokumentacji warto zajrzeć, szukając informacji o nauce tutejszych dzieci w połowie XIX wieku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) W grudniu 1867 roku spis naliczył 215 osób, a cztery lata później 218. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+W tych domach mieszkało 214 osób. Liczby pochodzą ze spisu z 3 grudnia 1864 roku. Dla 204 ewangelików parafią było Olszanowo, dla dziesięciorga katolików Czarne. W rubryce związku szkolnego zapisano Łożę. Do jej dokumentacji warto zajrzeć, szukając informacji o nauce tutejszych dzieci w połowie XIX wieku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228) W grudniu 1867 roku spis naliczył 215 osób, a cztery lata później 218. [207](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 Do dóbr należał też folwark Grünhof, zapisany osobno pod numerem 103. Stał tam jeden budynek, a mieszkały w nim 23 osoby, wszystkie wyznania ewangelickiego. Czy wliczono je do 214, książka nie mówi. Łatwo tu o pomyłkę, bo własny Grünhof, pod numerem 102, miała także Łoża. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
@@ -356,7 +356,7 @@ Spis z 1 grudnia 1885 roku dzielił mieszkańców według nowych granic. W trzec
 
 W 1890 roku było podobnie: piętnaście osób w gminie i 236 przy dworze. Dziesięcioro z nich to katolicy. [176](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
-W grudniu 1895 roku pod tą nazwą mieszkało już prawie czterysta osób: 34 w gminie i 355 przy dworze. Skąd ten skok? Do obszaru dworskiego należała też dzisiejsza [Biernatka](https://adamzorib.github.io/biernatka/). Przy dawnej hucie wyrosła tam kolonia, a w niej 133 osoby. W majątku przy hucie, razem z folwarkiem Grünhof, mieszkało 97. W samym Raciniewie, we wsi i przy dworze, było więc 159 osób. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+W grudniu 1895 roku pod tą nazwą mieszkało już prawie czterysta osób: 34 w gminie i 355 przy dworze. Skąd ten skok? Do obszaru dworskiego należała też dzisiejsza [Biernatka](https://adamzorib.github.io/biernatka/). Już w 1885 roku mieszkało tam, razem z folwarkiem Grünhof, 91 osób. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) Dziesięć lat później przy dawnej hucie była jeszcze kolonia, a w niej 133 osoby. W majątku przy hucie, razem z folwarkiem Grünhof, mieszkało 97. W samym Raciniewie, we wsi i przy dworze, było więc 159 osób. [194](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
 ### Jak znaleźć 91 osób w przypisie
 
@@ -402,7 +402,7 @@ Koniec strony 89 i początek strony 90. Na ostatniej linijce zaczyna się „Sed
 
 ### Dominium za 250 000 marek
 
-Panią von Zitzewitz przy dobrach Bińcze i Ruthenberg wymienia już spis szlachty osiadłej w dobrach rycerskich z 1857 roku. Sprzedać próbowała co najmniej cztery razy. W lipcu 1875 roku w gdańskiej gazecie oferowała Ruthenberg i Neuberg, razem 6000 mórg, „z całymi zbiorami i kompletnym inwentarzem”, łącznie lub osobno. W kwietniu 1878 roku we wrocławskiej gazecie wystawiła Bińcze z oboma majątkami, 9000 mórg, w tym 2000 mórg lasu. Trzecią ofertę, z 1883 roku, opisaliśmy wyżej. 10 października 1884 roku ogłosiła sprzedaż po raz czwarty, w berlińskiej „Germanii”, którą czytali katolicy. Dodała, że do katolickich kościołów w sąsiednich miastach jest pół godziny jazdy. [164](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) Jeszcze w księdze adresowej z 1885 roku przy Ruthenbergu stoi „v. Zitzewitz, Pauline”. [76](https://archive.org/details/10455594bsb) [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576) [78](https://archive.org/details/jbc.bj.uj.edu.pl.0233_NDIGCZAS041932_112347006) [79](https://archive.org/details/17524144128888bsb-11654085)
+Panią von Zitzewitz przy dobrach Bińcze i Ruthenberg wymienia już spis szlachty osiadłej w dobrach rycerskich z 1857 roku. Sprzedać próbowała co najmniej pięć razy. W lipcu 1875 roku w gdańskiej gazecie oferowała Ruthenberg i Neuberg, razem 6000 mórg, „z całymi zbiorami i kompletnym inwentarzem”, łącznie lub osobno. W kwietniu 1878 roku we wrocławskiej gazecie wystawiła Bińcze z oboma majątkami, 9000 mórg, w tym 2000 mórg lasu. Trzecią ofertę, z 1883 roku, opisaliśmy wyżej. 10 października 1884 roku ogłosiła sprzedaż po raz czwarty, w berlińskiej „Germanii”, którą czytali katolicy. Dodała, że do katolickich kościołów w sąsiednich miastach jest pół godziny jazdy. [164](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) Jeszcze w księdze adresowej z 1885 roku przy Ruthenbergu stoi „v. Zitzewitz, Pauline”. [76](https://archive.org/details/10455594bsb) [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659576) [78](https://archive.org/details/jbc.bj.uj.edu.pl.0233_NDIGCZAS041932_112347006) [79](https://archive.org/details/17524144128888bsb-11654085) W marcu 1887 roku ogłosiła się piąty raz, znów w berlińskiej gazecie. Ziemi było tyle samo co w 1883 roku, 6843 morgi. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QFOZJM6RK74LGHYS5LOWBPIXZ4YJO2KO?issuepage=8)
 
 ![Ruthenberg i Neuberg na sprzedaż, lipiec 1875](assets/oferta75.webp)
 
@@ -510,7 +510,7 @@ Wykaz rolników powiatu człuchowskiego. Litera R w nawiasie oznacza dobra rycer
 
 „Die Presse”, numer z 11 marca 1911 roku. Postępowanie upadłościowe dotyczyło spółdzielni w Lichtenhagen. W nagłówku korespondencji podano mylącą datę majową. [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
 
-Osobną własnością była cegielnia. W 1898 roku należała do Alberta Schewego. Zasiadał on też w zarządzie nowej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/). [209](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) W październiku 1907 roku gazeta z Berlina pisała, że Schewe sprzedał majątek z cegielnią dwóm ludziom, Waubkemu z Bydgoszczy i Plathowi z Sopotu. Ci dzielili ziemię i większą część odsprzedali już Niemcom. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) Gazeta podkreśliła narodowość kupujących, bo w Prusach Zachodnich trwał wtedy spór o to, czy ziemia trafi w ręce Niemców, czy Polaków.
+Osobną własnością była cegielnia. W 1898 roku należała do Alberta Schewego. Zasiadał on też w zarządzie nowej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/). [209](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) Kasę rozwiązano w styczniu 1906 roku. Jej sprawy mieli zamknąć Spohn, wtedy już właściciel dóbr w Raciniewie, i Mühlenbeck z Łoży. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) W październiku 1907 roku gazeta z Berlina pisała, że Schewe sprzedał majątek z cegielnią dwóm ludziom, Waubkemu z Bydgoszczy i Plathowi z Sopotu. Ci dzielili ziemię i większą część odsprzedali już Niemcom. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) Gazeta podkreśliła narodowość kupujących, bo w Prusach Zachodnich trwał wtedy spór o to, czy ziemia trafi w ręce Niemców, czy Polaków. Około 1908 roku ktoś o nazwisku Schewe kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/#schewe11). Czy to ten sam człowiek, nie wiemy. [226](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up)
 
 W spisie abonentów telefonicznych z 1914 roku, w sieci Łoży, numer 4 ma *v. Koch'sche Hauptverwaltung Ruthenberg*, czyli główny zarząd dóbr von Kocha, a numer 7 tutejsza mleczarnia. Majątek zmienił więc właściciela najpóźniej w tym roku. Opracowanie o cmentarzu podaje za księgami adresowymi więcej szczegółów: Leonharda Spohna w 1909 roku, mieszkającego w Bińczu konsula generalnego Rudolfa von Kocha w 1912 i 1922 roku oraz inspektora Emila Stinshoffa. Tych ksiąg nie oglądaliśmy. Samego Rudolpha Kocha, radcę handlowego z Berlina i właściciela dóbr Bärenwalde, pruski dziennik urzędowy ogłosił szlachcicem 30 października 1908 roku. [114](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) Inwentaryzacja parku z 1979 roku podaje jeszcze inny ciąg, bez wskazania źródeł: 1888 Kraft, 1892 Mielke, 1898 Spohn, 1917 von Koch. W co najmniej dwóch punktach kłóci się on z drukami z epoki. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [11](https://web.archive.org/web/20261214130501/https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
 
@@ -821,9 +821,9 @@ W sierpniu 1996 roku „Głos Słupski” donosił, że na kolonie wyjechało ni
 
 ### Dlaczego pól Raciniewa trzeba szukać pod Łożą
 
-W dwóch ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprzedaż nieruchomość o nazwie „Łoża”. Większość ziemi leżała jednak w obrębie Raciniewo. Z 633,22 ha na Łożę przypadało 201,63 ha, na Biernatkę 73,97 ha, a na Raciniewo aż 357,62 ha. Wymieniono działki **80/1, 87/2, 92, 94, 101 i 103**, objęte wówczas księgą wieczystą nr 22617 w Człuchowie. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+W ogłoszeniach z 2000 roku po likwidacji PGR Wyczechy wystawiono na sprzedaż nieruchomość o nazwie „Łoża”. Większość ziemi leżała jednak w obrębie Raciniewo. Z 633,22 ha na Łożę przypadało 201,63 ha, na Biernatkę 73,97 ha, a na Raciniewo aż 357,62 ha. Wymieniono działki **80/1, 87/2, 92, 94, 101 i 103**, objęte wówczas księgą wieczystą nr 22617 w Człuchowie. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
-24 maja ogłoszono przetarg wyznaczony na 12 czerwca. Cena wywoławcza za całość wynosiła 1 021 300 zł. W wydaniu z 29 czerwca wyznaczono termin 18 lipca i kwotę 729 500 zł. Co ciekawe, za każdym razem ogłaszano „trzeci” przetarg. Na podstawie tych ogłoszeń można porównać ceny i numery gruntów. Losy sprzedaży pozostają otwarte. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+Najstarsze znane ogłoszenie pochodzi z 28 marca 2000 roku. Zapowiadało drugi przetarg na 14 kwietnia. [222](https://bibliotekacyfrowa.eu/Content/16274/PDF/8562-0001.pdf#page=6) 24 maja ogłoszono przetarg wyznaczony na 12 czerwca. Cena wywoławcza za całość wynosiła 1 021 300 zł. W wydaniu z 29 czerwca wyznaczono termin 18 lipca i kwotę 729 500 zł. W maju i w czerwcu przetarg nazywano „trzecim”. W kwietniu ziemi najpewniej więc nie sprzedano. Na podstawie tych ogłoszeń można porównać ceny i numery gruntów. Losy sprzedaży pozostają otwarte. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 ### Z Duisburga na rowerach
 
@@ -959,7 +959,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1858** — Dobra rycerskie z ewangelickim kościołem filialnym, 222 mieszkańców. [74](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n347/mode/1up)
 
-**1868** — Jacobson podaje 22 domy mieszkalne. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
+**1868** — Jacobson podaje 22 domy mieszkalne według spisu z 1864 roku. [18](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228)
 
 **1872** — Oferta wydzierżawienia Ruthenbergu i Neubergu. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645536/page/n1/mode/1up)
 
@@ -981,6 +981,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 XII 1885** — Spis osobno wykazuje 16 i 246 mieszkańców. [26](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+**3 III 1887** — Pani von Zitzewitz piąty raz ogłasza sprzedaż majątku. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QFOZJM6RK74LGHYS5LOWBPIXZ4YJO2KO?issuepage=8)
+
 **22 VIII 1887** — Botanik odnotowuje rozchodnik na drodze do huty. [27](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
 
 **II 1890** — Wypadek przy młockarni w majątku. Inspektor ratuje robotnicę. [166](https://archive.org/details/dlibra.bibliotekaelblaska.pl.040.10757565/page/n1/mode/2up)
@@ -999,6 +1001,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 XII 1905** — Spis obejmuje 583 osoby, także mieszkańców cegielni. [39](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
 
+**28 I 1906** — Kasa w Łoży kończy działalność. Jej sprawy ma zamknąć Spohn z Raciniewa. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37)
+
 **1906** — W księdze adresowej właścicielem dóbr jest Spohn. [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 **X 1907** — Albert Schewe sprzedaje majątek z cegielnią. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4)
@@ -1010,6 +1014,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **18 I 1911** — Mleczarnia przy szosie na sprzedaż za 30 000 marek. [107](https://archive.org/details/molkereizeitung251unse/page/n96/mode/1up)
 
 **15 III 1912** — Erhard Müller po raz pierwszy wymieniony jako właściciel mleczarni. [108](https://archive.org/details/molkereizeitung262unse/page/n650/mode/1up)
+
+**21 III 1912** — Parafia z kościołem w Raciniewie szuka pastora. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INONLWKXL2F66RMA36A3DO3RT53NAXIQ?issuepage=12)
 
 **IX 1912** — Manewry. Na biwaku pod wsią umiera muszkieter Arens. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
@@ -2069,6 +2075,21 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 221. [Deutscher Reichsanzeiger, 9 III 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDKC7J436YC3D6RR27SMOIBF4EGASURW?issuepage=35) · DE  
    S. 35: upadłość spółki „Westpreußische Produkten-Verwertungs-Gesellschaft” 6 marca, zarządcą Spohn z Ruthenbergu. — Odczyt ze skanu · XII 2026
+
+222. [„Głos Pomorza”, nr 74, 28 III 2000](https://bibliotekacyfrowa.eu/Content/16274/PDF/8562-0001.pdf#page=6) · PL  
+   S. 6. Agencja Własności Rolnej Skarbu Państwa ogłasza drugi przetarg na nieruchomość Łoża, 14 IV 2000. — Odczyt według Kroniki Biernatki · XII 2026
+
+223. [Deutscher Reichsanzeiger, 14 IV 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) · DE  
+   S. 37, rejestr spółdzielni sądu w Czarnem, 6 IV 1906: kasa z Loosen rozwiązana, sprawy zamykają Spohn i Mühlenbeck. — Odczyt ze skanu · XII 2026
+
+224. [Tägliche Rundschau, 3 III 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QFOZJM6RK74LGHYS5LOWBPIXZ4YJO2KO?issuepage=8) · DE  
+   S. 8, ogłoszenie: pani von Zitzewitz chce sprzedać Baerenwalde i Ruthenberg, 6843 morgi. — Odczyt ze skanu · XII 2026
+
+225. [Tägliche Rundschau, 21 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INONLWKXL2F66RMA36A3DO3RT53NAXIQ?issuepage=12) · DE  
+   S. 12, wolna posada pastora dla Elsenau, Bärenwalde i Ruthenberg. — Odczyt ze skanu · XII 2026
+
+226. [„Die Presse”, Toruń, 17 X 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
+   Nr 244. Schewe sprzedaje gospodarstwo w Falkenwalde Hoffmannowi z Mossin. Kupił je około trzech lat wcześniej. — Odczyt według Kroniki Sokola · XII 2026
 
 ## O opracowaniu
 
