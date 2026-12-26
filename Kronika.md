@@ -789,11 +789,15 @@ Pod koniec 1966 roku przez wieś prowadziły w urzędowym spisie trzy drogi loka
 
 W 1967 roku mieszkańcy przebudowali w czynie społecznym świetlicę w Raciniewie. Powstała w niej sala telewizyjna, a na dworze płyta do tańca. „Głos Słupski” napisał o tym jesienią 1968 roku, kiedy chwalił całą gromadę Wyczechy za wspólne prace. [179](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
 
+W listopadzie 1971 roku gazeta opisała wojewódzki zjazd Związku Młodzieży Wiejskiej, organizacji młodych ludzi ze wsi. O pracy młodych rolników mówił tam między innymi mieszkaniec Raciniewa. Gazeta streściła jego słowa razem z dwoma innymi głosami, więc nie wiemy, co dokładnie powiedział. Mowa była o młodych, którzy przejmują gospodarstwo po rodzicach albo kupują je w Banku Rolnym. Mieli kłopot z papierami własności, z kredytem i z materiałami budowlanymi. Według gazety starsi rolnicy patrzyli na nich nieufnie. W urzędzie, w gminnej spółdzielni i w kółku rolniczym często traktowano ich gorzej. [215](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71371)
+
 Od 1 stycznia 1972 roku rolnicy indywidualni z Raciniewa i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 W niedzielę 8 kwietnia 1973 roku młodzież z Raciniewa brała udział w wiosennych porządkach. W powiecie pracowało wtedy ponad trzydzieści kół młodzieży wiejskiej i klubów sportowych. [199](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522)
 
-### Stół na dożynkach i lotka sołtysa
+W marcu 1983 roku „Głos Pomorza” wymienił Raciniewo wśród miejsc, w których niedawno odnowiono klub albo świetlicę. Według gazety zrobili to w czynie społecznym członkowie i sympatycy Związku Socjalistycznej Młodzieży Polskiej. Była to organizacja związana z rządzącą partią. Trzeba to czytać ostrożnie. Stan wojenny był tylko zawieszony, gazetę cenzurowano, a tekst powstał na prośbę sekretarza tej organizacji. Co dokładnie zrobiono w Raciniewie, nie napisano. [216](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3779)
+
+### Stół na dożynkach i lotka sołtysa
 
 W lipcu 1985 roku „Głos Pomorza” pisał o sołtysce z Raciniewa jako o śpiewaczce. Należała do „Pomorzanek” i była jedną z najstarszych w zespole. Zaczęło się od kilku gospodyń z Czarnego, które śpiewały wieczorami w domach. Dołączyły do nich kobiety z Raciniewa, Nadziejewa, Wyczech i Domisławia. Tak powstał siedemnastoosobowy chór. Same wyszyły spódnice, bluzki i serdaki. Do tego czasu wystąpiły 30 razy. [190](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
@@ -829,9 +833,11 @@ Latem 2007 roku Kazimierz Ruhnke i jego syn Wojciech przyjechali do Raciniewa na
 
 Przez Raciniewo prowadziła w 2008 roku trasa rowerowa z Człuchowa do Czarnego. Liczyła 35 kilometrów i biegła też przez Olszanowo, Łożę i Domisław. Wśród miejsc wartych obejrzenia gazeta wymieniła kościół w Raciniewie. [192](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
 
-W grudniu 2008 roku burmistrz mówił o farmie wiatrowej w okolicach [Kijna](https://adamzorib.github.io/kijno/), Sierpowa, Domisławia, Biernatki i Raciniewa. Miało w niej stanąć nawet pięćdziesiąt wiatraków na gruntach rolników. Gmina liczyła na podatki i nowe drogi dojazdowe. [187](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4)
+W październiku 2008 roku gazeta napisała o codziennej drodze do Czarnego. Mieszkańcy Raciniewa i sąsiednich wsi jeździli tam rowerami do pracy, na zakupy i do urzędu. Na szosie z Wyczech było niebezpiecznie, bo brakowało ścieżki rowerowej. Burmistrz odpowiedział, że nikt o nią nie wystąpił, a najpierw trzeba zrobić drogi w gminie. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) Więcej jest w [kronice Wyczech](https://adamzorib.github.io/wyczechy/#chodnik08).
 
-### Czego brakowało w 2010 roku
+W grudniu 2008 roku burmistrz mówił o farmie wiatrowej w okolicach [Kijna](https://adamzorib.github.io/kijno/), Sierpowa, Domisławia, Biernatki i Raciniewa. Miało w niej stanąć nawet pięćdziesiąt wiatraków na gruntach rolników. Gmina liczyła na podatki i nowe drogi dojazdowe. [187](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4) Rok później gazeta napisała, że w ostatnich miesiącach o tym pomyśle ucichło. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+### Czego brakowało w 2010 roku
 
 W lipcu 2010 roku gmina przyjęła plan odnowy Raciniewa. Na koniec poprzedniego roku mieszkało tu 111 osób. Obręb miał 1043,61 hektara, z czego trzy czwarte zajmowały użytki rolne. We wsi nie było wtedy sklepu, kanalizacji, placu zabaw ani boiska. Brakowało też szybkiego internetu. [139](https://bip.czarne.pl/dokumenty/1688)
 
@@ -1067,11 +1073,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1970** — Raciniewo ma 743 hektary ziemi ornej. Ponad połowa to klasy V i VI. [196](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
+**XI 1971** — Mieszkaniec Raciniewa mówi na wojewódzkim zjeździe o pracy młodych rolników. [215](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71371)
+
 **31 XII 1971** — Gromada Czarne zamiast gromad Sierpowo i Wyczechy. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **1 I 1973** — Gmina Czarne z sołectwem Raciniewo. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **15 VI 1979** — Inwentaryzacja parku: po pałacu zostały ślady fundamentów. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862978)
+
+**14 III 1983** — Gazeta wymienia Raciniewo wśród wsi z odnowionym klubem albo świetlicą. [216](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3779)
 
 **30 VII 1985** — Gazeta opisuje zespół „Pomorzanki”. Śpiewają w nim gospodynie z Raciniewa, wśród nich sołtyska. [190](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
@@ -1084,6 +1094,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V–VII 2000** — Sześć działek w ogłoszeniach pod nazwą Łoża. [99](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [100](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 **VII 2007** — Ojciec i syn przyjeżdżają do Raciniewa na rowerach z Duisburga, 1131 kilometrów w dziesięć dni. [186](https://bibliotekacyfrowa.eu/Content/82254/89378.pdf#page=4)
+
+**17 X 2008** — Gazeta pyta o ścieżkę rowerową do Czarnego. Gmina jej nie planuje. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
 
 **XI 2008** — Nad Raciniewem przelatuje balon. [189](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
 
@@ -2030,6 +2042,18 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 214. [Wikipedia: Julius Wordelmann](https://de.wikipedia.org/wiki/Julius_Wordelmann) · DE  
    Niemieckie hasło z bibliografią. Praca w siedzibie partii komunistycznej, wyjazd do Pragi w 1936 roku, wyrok i śmierć. — Opracowanie wtórne · odczyt XII 2026
+
+215. [„Głos Koszaliński”, sprawozdanie z wojewódzkiego zjazdu Związku Młodzieży Wiejskiej](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71371) · PL  
+   5 XI 1971, s. 3. O pracy młodych rolników mówiły trzy osoby, jedna z Raciniewa. Gazeta streściła je razem. — Tekst rozpoznany maszynowo · XII 2026
+
+216. [„Głos Pomorza”, Nowe kluby i świetlice wiejskie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3779) · PL  
+   14 III 1983, nr 61, s. 7. Wśród odnowionych miejsc wymieniono Raciniewo w gminie Czarne. Gazeta cenzurowana, ton propagandowy. — Tekst rozpoznany maszynowo · XII 2026
+
+217. [„Dziennik Człuchowski”, Rowerzyści na ścieżkę jeszcze poczekają](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) · PL  
+   17 X 2008, s. 6. Rozalia Zając pyta burmistrza i rowerzystów o ścieżkę z Wyczech do Czarnego. — Tekst rozpoznany maszynowo · XII 2026
+
+218. [„Dziennik Człuchowski”, Wiatraki zakręcą się u nas](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   31 XII 2009, nr 53, s. 6. Przegląd planów budowy wiatraków w powiecie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
