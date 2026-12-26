@@ -8,6 +8,8 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Rac
 
 > Sprawdź remote, gałąź publikacji GitHub Pages, status katalogu i historię zmian od rewizji podanej w README aktualizacji. Porównaj pliki z sąsiednim folderem Raciniewo-Kronika-2026-12-20. Scal jego zawartość w katalogu publikacji, tak by index.html pozostał na dotychczasowym poziomie. Uwzględnij .nojekyll, assets i narzedzia. Zachowaj nowsze i niezwiązane zmiany. Uruchom python3 narzedzia/sprawdz.py oraz node --check script.js. Obejrzyj git diff i sprawdź liczbę materiałów. Zatwierdź wyłącznie aktualizację kroniki i wypchnij na właściwą gałąź bez force push. Po wdrożeniu sprawdź stronę, opowiesc.html#stoly, #trakt, #doc-spis164, #powrot i wyszukiwanie numeru 105 w bibliografii. Podaj adres i identyfikator commitu.
 
+Opowieść można też odsłuchać na stronie. Nagrania z katalogu `audio` czyta głos syntetyczny Google Chirp 3 HD (Algieba).
+
 ## Zawartość wydania
 
 - Sześć części kroniki, 64 pozycje w czytelni, 207 wpisów bibliografii (stan z 22 grudnia 2026 roku, po dodaniu mleczarni, pogrzebów Przywickich i wzmianki o Blücherze). Źródła 1–91 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Osiem nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
