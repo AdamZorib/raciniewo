@@ -498,7 +498,9 @@ Almanach z 1911 roku, s. 91. Ruthenberg stoi w czwartym wierszu od końca, międ
 
 ### Majątek zmienia właścicieli
 
-Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
+Kiedy dobra przeszły od Miethkego do Spohna, nie wiemy dokładnie. W księdze z 1903 roku właścicielem jest jeszcze Miethke. Ogólnoniemiecka księga adresowa z 1906 roku ma już wpis „Ruthenberg b. Hammerstein. (R.) Spohn”. W marcu 1911 roku czytelnicy toruńskiej gazety mogli się dowiedzieć o dodatkowym zajęciu właściciela tutejszego majątku. Spohn został syndykiem, czyli zarządcą majątku, upadłej spółdzielni w Lichtenhagen. Imienia żaden z tych druków nie podaje. [34](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6)
+
+Imię zapisał sąd w Człuchowie. W lutym 1910 roku dziedzic Leonhard Spohn z Ruthenbergu został kierownikiem spółki z rzeźnią w Lichtenhagen. To dzisiejsze [Ględowo](https://adamzorib.github.io/gledowo/#rzeznia1910). [220](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) Rok później, 6 marca 1911 roku, upadła inna spółka z tej samej wsi. Sąd oddał jej majątek pod opiekę Spohna. [221](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDKC7J436YC3D6RR27SMOIBF4EGASURW?issuepage=35) To o niej pisała toruńska gazeta. Nazwała ją spółdzielnią, ale była to spółka. [38](https://kpbc.umk.pl/Content/166101/PDF/KM_01427_1911_I_060.pdf#page=6) [221](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDKC7J436YC3D6RR27SMOIBF4EGASURW?issuepage=35)
 
 ![Spohn w księdze adresowej z 1906 roku](assets/spohn06.webp)
 
@@ -1000,6 +1002,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1906** — W księdze adresowej właścicielem dóbr jest Spohn. [82](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 **X 1907** — Albert Schewe sprzedaje majątek z cegielnią. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4)
+
+**II 1910** — Leonhard Spohn zaczyna kierować spółką z rzeźnią w Ględowie. [220](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30)
 
 **1 XII 1910** — W obu jednostkach żyje 568 mieszkańców. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -2059,6 +2063,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 
 219. [Łukasz Sikorra, „Ruthenberg (Raciniewo) – evangelischer Friedhof”, strona po zmianach](https://poewangelicku.pl/przewodnik/dziedzictwo/de/raciniewo-cmentarz.html) · DE  
    Stan z 26 XII 2026. Streszcza pruski kataster z 16 marca 1773 roku. Opracowanie wtórne. — Sprawdzono w tekście strony · XII 2026
+
+220. [Deutscher Reichsanzeiger, 1 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) · DE  
+   S. 30: dziedzic Leonhard Spohn z Ruthenbergu kierownikiem spółki „Ostdeutsche Fleischindustrie”, wpis z 24 lutego. — Odczyt ze skanu · XII 2026
+
+221. [Deutscher Reichsanzeiger, 9 III 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDKC7J436YC3D6RR27SMOIBF4EGASURW?issuepage=35) · DE  
+   S. 35: upadłość spółki „Westpreußische Produkten-Verwertungs-Gesellschaft” 6 marca, zarządcą Spohn z Ruthenbergu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
