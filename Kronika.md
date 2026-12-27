@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Herman i Nitze von Butzkendorff mieli kłopot. Od ojca odziedziczyli ziemię w Rutenberge, ale dokument, który określał ich prawa, spłonął. W prośbie o wystawienie nowego powołali się na imię ojca. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-155)
+
 ### Czterdzieści dwie włóki dla Wawrzyńca
 
 Wielki mistrz zakonu krzyżackiego Konrad von Jungingen przychylił się do prośby braci. Kazał zapisać, co im się należało, a przy okazji opowiedział, jak ziemia trafiła do rodziny. Ich ojciec, w dokumencie *Lorencz Butzken*, otrzymał ją jeszcze od Winricha von Kniprode. Nadanie obejmowało 42 włóki w granicach komturstwa człuchowskiego, czyli okręgu zarządzanego z zamku w [Człuchowie](https://adamzorib.github.io/czluchow/). Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=57)
@@ -38,7 +40,7 @@ Ostatni wiersz na stronie 163 wymienia wielkiego komtura Wilhelma von Helfinstey
 
 ![Bracia i spalony dokument](assets/akt181.jpg)
 
-Na s. 163 od słów „155. Rutenberge” zaczyna się przywilej. Nad nim koniec innego dokumentu. Na dole karty wiersz urywa się po drugim imieniu Wilhelm. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Strona 163 zaczyna się od nagłówka „155. Ruthenberg”. Pod nim stoi „Undatiert”, czyli bez daty, a dalej tekst przywileju. Na dole karty wiersz urywa się po drugim imieniu Wilhelm. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Dwaj Wilhelmowie](assets/akt182.jpg)
 
@@ -62,6 +64,10 @@ Friedrich Lorentz policzył też dobra rycerskie komturii według pochodzenia w�
 > W dokumentach występują m.in. Rutenberge, Rautenberg i Ruthenberg. Językoznawcy biorą pod uwagę przeniesienie nazwy z Marchii Wkrzańskiej. Rozważają też związki z niemieckim *roden*, czyli karczować, oraz *Rute*, czyli pręt. Raciniewo koło Unisławia ma w słowniku własne hasło i inną historię. [3](https://rcin.org.pl/Content/234659/NMP%20X_Ra.pdf#page=16)
 
 ### Cztery łany i młyn
+
+Najpóźniej w 1453 roku Raciniewo albo jego część dostało nowego pana. Jesienią sąd ziemski z okręgu człuchowskiego napisał do wielkiego mistrza, głowy zakonu krzyżackiego, że Pauel von Losen kupił te dobra od Nickela Horna. [227](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN) Losen to najpewniej [Łoża](https://adamzorib.github.io/loza/#losen1453). 10 grudnia komtur, zarządca zamku w Człuchowie, donosił już o kłótni. Pauel, tu zapisany jako Pawel, spierał się z sędzią ziemskim z okręgu tczewskiego o służbę, która należała się z czterech łanów w Raciniewie. [228](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
+
+Listów nie widzieliśmy. Znamy je [z opisów w katalogu archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-12592). Przy drugim stoi długa lista ludzi, a wśród nich Marcus z Raciniewa. Kim był i jak skończył się spór, katalog nie mówi. Ale siedemdziesiąt trzy lata później ktoś inny miał we wsi cztery łany, najpewniej te same.
 
 21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Henning miał w Raciniewie cztery łany i młyn, który nazwano *Wronckemuele*. Należały do niego także cała [Łoża](https://adamzorib.github.io/loza/) oraz Wyczechy bez ośmiu łanów. Król oddał mu to wszystko dziedzicznie, z obowiązkiem służby wojennej. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
@@ -735,7 +741,7 @@ Nagłówek i wiersz z prawej kolumny wykazu. Nazwa powiatu pozwala odróżnić t
 
 ### Rodziny polskie i ukraińskie, 1947
 
-14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Rodziny ukraińskie stanowiły więc ponad jedną piątą. Wydrukowany w tabeli odsetek, 30,5, jest najpewniej błędny. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+14 września 1947 roku starostwo naliczyło w Raciniewie 66 rodzin polskich i 19 ukraińskich. To liczba rodzin, nie osób. Rodziny ukraińskie przywieziono tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Urzędy dzieliły wysiedlonych na kategorie: rodziny z wykazów Urzędu Bezpieczeństwa, rodziny z list wojskowych i pozostałe. W Raciniewie było ich odpowiednio jedna, sześć i dwanaście. Rodziny ukraińskie stanowiły więc ponad jedną piątą. Wydrukowany w tabeli odsetek, 30,5, jest błędny. Liczby rodzin pasują do sumy dla całej gminy, a 19 z 85 to 22,4 procent. [149](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Liczby mogą obejmować nie tylko samą wieś. Rok później do gromady Raciniewo należały też Stara Huta, czyli dzisiejsza Biernatka, i Leśna Huta, a tabela nie ma dla nich osobnych wierszy. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ### Gromada numer siedem
 
@@ -901,6 +907,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Rutenberg wśród dóbr lennych komturii człuchowskiej. [128](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**po 11 XI 1453** — Sąd ziemski pisze, że Pauel von Losen kupił Raciniewo od Nickela Horna. [227](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN)
+
+**10 XII 1453** — Komtur pisze o sporze o służbę z czterech łanów. [228](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
+
 **21 VI 1526** — Henning de Wolde dostaje przywilej na cztery łany i młyn. [133](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 **31 X 1557** — Zygmunt August potwierdza przywilej Henningowi i jego braciom. [134](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
@@ -917,7 +927,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **3 X 1709** — Joachim Gottfried Born i jego żona Elżbieta zapisują sobie dożywocie w czasie zarazy. [168](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
 
-**1717** — Taryfa na symplę. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
+**1717** — Raciniewo w taryfie podatkowej: 1 złoty, 7 groszy i 9½ denara. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_X/43)
 
 **20 VII 1723** — Elżbieta Bornowa rozdziela posag zapisany na Raciniewie między krewnych, kościoły i ubogich. [169](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=461)
 
@@ -2069,6 +2079,12 @@ Przy każdej pozycji podajemy zakres odczytu. Daty gazet oznaczają dzień publi
 226. [„Die Presse”, Toruń, 17 X 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
    Nr 244. Schewe sprzedaje gospodarstwo w Falkenwalde Hoffmannowi z Mossin. Kupił je około trzech lat wcześniej. — Odczyt według Kroniki Sokola · XII 2026
 
+227. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12514](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN) · DE  
+   Pismo sądu ziemskiego okręgu człuchowskiego do wielkiego mistrza, po 11 XI 1453: Pauel von Losen kupił dobra „Rautenberg” od Nickela Horna. — Opis w katalogu archiwum · XII 2026
+
+228. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12592](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 10 XII 1453: spór Pawla von Losen z sędzią ziemskim okręgu tczewskiego o służbę z czterech łanów w „Rautenbergu”. Wśród nazwisk Marcus z „Rautenbergu”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W trzecim wydaniu dodano pełne karty przywileju, dwie pary stron spisu z 1885 roku, statystykę szkolną i leksykon z 1930 roku. Uzupełniono powojenne dzieje wsi, kalendarium i opowieść. Przy każdej pozycji bibliografii zaznaczono, jak je odczytano. Poprawiono między innymi liczbę domów kolonii przy hucie w 1905 roku, cytat z ogłoszenia o posadzie nauczyciela, datę pierwszego ogłoszenia polskiej nazwy i opis losów pałacu. Dodano wiadomości o sprzedaży dominium w 1893 roku, o gminie kościelnej, o telefonie z 1914 roku i o podziałach administracyjnych z lat 1954–1973. Ilustrację otwierającą wykonano z pomocą AI na podstawie fotografii Andrzeja Remusa z 2009 roku. Postacie i otoczenie są wyobrażone. Fotografia i ilustracja na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Drugie zdjęcie Andrzeja Remusa na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Schemat okolicy opracowano według arkusza Ruthenberg. W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów urzędowych. Przy niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W trzecim wydaniu dodano pełne karty przywileju, dwie pary stron spisu z 1885 roku, statystykę szkolną i leksykon z 1930 roku. Uzupełniono powojenne dzieje wsi, kalendarium i opowieść. Przy każdej pozycji bibliografii zaznaczono, jak je odczytano. Poprawiono między innymi liczbę domów kolonii przy hucie w 1905 roku, cytat z ogłoszenia o posadzie nauczyciela, datę pierwszego ogłoszenia polskiej nazwy i opis losów pałacu. Dodano wiadomości o sprzedaży dominium w 1893 roku, o gminie kościelnej, o telefonie z 1914 roku i o podziałach administracyjnych z lat 1954–1973. Ilustrację otwierającą wykonano z pomocą AI na podstawie fotografii Andrzeja Remusa z 2009 roku. Postacie i otoczenie są wyobrażone. Fotografia i ilustracja na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Drugie zdjęcie Andrzeja Remusa na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Schemat okolicy opracowano według arkusza Ruthenberg. W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów urzędowych. Przy niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Raciniewa, w: Ziemia Czarne, https://adamzorib.github.io/raciniewo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
